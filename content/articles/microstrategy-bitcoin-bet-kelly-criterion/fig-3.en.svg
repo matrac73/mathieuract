@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="36" font-size="18" class="t-mid">MicroStrategy, billions of dollars</text>
+  <line x1="50" y1="350" x2="770" y2="350" class="s-mid" stroke-width="2"/>
+  <g data-step="1">
+    <rect x="70" y="342" width="120" height="8" class="f-fg"/>
+    <text x="130" y="330" font-size="20" text-anchor="middle">0.12</text>
+    <text x="130" y="380" font-size="16" text-anchor="middle">Quarterly</text>
+    <text x="130" y="402" font-size="16" text-anchor="middle">sales</text>
+  </g>
+  <g data-step="2">
+    <rect x="250" y="91.5" width="120" height="258.5" class="f-mid"/>
+    <text x="310" y="80" font-size="20" text-anchor="middle">3.98</text>
+    <text x="310" y="380" font-size="16" text-anchor="middle">Bitcoins:</text>
+    <text x="310" y="402" font-size="16" text-anchor="middle">price paid</text>
+  </g>
+  <g data-step="3">
+    <rect x="430" y="190.7" width="120" height="159.3" class="f-fg"/>
+    <text x="490" y="179" font-size="20" text-anchor="middle">2.45</text>
+    <text x="490" y="380" font-size="16" text-anchor="middle">Bitcoins: value</text>
+    <text x="490" y="402" font-size="16" text-anchor="middle">on 30 June</text>
+  </g>
+  <g data-step="4">
+    <rect x="610" y="195.6" width="120" height="154.4" class="f-acc"/>
+    <line x1="430" y1="195.6" x2="610" y2="195.6" class="s-acc" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="670" y="179" font-size="20" text-anchor="middle" class="t-acc">2.37</text>
+    <text x="670" y="380" font-size="16" text-anchor="middle" class="t-acc">Long-term</text>
+    <text x="670" y="402" font-size="16" text-anchor="middle" class="t-acc">debt</text>
+  </g>
+</svg>
