@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <line class="s-line" x1="90" y1="90" x2="750" y2="90" stroke-width="1"/>
+  <line class="s-line" x1="90" y1="340" x2="750" y2="340" stroke-width="1"/>
+  <line class="s-line" x1="255" y1="70" x2="255" y2="365" stroke-width="1"/>
+  <line class="s-line" x1="420" y1="70" x2="420" y2="365" stroke-width="1"/>
+  <line class="s-line" x1="585" y1="70" x2="585" y2="365" stroke-width="1"/>
+  <line class="s-line" x1="750" y1="70" x2="750" y2="365" stroke-width="1"/>
+  <line class="s-mid" x1="90" y1="70" x2="90" y2="365" stroke-width="2"/>
+  <line class="s-mid" x1="90" y1="365" x2="750" y2="365" stroke-width="2"/>
+  <line class="s-mid" x1="90" y1="215" x2="750" y2="215" stroke-width="2" stroke-dasharray="6 6"/>
+  <text class="t-mid" x="100" y="238" font-size="16">cible</text>
+  <text class="t-mid" x="24" y="52" font-size="16">écart à la cible (%)</text>
+  <text class="t-mid" x="80" y="96" font-size="16" text-anchor="end">100</text>
+  <text class="t-mid" x="80" y="221" font-size="16" text-anchor="end">0</text>
+  <text class="t-mid" x="80" y="346" font-size="16" text-anchor="end">−100</text>
+  <text class="t-mid" x="90" y="390" font-size="16" text-anchor="middle">0</text>
+  <text class="t-mid" x="255" y="390" font-size="16" text-anchor="middle">30</text>
+  <text class="t-mid" x="420" y="390" font-size="16" text-anchor="middle">60</text>
+  <text class="t-mid" x="585" y="390" font-size="16" text-anchor="middle">90</text>
+  <text class="t-mid" x="750" y="390" font-size="16" text-anchor="middle">120</text>
+  <text class="t-mid" x="420" y="420" font-size="16" text-anchor="middle">temps (min)</text>
+  <g data-step="1">
+    <line class="s-fg" x1="90" y1="90" x2="172.5" y2="90" stroke-width="3"/>
+    <circle class="f-fg" cx="90" cy="90" r="5"/>
+    <circle class="f-fg" cx="172.5" cy="90" r="5"/>
+    <text x="100" y="78" font-size="16">15 min sans effet</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" stroke-linejoin="round" d="M172.5,90 L255,155.5 L296.25,183.9 L337.5,203.75 L378.75,215.5 L420,220.75 L461.25,221.2 L502.5,221.1 L585,217.9 L667.5,215.5 L750,214.6"/>
+    <line class="s-fg" x1="300" y1="30" x2="340" y2="30" stroke-width="3"/>
+    <text x="350" y="36" font-size="16">correction lente : stable</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" stroke-linejoin="round" d="M172.5,90 L213.75,188.1 L255,286.4 L275.6,325.8 L296.25,346 L307.5,348.9 L321,344.7 L337.5,328.5 L358.1,292.1 L378.75,244 L399.4,191.75 L420,143 L440.6,105 L461.25,83.9 L472.8,80.8 L486,85 L502.5,101.75 L523.1,138 L543.75,185.9 L564.4,238.3 L585,287.1 L605.6,325.8 L626.25,346 L637.5,348.9 L651,344.7 L667.5,328.5 L688.1,292.1 L708.75,244 L729.4,191.75 L750,143"/>
+    <line class="s-acc" x1="300" y1="54" x2="340" y2="54" stroke-width="3"/>
+    <text class="t-acc" x="350" y="60" font-size="16">3 fois plus forte : oscillation</text>
+  </g>
+  <g data-step="4">
+    <text class="t-acc" x="472" y="300" font-size="18" text-anchor="middle">hypoglycémie</text>
+    <line class="s-mid" x1="307.5" y1="349" x2="637.5" y2="349" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="472" y="338" font-size="16" text-anchor="middle">60 min entre deux creux</text>
+  </g>
+</svg>
