@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <line class="s-line" x1="100" y1="90" x2="750" y2="90" stroke-width="1"/>
+  <line class="s-line" x1="100" y1="270" x2="750" y2="270" stroke-width="1"/>
+  <line class="s-line" x1="313.3" y1="80" x2="313.3" y2="360" stroke-width="1"/>
+  <line class="s-line" x1="526.7" y1="80" x2="526.7" y2="360" stroke-width="1"/>
+  <line class="s-line" x1="740" y1="80" x2="740" y2="360" stroke-width="1"/>
+  <line class="s-mid" x1="100" y1="80" x2="100" y2="360" stroke-width="2"/>
+  <line class="s-mid" x1="100" y1="360" x2="750" y2="360" stroke-width="2"/>
+  <text class="t-mid" x="24" y="50" font-size="16">phase margin (°)</text>
+  <text class="t-mid" x="90" y="96" font-size="16" text-anchor="end">90</text>
+  <text class="t-mid" x="90" y="186" font-size="16" text-anchor="end">60</text>
+  <text class="t-mid" x="90" y="276" font-size="16" text-anchor="end">30</text>
+  <text class="t-mid" x="90" y="366" font-size="16" text-anchor="end">0</text>
+  <text class="t-mid" x="100" y="386" font-size="16" text-anchor="middle">0</text>
+  <text class="t-mid" x="313.3" y="386" font-size="16" text-anchor="middle">4</text>
+  <text class="t-mid" x="526.7" y="386" font-size="16" text-anchor="middle">8</text>
+  <text class="t-mid" x="740" y="386" font-size="16" text-anchor="middle">12</text>
+  <text class="t-mid" x="420" y="418" font-size="16" text-anchor="middle">gain (% of the gap per minute)</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M100,90 L658.5,360"/>
+    <text x="475" y="262" font-size="16">15 min delay</text>
+  </g>
+  <g data-step="2">
+    <line class="s-mid" x1="100" y1="180" x2="750" y2="180" stroke-width="2" stroke-dasharray="6 6"/>
+    <text class="t-mid" x="110" y="204" font-size="16">target margin: 60°</text>
+    <circle class="f-fg" cx="286.2" cy="180" r="7"/>
+    <text x="300" y="168" font-size="16">3.5% per min</text>
+  </g>
+  <g data-step="3">
+    <circle class="f-acc" cx="658.5" cy="360" r="7"/>
+    <text class="t-acc" x="674" y="348" font-size="16">oscillation</text>
+  </g>
+  <g data-step="4">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M100,90 L740,193.1"/>
+    <text class="t-acc" x="560" y="140" font-size="16">5 min delay</text>
+    <circle class="f-acc" cx="658.5" cy="180" r="7"/>
+    <text class="t-acc" x="480" y="174" font-size="18" text-anchor="middle">×3</text>
+  </g>
+</svg>

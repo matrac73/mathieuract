@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <text x="28" y="176" font-size="18">cible</text>
+  <line class="s-fg" x1="80" y1="170" x2="110" y2="170" stroke-width="2"/>
+  <polygon class="f-fg" points="110,164 120,170 110,176"/>
+  <circle class="s-fg" cx="136" cy="170" r="16" fill="none" stroke-width="2"/>
+  <text x="112" y="206" font-size="18" text-anchor="middle">−</text>
+  <line class="s-fg" x1="152" y1="170" x2="182" y2="170" stroke-width="2"/>
+  <polygon class="f-fg" points="182,164 192,170 182,176"/>
+  <rect class="f-panel s-fg" x="192" y="140" width="150" height="60" rx="6" stroke-width="2"/>
+  <text x="267" y="176" font-size="18" text-anchor="middle">algorithme</text>
+  <line class="s-fg" x1="342" y1="170" x2="388" y2="170" stroke-width="2"/>
+  <polygon class="f-fg" points="388,164 398,170 388,176"/>
+  <rect class="f-panel s-fg" x="398" y="140" width="110" height="60" rx="6" stroke-width="2"/>
+  <text x="453" y="176" font-size="18" text-anchor="middle">pompe</text>
+  <line class="s-fg" x1="508" y1="170" x2="554" y2="170" stroke-width="2"/>
+  <polygon class="f-fg" points="554,164 564,170 554,176"/>
+  <rect class="f-panel s-fg" x="564" y="140" width="130" height="60" rx="6" stroke-width="2"/>
+  <text x="629" y="176" font-size="18" text-anchor="middle">corps</text>
+  <line class="s-fg" x1="694" y1="170" x2="766" y2="170" stroke-width="2"/>
+  <polygon class="f-fg" points="766,164 776,170 766,176"/>
+  <text class="t-mid" x="735" y="156" font-size="16" text-anchor="middle">glycémie</text>
+  <circle class="f-fg" cx="755" cy="170" r="4"/>
+  <path class="s-fg" d="M755,170 V320 H548" fill="none" stroke-width="2"/>
+  <polygon class="f-fg" points="548,314 538,320 548,326"/>
+  <rect class="f-panel s-fg" x="388" y="290" width="150" height="60" rx="6" stroke-width="2"/>
+  <text x="463" y="326" font-size="18" text-anchor="middle">capteur</text>
+  <path class="s-fg" d="M388,320 H136 V196" fill="none" stroke-width="2"/>
+  <polygon class="f-fg" points="130,196 136,186 142,196"/>
+  <g data-step="2">
+    <rect class="s-acc" x="564" y="140" width="130" height="60" rx="6" fill="none" stroke-width="4"/>
+    <text class="t-acc" x="629" y="230" font-size="16" text-anchor="middle">insuline : retard 15 min</text>
+  </g>
+  <g data-step="3">
+    <text x="629" y="86" font-size="18" text-anchor="middle">repas</text>
+    <line class="s-fg" x1="629" y1="96" x2="629" y2="130" stroke-width="2"/>
+    <polygon class="f-fg" points="623,130 629,140 635,130"/>
+  </g>
+  <g data-step="4">
+    <path class="s-acc" d="M594,80 H267 V130" fill="none" stroke-width="2" stroke-dasharray="8 6"/>
+    <polygon class="f-acc" points="261,130 267,140 273,130"/>
+    <text class="t-acc" x="430" y="64" font-size="16" text-anchor="middle">annonce du repas, en option</text>
+  </g>
+</svg>
