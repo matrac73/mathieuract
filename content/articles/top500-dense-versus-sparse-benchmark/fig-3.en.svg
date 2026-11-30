@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect x="40" y="90" width="150" height="80" class="f-panel"/>
+  <rect x="40" y="90" width="150" height="80" fill="none" class="s-mid" stroke-width="2"/>
+  <rect x="230" y="90" width="150" height="80" class="f-panel"/>
+  <rect x="230" y="90" width="150" height="80" fill="none" class="s-mid" stroke-width="2"/>
+  <rect x="420" y="90" width="150" height="80" class="f-panel"/>
+  <rect x="420" y="90" width="150" height="80" fill="none" class="s-mid" stroke-width="2"/>
+  <rect x="610" y="90" width="150" height="80" class="f-panel"/>
+  <rect x="610" y="90" width="150" height="80" fill="none" class="s-mid" stroke-width="2"/>
+  <text x="115" y="124" font-size="18" text-anchor="middle">Process 1</text>
+  <text x="305" y="124" font-size="18" text-anchor="middle">Process 2</text>
+  <text x="495" y="124" font-size="18" text-anchor="middle">Process 3</text>
+  <text x="685" y="124" font-size="18" text-anchor="middle">Process 4</text>
+  <g data-step="1">
+    <text x="115" y="152" font-size="16" text-anchor="middle" class="t-mid">local product</text>
+    <text x="305" y="152" font-size="16" text-anchor="middle" class="t-mid">local product</text>
+    <text x="495" y="152" font-size="16" text-anchor="middle" class="t-mid">local product</text>
+    <text x="685" y="152" font-size="16" text-anchor="middle" class="t-mid">local product</text>
+  </g>
+  <g data-step="2">
+    <text x="400" y="72" font-size="16" text-anchor="middle">exchanges between neighbours</text>
+    <line x1="198" y1="130" x2="222" y2="130" class="s-fg" stroke-width="2"/>
+    <polygon points="191,130 201,124 201,136" class="f-fg"/>
+    <polygon points="229,130 219,124 219,136" class="f-fg"/>
+    <line x1="388" y1="130" x2="412" y2="130" class="s-fg" stroke-width="2"/>
+    <polygon points="381,130 391,124 391,136" class="f-fg"/>
+    <polygon points="419,130 409,124 409,136" class="f-fg"/>
+    <line x1="578" y1="130" x2="602" y2="130" class="s-fg" stroke-width="2"/>
+    <polygon points="571,130 581,124 581,136" class="f-fg"/>
+    <polygon points="609,130 599,124 599,136" class="f-fg"/>
+  </g>
+  <g data-step="3">
+    <line x1="115" y1="170" x2="400" y2="296" class="s-fg" stroke-width="2"/>
+    <line x1="305" y1="170" x2="400" y2="296" class="s-fg" stroke-width="2"/>
+    <line x1="495" y1="170" x2="400" y2="296" class="s-fg" stroke-width="2"/>
+    <line x1="685" y1="170" x2="400" y2="296" class="s-fg" stroke-width="2"/>
+    <circle cx="400" cy="296" r="9" class="f-fg"/>
+    <text x="400" y="334" font-size="18" text-anchor="middle">global sum</text>
+    <text x="400" y="358" font-size="16" text-anchor="middle" class="t-mid">for every dot product</text>
+  </g>
+  <g data-step="4">
+    <path d="M 414 296 H 776 V 32 H 115 V 76" fill="none" class="draw s-acc" stroke-width="3" pathLength="1"/>
+    <polygon points="108,76 122,76 115,89" class="f-acc"/>
+    <text x="400" y="412" font-size="20" text-anchor="middle" class="t-acc">Every iteration, it all starts again</text>
+  </g>
+</svg>
