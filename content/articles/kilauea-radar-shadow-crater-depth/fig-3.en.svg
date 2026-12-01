@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+  <text class="t-mid" x="24" y="36" font-size="16">shadow length L (m)</text>
+  <text class="t-mid" x="420" y="442" font-size="16" text-anchor="middle">crater depth h (m)</text>
+  <line class="s-line" x1="100" y1="273" x2="740" y2="273" stroke-width="1"/>
+  <line class="s-line" x1="100" y1="167" x2="740" y2="167" stroke-width="1"/>
+  <line class="s-line" x1="100" y1="60" x2="740" y2="60" stroke-width="1"/>
+  <line class="s-line" x1="228" y1="60" x2="228" y2="380" stroke-width="1"/>
+  <line class="s-line" x1="356" y1="60" x2="356" y2="380" stroke-width="1"/>
+  <line class="s-line" x1="484" y1="60" x2="484" y2="380" stroke-width="1"/>
+  <line class="s-line" x1="612" y1="60" x2="612" y2="380" stroke-width="1"/>
+  <line class="s-line" x1="740" y1="60" x2="740" y2="380" stroke-width="1"/>
+  <line class="s-fg" x1="100" y1="380" x2="740" y2="380" stroke-width="2"/>
+  <line class="s-fg" x1="100" y1="60" x2="100" y2="380" stroke-width="2"/>
+  <text class="t-mono" x="90" y="279" font-size="16" text-anchor="end">40</text>
+  <text class="t-mono" x="90" y="173" font-size="16" text-anchor="end">80</text>
+  <text class="t-mono" x="90" y="66" font-size="16" text-anchor="end">120</text>
+  <text class="t-mono" x="100" y="404" font-size="16" text-anchor="middle">0</text>
+  <text class="t-mono" x="228" y="404" font-size="16" text-anchor="middle">20</text>
+  <text class="t-mono" x="356" y="404" font-size="16" text-anchor="middle">40</text>
+  <text class="t-mono" x="484" y="404" font-size="16" text-anchor="middle">60</text>
+  <text class="t-mono" x="612" y="404" font-size="16" text-anchor="middle">80</text>
+  <text class="t-mono" x="740" y="404" font-size="16" text-anchor="middle">100</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M100 380 L740 156"/>
+    <text x="735" y="138" font-size="18" text-anchor="end">θ = 40°</text>
+  </g>
+  <g data-step="2">
+    <line class="s-mid" x1="484" y1="246" x2="484" y2="380" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <line class="s-mid" x1="100" y1="246" x2="484" y2="246" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle class="f-fg" cx="484" cy="246" r="6"/>
+    <text x="496" y="266" font-size="16">60 m → 50 m</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="3" d="M100 380 L740 256"/>
+    <text class="t-mid" x="735" y="296" font-size="18" text-anchor="end">θ = 25°</text>
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="3" d="M100 380 L740 62"/>
+    <text class="t-mid" x="650" y="84" font-size="18" text-anchor="end">θ = 50°</text>
+  </g>
+  <g data-step="4">
+    <line class="s-acc" x1="484" y1="189" x2="484" y2="305" stroke-width="4"/>
+    <circle class="f-acc" cx="484" cy="189" r="6"/>
+    <circle class="f-acc" cx="484" cy="305" r="6"/>
+    <text class="t-acc" x="470" y="180" font-size="18" text-anchor="end">same crater: 28 to 72 m</text>
+  </g>
+</svg>

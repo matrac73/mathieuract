@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text class="t-mid" x="40" y="34" font-size="16">radar waves, 40° from vertical</text>
+  <text class="t-mid" x="776" y="34" font-size="16" text-anchor="end">crater cross-section</text>
+  <g data-step="2">
+    <polygon class="f-panel" points="250,140 250,320 401,320"/>
+  </g>
+  <line class="s-fg" x1="24" y1="140" x2="250" y2="140" stroke-width="3"/>
+  <line class="s-fg" x1="650" y1="140" x2="776" y2="140" stroke-width="3"/>
+  <line class="s-fg" x1="250" y1="140" x2="250" y2="320" stroke-width="3"/>
+  <line class="s-fg" x1="650" y1="140" x2="650" y2="320" stroke-width="3"/>
+  <line class="s-fg" x1="250" y1="320" x2="650" y2="320" stroke-width="3"/>
+  <line class="s-mid" x1="620" y1="140" x2="620" y2="320" stroke-width="1.5" stroke-dasharray="6 6" data-hide="3"/>
+  <text x="608" y="235" font-size="18" text-anchor="end" data-hide="3">h = 60 m</text>
+  <line class="s-mid" x1="690" y1="400" x2="750" y2="400" stroke-width="2"/>
+  <line class="s-mid" x1="690" y1="394" x2="690" y2="406" stroke-width="2"/>
+  <line class="s-mid" x1="750" y1="394" x2="750" y2="406" stroke-width="2"/>
+  <text class="t-mid" x="720" y="386" font-size="16" text-anchor="middle">20 m</text>
+  <g data-step="1">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2" d="M70 50 L145 140"/>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="133,134 145,140 141,128"/>
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M174 50 L401 320"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="389,314 401,320 397,308"/>
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2" d="M258 50 L484 320"/>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="472,314 484,320 480,308"/>
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2" d="M340 50 L566 320"/>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="554,314 566,320 562,308"/>
+  </g>
+  <g data-step="2">
+    <line class="s-acc" x1="252" y1="316" x2="401" y2="316" stroke-width="6"/>
+    <text class="t-acc" x="262" y="304" font-size="18">L = 50 m</text>
+    <line class="s-mid" x1="190" y1="230" x2="275" y2="230" stroke-width="1.5"/>
+    <circle class="f-mid" cx="275" cy="230" r="4"/>
+    <text x="130" y="236" font-size="16" text-anchor="middle">shadow zone</text>
+  </g>
+  <g data-step="3">
+    <rect class="f-panel s-fg" x="250" y="260" width="400" height="60" stroke-width="3"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="339,254 351,260 347,248"/>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="422,254 434,260 430,248"/>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="504,254 516,260 512,248"/>
+    <line class="s-acc" x1="252" y1="256" x2="351" y2="256" stroke-width="6"/>
+    <text class="t-acc" x="258" y="298" font-size="18">L = 34 m</text>
+    <text class="t-mid" x="520" y="298" font-size="18" text-anchor="middle">lava: +20 m</text>
+    <line class="s-mid" x1="620" y1="140" x2="620" y2="260" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="608" y="215" font-size="18" text-anchor="end">h = 40 m</text>
+  </g>
+  <g data-step="4">
+    <text class="t-acc" x="400" y="404" font-size="20" text-anchor="middle">h = L ÷ tan θ = 34 ÷ 0.84 ≈ 40 m</text>
+  </g>
+</svg>
