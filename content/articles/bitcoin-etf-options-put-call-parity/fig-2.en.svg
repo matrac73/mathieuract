@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="30" y="38" font-size="16" class="t-mid">Prices in dollars, one-month expiry, K = 50</text>
+  <text x="390" y="82" font-size="17" text-anchor="middle" class="t-mid">Call</text>
+  <text x="470" y="82" font-size="17" text-anchor="middle" class="t-mid">Put</text>
+  <text x="570" y="82" font-size="17" text-anchor="middle" class="t-mid">Call − put</text>
+  <text x="705" y="82" font-size="17" text-anchor="middle" class="t-mid">Share − loan</text>
+  <line x1="30" y1="100" x2="770" y2="100" class="s-mid" stroke-width="1.5"/>
+  <g data-step="1">
+    <text x="30" y="146" font-size="18">Balanced prices</text>
+    <text x="390" y="146" font-size="20" text-anchor="middle" class="t-mono">4.00</text>
+    <text x="470" y="146" font-size="20" text-anchor="middle" class="t-mono">3.80</text>
+    <text x="570" y="146" font-size="20" text-anchor="middle" class="t-mono">0.20</text>
+    <text x="705" y="146" font-size="20" text-anchor="middle" class="t-mono">0.20</text>
+    <line x1="30" y1="172" x2="770" y2="172" class="s-line" stroke-width="1"/>
+  </g>
+  <g data-step="2">
+    <text x="30" y="218" font-size="18">The crowd buys calls</text>
+    <text x="390" y="218" font-size="20" text-anchor="middle" class="t-mono">4.50</text>
+    <text x="470" y="218" font-size="20" text-anchor="middle" class="t-mono">3.80</text>
+    <text x="570" y="218" font-size="20" text-anchor="middle" class="t-mono">0.70</text>
+    <text x="705" y="218" font-size="20" text-anchor="middle" class="t-mono">0.20</text>
+  </g>
+  <g data-step="3">
+    <rect x="525" y="192" width="225" height="38" rx="6" fill="none" class="s-acc" stroke-width="2"/>
+    <text x="750" y="258" font-size="17" text-anchor="end" class="t-acc">A $0.50 gap: risk-free profit</text>
+  </g>
+  <g data-step="4">
+    <line x1="30" y1="282" x2="770" y2="282" class="s-line" stroke-width="1"/>
+    <text x="30" y="328" font-size="18">After arbitrage</text>
+    <text x="390" y="328" font-size="20" text-anchor="middle" class="t-mono">4.50</text>
+    <text x="470" y="328" font-size="20" text-anchor="middle" class="t-mono t-acc">4.30</text>
+    <text x="570" y="328" font-size="20" text-anchor="middle" class="t-mono">0.20</text>
+    <text x="705" y="328" font-size="20" text-anchor="middle" class="t-mono">0.20</text>
+    <line x1="30" y1="354" x2="770" y2="354" class="s-mid" stroke-width="1.5"/>
+    <text x="400" y="406" font-size="20" text-anchor="middle" class="t-acc">The put gets dearer with the call</text>
+  </g>
+</svg>
