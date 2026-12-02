@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="44" font-size="20">For each $1,000 note issued</text>
+  <rect x="40" y="70" width="720" height="50" class="f-panel s-fg" stroke-width="2"/>
+  <text x="400" y="101" font-size="16" text-anchor="middle" data-hide="3">$1,000 paid in by investors</text>
+  <g data-step="3">
+    <rect x="683" y="70" width="77" height="50" class="f-mid"/>
+    <text x="760" y="146" font-size="16" text-anchor="end" class="t-mid">$106.5 paid to the banks</text>
+  </g>
+  <g data-step="4">
+    <rect x="40" y="70" width="641" height="50" class="f-acc"/>
+    <text x="40" y="146" font-size="16" class="t-acc">≈ $890 kept by Amazon</text>
+  </g>
+  <text x="40" y="204" font-size="18" class="t-mid" data-step="2">What Amazon owes in return</text>
+  <g data-step="2">
+    <text x="40" y="240" font-size="18">Repay $1,000 in January 2030</text>
+    <text x="40" y="272" font-size="18">Pay 0.75% interest a year</text>
+    <text x="40" y="304" font-size="18">Call sold, strike price $341</text>
+  </g>
+  <g data-step="3">
+    <line x1="40" y1="298" x2="290" y2="298" class="s-mid" stroke-width="2"/>
+    <text x="380" y="304" font-size="16" class="t-mid">cancelled by the call bought</text>
+    <text x="40" y="336" font-size="18">Call sold, strike price $525</text>
+  </g>
+  <g data-step="4">
+    <text x="40" y="392" font-size="20" class="t-acc">Bond alone: at most $890</text>
+    <text x="40" y="422" font-size="20" class="t-acc">so a rate of at least 4.6% a year</text>
+  </g>
+</svg>
