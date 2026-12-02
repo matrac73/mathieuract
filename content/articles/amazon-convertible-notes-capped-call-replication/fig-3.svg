@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="44" font-size="20">Pour 1 000 $ de titre émis</text>
+  <rect x="40" y="70" width="720" height="50" class="f-panel s-fg" stroke-width="2"/>
+  <text x="400" y="101" font-size="16" text-anchor="middle" data-hide="3">1 000 $ versés par les investisseurs</text>
+  <g data-step="3">
+    <rect x="683" y="70" width="77" height="50" class="f-mid"/>
+    <text x="760" y="146" font-size="16" text-anchor="end" class="t-mid">106,5 $ payés aux banques</text>
+  </g>
+  <g data-step="4">
+    <rect x="40" y="70" width="641" height="50" class="f-acc"/>
+    <text x="40" y="146" font-size="16" class="t-acc">≈ 890 $ gardés par Amazon</text>
+  </g>
+  <text x="40" y="204" font-size="18" class="t-mid" data-step="2">Ce qu'Amazon doit en échange</text>
+  <g data-step="2">
+    <text x="40" y="240" font-size="18">Rembourser 1 000 $ en janvier 2030</text>
+    <text x="40" y="272" font-size="18">Verser 0,75 % d'intérêt par an</text>
+    <text x="40" y="304" font-size="18">Call vendu, prix d'exercice 341 $</text>
+  </g>
+  <g data-step="3">
+    <line x1="40" y1="298" x2="330" y2="298" class="s-mid" stroke-width="2"/>
+    <text x="380" y="304" font-size="16" class="t-mid">annulé par le call acheté</text>
+    <text x="40" y="336" font-size="18">Call vendu, prix d'exercice 525 $</text>
+  </g>
+  <g data-step="4">
+    <text x="40" y="392" font-size="20" class="t-acc">Obligation seule : au plus 890 $</text>
+    <text x="40" y="422" font-size="20" class="t-acc">soit un taux d'au moins 4,6 % par an</text>
+  </g>
+</svg>
