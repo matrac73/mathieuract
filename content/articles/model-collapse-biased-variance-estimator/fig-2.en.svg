@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="36" y="40" font-size="18" class="t-mid">10 examples per generation</text>
+  <line x1="60" y1="380" x2="740" y2="380" class="s-mid" stroke-width="2"/>
+  <line x1="145" y1="380" x2="145" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="400" y1="380" x2="400" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="655" y1="380" x2="655" y2="388" class="s-mid" stroke-width="2"/>
+  <text x="145" y="408" font-size="16" text-anchor="middle" class="t-mid">−3</text>
+  <text x="400" y="408" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="655" y="408" font-size="16" text-anchor="middle" class="t-mid">+3</text>
+  <text x="400" y="436" font-size="16" text-anchor="middle" class="t-mid">value, in original standard deviations</text>
+  <g data-step="1">
+    <polygon points="60,380 102.5,379.8 145,378.8 187.5,375.4 208.8,371.7 230,366 230,380" class="f-mid"/>
+    <polygon points="570,380 570,366 591.3,371.7 612.5,375.4 655,378.8 697.5,379.8 740,380" class="f-mid"/>
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M60,380 L102.5,379.8 L145,378.8 L187.5,375.4 L208.8,371.7 L230,366 L251.3,357.6 L272.5,346.3 L293.8,332.5 L315,317.1 L336.3,301.7 L357.5,288.5 L378.8,279.5 L400,276.3 L421.3,279.5 L442.5,288.5 L463.8,301.7 L485,317.1 L506.3,332.5 L527.5,346.3 L548.8,357.6 L570,366 L591.3,371.7 L612.5,375.4 L655,378.8 L697.5,379.8 L740,380"/>
+    <text x="764" y="335" font-size="17" text-anchor="end">generation 0: variance 1</text>
+  </g>
+  <text x="36" y="340" font-size="17" class="t-mid" data-step="1" data-hide="4">rare values</text>
+  <g data-step="2">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2.5" d="M138.8,380 L171.4,379.7 L204.1,378.5 L236.7,374.1 L253.1,369.3 L269.4,361.7 L285.7,350.8 L302,336.2 L318.4,318.2 L334.7,298.1 L351,278.1 L367.3,260.9 L383.7,249.2 L400,245 L416.3,249.2 L432.7,260.9 L449,278.1 L465.3,298.1 L481.6,318.2 L498,336.2 L514.3,350.8 L530.6,361.7 L546.9,369.3 L563.3,374.1 L595.9,378.5 L628.6,379.7 L661.2,380"/>
+    <text x="500" y="290" font-size="17" class="t-mid">generation 5: variance 0.59</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2.5" d="M199.2,380 L224.3,379.6 L249.4,378.1 L274.5,372.3 L287.1,366 L299.6,356.2 L312.2,342 L324.7,323 L337.3,299.6 L349.8,273.5 L362.4,247.5 L374.9,225 L387.5,209.8 L400,204.4 L412.5,209.8 L425.1,225 L437.6,247.5 L450.2,273.5 L462.7,299.6 L475.3,323 L487.8,342 L500.4,356.2 L512.9,366 L525.5,372.3 L550.6,378.1 L575.7,379.6 L600.8,380"/>
+    <text x="470" y="235" font-size="17" class="t-mid">generation 10: variance 0.35</text>
+  </g>
+  <g data-step="4">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M281.4,380 L296.3,379.3 L311.1,376.7 L325.9,366.9 L333.3,356.3 L340.7,339.8 L348.1,315.7 L355.5,283.4 L362.9,243.9 L370.4,199.6 L377.8,155.5 L385.2,117.5 L392.6,91.8 L400,82.6 L407.4,91.8 L414.8,117.5 L422.2,155.5 L429.6,199.6 L437.1,243.9 L444.5,283.4 L451.9,315.7 L459.3,339.8 L466.7,356.3 L474.1,366.9 L488.9,376.7 L503.7,379.3 L518.6,380"/>
+    <text x="440" y="120" font-size="17" class="t-acc">generation 20: variance 0.12</text>
+    <text x="36" y="340" font-size="17" class="t-acc">rare values are gone</text>
+  </g>
+</svg>

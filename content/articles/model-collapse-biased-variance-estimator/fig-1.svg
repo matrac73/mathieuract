@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+  <text x="36" y="40" font-size="18" class="t-mid">Consigne : un texte sur des maîtres maçons</text>
+  <g data-step="1">
+    <text x="111" y="78" font-size="17" text-anchor="middle" class="t-mid">textes humains</text>
+    <rect x="36" y="90" width="150" height="60" rx="6" class="f-panel s-mid" stroke-width="2"/>
+    <text x="111" y="127" font-size="18" text-anchor="middle">Wikipédia</text>
+    <line x1="186" y1="120" x2="216" y2="120" class="s-mid" stroke-width="2"/>
+    <polygon points="226,120 214,113 214,127" class="f-mid"/>
+    <rect x="226" y="90" width="130" height="60" rx="6" class="f-panel s-fg" stroke-width="2"/>
+    <text x="291" y="127" font-size="18" text-anchor="middle">modèle 0</text>
+    <line x1="291" y1="150" x2="291" y2="205" class="s-mid" stroke-width="2"/>
+    <text x="291" y="232" font-size="18" text-anchor="middle">« architecture »</text>
+    <text x="291" y="258" font-size="17" text-anchor="middle" class="t-mid">dans le sujet</text>
+  </g>
+  <g data-step="2">
+    <line x1="356" y1="120" x2="386" y2="120" class="s-mid" stroke-width="2"/>
+    <polygon points="396,120 384,113 384,127" class="f-mid"/>
+    <rect x="396" y="90" width="130" height="60" rx="6" class="f-panel s-fg" stroke-width="2"/>
+    <text x="461" y="127" font-size="18" text-anchor="middle">modèle 1</text>
+    <path d="M396,82 V72 H766 V82" fill="none" class="s-mid" stroke-width="2"/>
+    <text x="581" y="60" font-size="17" text-anchor="middle" class="t-mid">nourri par le modèle précédent</text>
+    <line x1="461" y1="150" x2="461" y2="205" class="s-mid" stroke-width="2"/>
+    <text x="461" y="232" font-size="18" text-anchor="middle">« architecture »</text>
+    <text x="461" y="258" font-size="17" text-anchor="middle" class="t-mid">déjà approximatif</text>
+  </g>
+  <g data-step="3">
+    <line x1="526" y1="120" x2="552" y2="120" class="s-mid" stroke-width="2"/>
+    <text x="581" y="127" font-size="22" text-anchor="middle" class="t-mid">…</text>
+    <line x1="610" y1="120" x2="626" y2="120" class="s-mid" stroke-width="2"/>
+    <polygon points="636,120 624,113 624,127" class="f-mid"/>
+    <rect x="636" y="90" width="130" height="60" rx="6" class="f-panel s-fg" stroke-width="2"/>
+    <text x="701" y="127" font-size="18" text-anchor="middle">modèle 9</text>
+  </g>
+  <g data-step="4">
+    <rect x="636" y="90" width="130" height="60" rx="6" fill="none" class="s-acc" stroke-width="3"/>
+    <line x1="701" y1="150" x2="701" y2="205" class="s-acc" stroke-width="2"/>
+    <text x="701" y="232" font-size="18" text-anchor="middle" class="t-acc">« lièvres »</text>
+    <text x="701" y="258" font-size="17" text-anchor="middle" class="t-acc">hors sujet</text>
+    <text x="400" y="322" font-size="18" text-anchor="middle" class="t-acc">Neuf copies de copie ont suffi</text>
+  </g>
+</svg>
