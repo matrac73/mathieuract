@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <line class="s-line" x1="400" y1="40" x2="400" y2="420" stroke-width="2"/>
+  <text x="208" y="60" font-size="20" text-anchor="middle">Smooth surface</text>
+  <text x="592" y="60" font-size="20" text-anchor="middle">Rough surface</text>
+  <line class="s-fg" x1="24" y1="300" x2="392" y2="300" stroke-width="3"/>
+  <path class="s-fg" fill="none" stroke-width="3" d="M408 300 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6"/>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M54 116 L208 300"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="196,294 208,300 204,288"/>
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M438 116 L592 297"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="580,291 592,297 588,285"/>
+    <line class="s-mid" x1="208" y1="180" x2="208" y2="300" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text class="t-mid" x="160" y="178" font-size="16" text-anchor="middle">40°</text>
+    <text class="t-mid" x="96" y="132" font-size="16">radar wave</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M208 300 L337 147"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="333,159 337,147 325,153"/>
+    <text x="388" y="128" font-size="16" text-anchor="end">bounces away</text>
+    <rect class="f-panel s-mid" x="178" y="330" width="60" height="60" stroke-width="2"/>
+    <text x="208" y="416" font-size="16" text-anchor="middle">dark pixel</text>
+  </g>
+  <g data-step="3">
+    <line class="s-mid" x1="592" y1="297" x2="592" y2="207" stroke-width="2"/>
+    <line class="s-mid" x1="592" y1="297" x2="650" y2="228" stroke-width="2"/>
+    <line class="s-mid" x1="592" y1="297" x2="677" y2="266" stroke-width="2"/>
+    <line class="s-mid" x1="592" y1="297" x2="507" y2="266" stroke-width="2"/>
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M600 291 L471 138"/>
+    <polyline class="s-acc" fill="none" stroke-width="3" points="483,144 471,138 475,150"/>
+    <text class="t-acc" x="592" y="112" font-size="16" text-anchor="middle">some comes back</text>
+    <rect class="f-fg s-fg" x="562" y="330" width="60" height="60" stroke-width="2"/>
+    <text x="592" y="416" font-size="16" text-anchor="middle">bright pixel</text>
+  </g>
+  <g data-step="4">
+    <text class="t-acc" x="208" y="84" font-size="16" text-anchor="middle">bumps &lt; 5 mm</text>
+    <text class="t-acc" x="592" y="84" font-size="16" text-anchor="middle">bumps &gt; 5 mm</text>
+    <text class="t-acc" x="400" y="456" font-size="18" text-anchor="middle">X-band threshold (λ = 3.1 cm): 5 mm</text>
+  </g>
+</svg>
