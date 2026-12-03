@@ -36,7 +36,7 @@ export default async function ArticlePage({ params }: P) {
           <h1 className="display small">{a.title}</h1>
           <dl className="persp-meta">
             {a.news && (<><dt className="label">{d.articles.news}</dt><dd><a href={a.news.url} target="_blank" rel="noopener noreferrer">{a.news.title}</a> <span className="dim">· {a.news.source}, {fmtDate(a.news.date, locale)}</span></dd></>)}
-            {a.course && (<><dt className="label">{d.articles.course}</dt><dd>{course ? <Link href={`/${locale}/experience/centralesupelec#${course.slug}`}>{courseName(course)} ({course.year})</Link> : a.course} <span className="dim">· CentraleSupélec</span></dd></>)}
+            {a.course && (<><dt className="label">{d.articles.course}</dt><dd>{course ? <Link href={`/${locale}/experience/centralesupelec#${course.slug}`}>{courseName(course)} ({course.year})</Link> : a.course}{course && <span className="dim"> · CentraleSupélec</span>}</dd></>)}
           </dl>
         </header>
       ) : (
