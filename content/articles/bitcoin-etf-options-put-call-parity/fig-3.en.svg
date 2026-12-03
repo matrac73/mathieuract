@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="16" class="t-mid">Contracts traded on 19 November 2024</text>
+  <line x1="60" y1="380" x2="400" y2="380" class="s-mid" stroke-width="1.5"/>
+  <text x="160" y="408" font-size="18" text-anchor="middle">Calls</text>
+  <text x="310" y="408" font-size="18" text-anchor="middle">Puts</text>
+  <g data-step="1">
+    <rect x="110" y="120" width="100" height="260" class="f-fg"/>
+    <rect x="260" y="321.5" width="100" height="58.5" class="f-mid"/>
+    <text x="160" y="106" font-size="18" text-anchor="middle" class="t-mono">289,000</text>
+    <text x="310" y="308" font-size="18" text-anchor="middle" class="t-mono">65,000</text>
+  </g>
+  <g data-step="2">
+    <text x="312" y="228" font-size="18" text-anchor="middle">4.4 calls</text>
+    <text x="312" y="254" font-size="18" text-anchor="middle">for 1 put</text>
+  </g>
+  <g data-step="3">
+    <rect x="440" y="120" width="336" height="200" rx="8" class="f-panel s-acc" stroke-width="2"/>
+    <text x="608" y="162" font-size="17" text-anchor="middle" class="t-mid">Prices tied by arbitrage</text>
+    <text x="608" y="214" font-size="20" text-anchor="middle" class="t-acc">C − P = S − discounted K</text>
+    <text x="608" y="266" font-size="18" text-anchor="middle">Volumes differ,</text>
+    <text x="608" y="292" font-size="18" text-anchor="middle">prices move together</text>
+  </g>
+</svg>

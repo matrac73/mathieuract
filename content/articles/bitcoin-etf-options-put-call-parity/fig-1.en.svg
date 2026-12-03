@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="16" class="t-mid">Payoff at expiry ($)</text>
+  <line x1="100" y1="60" x2="740" y2="60" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="140" x2="740" y2="140" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="300" x2="740" y2="300" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="380" x2="740" y2="380" class="s-line" stroke-width="1"/>
+  <line x1="420" y1="60" x2="420" y2="380" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="60" x2="100" y2="380" class="s-mid" stroke-width="1.5"/>
+  <line x1="100" y1="220" x2="740" y2="220" class="s-mid" stroke-width="1.5"/>
+  <text x="88" y="66" font-size="16" text-anchor="end" class="t-mid">+20</text>
+  <text x="88" y="226" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="88" y="386" font-size="16" text-anchor="end" class="t-mid">−20</text>
+  <text x="100" y="406" font-size="16" text-anchor="middle" class="t-mid">30</text>
+  <text x="260" y="406" font-size="16" text-anchor="middle" class="t-mid">40</text>
+  <text x="420" y="406" font-size="16" text-anchor="middle" class="t-mid">50</text>
+  <text x="580" y="406" font-size="16" text-anchor="middle" class="t-mid">60</text>
+  <text x="740" y="406" font-size="16" text-anchor="middle" class="t-mid">70</text>
+  <text x="420" y="436" font-size="16" text-anchor="middle" class="t-mid">Share price at expiry ($)</text>
+  <text x="420" y="48" font-size="16" text-anchor="middle" class="t-mid">Strike price K = 50</text>
+  <g data-step="1">
+    <path d="M100 220 L420 220 L740 60" fill="none" class="draw s-fg" stroke-width="2.5" pathLength="1"/>
+    <text x="570" y="120" font-size="18" text-anchor="end">Long call</text>
+  </g>
+  <g data-step="2">
+    <path d="M100 380 L420 220 L740 220" fill="none" class="draw s-mid" stroke-width="2.5" pathLength="1"/>
+    <text x="270" y="350" font-size="18" class="t-mid">Short put</text>
+  </g>
+  <g data-step="3">
+    <path d="M100 380 L740 60" fill="none" class="draw s-acc" stroke-width="4.5" pathLength="1"/>
+    <text x="760" y="336" font-size="19" text-anchor="end" class="t-acc">Call − put = share − K</text>
+    <text x="760" y="364" font-size="16" text-anchor="end" class="t-acc">like owning the share and owing $50</text>
+  </g>
+</svg>
