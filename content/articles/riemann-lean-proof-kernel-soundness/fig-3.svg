@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <ellipse cx="300" cy="235" rx="270" ry="180" class="s-mid" fill="none" stroke-width="1.5"/>
+  <text x="300" y="100" font-size="18" text-anchor="middle" class="t-mid">toutes les formules</text>
+  <g data-step="2">
+    <ellipse cx="310" cy="255" rx="190" ry="115" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="310" y="184" font-size="18" text-anchor="middle">formules vraies</text>
+  </g>
+  <g data-step="3">
+    <ellipse cx="320" cy="275" rx="110" ry="55" class="f-bg s-fg" stroke-width="2"/>
+    <text x="320" y="264" font-size="18" text-anchor="middle">prouvables</text>
+    <text x="600" y="140" font-size="18">correction :</text>
+    <text x="600" y="168" font-size="18" class="t-mono">prouvable ⇒ vrai</text>
+  </g>
+  <g data-step="4">
+    <path d="M330 298 H600" class="draw s-acc" pathLength="1" fill="none" stroke-width="2"/>
+    <circle cx="322" cy="298" r="8" class="f-acc"/>
+    <text x="610" y="292" font-size="20" class="t-acc">prouvé,</text>
+    <text x="610" y="320" font-size="20" class="t-acc">donc vrai</text>
+  </g>
+</svg>

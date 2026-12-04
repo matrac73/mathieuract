@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="52" font-size="20">From 17 million lines to a verdict</text>
+  <rect x="24" y="110" width="230" height="180" rx="8" class="f-panel s-fg" stroke-width="1.5"/>
+  <text x="139" y="172" font-size="18" text-anchor="middle">Lean library</text>
+  <text x="139" y="206" font-size="18" text-anchor="middle" class="t-mid">17 million lines</text>
+  <text x="139" y="238" font-size="18" text-anchor="middle" class="t-mid">175,187 files</text>
+  <g data-step="2">
+    <path d="M258 200 H290" class="draw s-fg" pathLength="1" fill="none" stroke-width="2"/>
+    <path d="M282 193 l10 7 l-10 7" class="s-fg" fill="none" stroke-width="2"/>
+    <rect x="296" y="110" width="210" height="180" rx="8" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="401" y="190" font-size="18" text-anchor="middle">Exported proof</text>
+    <text x="401" y="224" font-size="18" text-anchor="middle" class="t-mid">61.6 GB, inert</text>
+  </g>
+  <g data-step="3">
+    <path d="M510 200 H538" class="draw s-fg" pathLength="1" fill="none" stroke-width="2"/>
+    <path d="M530 193 l10 7 l-10 7" class="s-fg" fill="none" stroke-width="2"/>
+    <rect x="544" y="110" width="232" height="48" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="660" y="141" font-size="18" text-anchor="middle">Lean kernel · 48 h</text>
+    <rect x="544" y="176" width="232" height="48" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="660" y="207" font-size="18" text-anchor="middle">nanoda · 28 min</text>
+    <rect x="544" y="242" width="232" height="48" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="660" y="273" font-size="18" text-anchor="middle">con-leche</text>
+    <text x="660" y="326" font-size="18" text-anchor="middle" class="t-mid">all accept</text>
+  </g>
+  <g data-step="4">
+    <rect x="150" y="368" width="500" height="52" rx="8" class="s-acc" fill="none" stroke-width="2"/>
+    <text x="400" y="401" font-size="20" text-anchor="middle" class="t-acc">Left to trust: rules, axioms, statement</text>
+  </g>
+</svg>
