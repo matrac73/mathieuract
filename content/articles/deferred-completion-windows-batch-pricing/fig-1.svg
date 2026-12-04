@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+  <text x="400" y="40" font-size="20" text-anchor="middle">Prix du token selon le délai accepté</text>
+  <text transform="rotate(-90 36 240)" x="36" y="240" font-size="16" text-anchor="middle" class="t-mid">prix (% du tarif standard)</text>
+  <line x1="110" y1="370" x2="760" y2="370" class="s-fg" stroke-width="2"/>
+  <line x1="110" y1="110" x2="110" y2="370" class="s-fg" stroke-width="2"/>
+  <line x1="110" y1="240" x2="760" y2="240" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="110" x2="760" y2="110" class="s-line" stroke-width="1"/>
+  <text x="100" y="376" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="100" y="246" font-size="16" text-anchor="end" class="t-mid">50</text>
+  <text x="100" y="116" font-size="16" text-anchor="end" class="t-mid">100</text>
+  <rect x="135" y="110" width="110" height="260" class="f-mid"/>
+  <text x="190" y="98" font-size="18" text-anchor="middle">100 %</text>
+  <text x="190" y="394" font-size="17" text-anchor="middle">immédiat</text>
+  <text x="190" y="416" font-size="16" text-anchor="middle" class="t-mid">standard</text>
+  <g data-step="2">
+    <rect x="295" y="188" width="110" height="182" class="f-fg"/>
+    <text x="350" y="176" font-size="18" text-anchor="middle">70 %</text>
+    <text x="350" y="394" font-size="17" text-anchor="middle">2 h</text>
+    <text x="350" y="416" font-size="16" text-anchor="middle" class="t-mid">OpenAI</text>
+  </g>
+  <g data-step="3">
+    <rect x="455" y="214" width="110" height="156" class="f-fg"/>
+    <text x="510" y="202" font-size="18" text-anchor="middle">60 %</text>
+    <text x="510" y="394" font-size="17" text-anchor="middle">8 h</text>
+    <text x="510" y="416" font-size="16" text-anchor="middle" class="t-mid">OpenAI</text>
+  </g>
+  <g data-step="4">
+    <rect x="615" y="240" width="110" height="130" class="f-acc"/>
+    <text x="670" y="228" font-size="18" text-anchor="middle" class="t-acc">50 %</text>
+    <text x="670" y="394" font-size="17" text-anchor="middle">24 h au plus</text>
+    <text x="670" y="416" font-size="16" text-anchor="middle" class="t-mid">lot Mistral</text>
+  </g>
+  <text x="435" y="446" font-size="16" text-anchor="middle" class="t-mid">délai accepté avant la réponse</text>
+</svg>
