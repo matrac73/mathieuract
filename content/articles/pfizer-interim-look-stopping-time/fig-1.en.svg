@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="24" y="40" font-size="16" class="t-mid">gap placebo − vaccine (cases)</text>
+<line x1="80" y1="60" x2="80" y2="360" class="s-mid" stroke-width="1.5"/>
+<line x1="80" y1="360" x2="740" y2="360" class="s-mid" stroke-width="1.5"/>
+<line x1="80" y1="210" x2="740" y2="210" class="s-line" stroke-width="1"/>
+<line x1="80" y1="310" x2="740" y2="310" class="s-line" stroke-width="1"/>
+<text x="70" y="116" font-size="16" text-anchor="end" class="t-mid">+20</text>
+<text x="70" y="216" font-size="16" text-anchor="end" class="t-mid">0</text>
+<text x="70" y="316" font-size="16" text-anchor="end" class="t-mid">−20</text>
+<text x="80" y="384" font-size="16" text-anchor="middle" class="t-mid">0</text>
+<text x="410" y="384" font-size="16" text-anchor="middle" class="t-mid">50</text>
+<text x="740" y="384" font-size="16" text-anchor="middle" class="t-mid">100</text>
+<text x="410" y="414" font-size="16" text-anchor="middle" class="t-mid">confirmed cases (number)</text>
+<g data-step="1">
+<path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M80,210 L113,205 L146,220 L179,215 L212,200 L245,195 L278,210 L311,225 L344,230 L377,215 L410,220 L443,235 L476,230 L509,215 L542,230 L575,245 L608,240 L641,225 L674,230 L707,235 L740,240"/>
+</g>
+<g data-step="2">
+<line x1="80" y1="110" x2="740" y2="110" class="s-mid" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="90" y="100" font-size="16">threshold: gap of 20</text>
+<path class="draw s-fg" pathLength="1" fill="none" stroke-width="2" d="M80,210 L113,205 L146,190 L179,185 L212,180 L245,165 L278,170 L311,155 L344,150 L377,155 L410,140 L443,135 L476,140 L509,125 L542,120 L575,125 L608,110 L641,105 L674,100 L707,95 L740,90"/>
+<circle cx="740" cy="90" r="6" class="f-fg"/>
+<text x="730" y="78" font-size="16" text-anchor="end">final look only: 2.8%</text>
+</g>
+<g data-step="3">
+<path class="draw s-acc" pathLength="1" fill="none" stroke-width="2.5" d="M80,210 L113,195 L146,190 L179,175 L212,170 L245,155 L278,160 L311,145 L344,140 L377,125 L410,130 L443,115 L476,110 L509,105 L542,120 L575,135 L608,140 L641,155 L674,150 L707,165 L740,170"/>
+<circle cx="476" cy="110" r="7" class="f-acc"/>
+<text x="730" y="200" font-size="16" text-anchor="end" class="t-acc">crosses, then falls back</text>
+</g>
+<g data-step="4">
+<text x="410" y="300" font-size="20" text-anchor="middle" class="t-acc">constant watching: 4.6%</text>
+<text x="410" y="328" font-size="16" text-anchor="middle" class="t-mid">versus 2.8% with the final look only</text>
+</g>
+</svg>
