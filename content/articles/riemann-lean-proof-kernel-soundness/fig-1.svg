@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="52" font-size="20">Une preuve : une suite de lignes</text>
+  <line x1="40" y1="72" x2="760" y2="72" class="s-line" stroke-width="1"/>
+  <rect x="40" y="298" width="720" height="52" rx="6" class="s-mid" fill="none" stroke-width="1.5"/>
+  <text x="60" y="331" font-size="20" class="t-mid">4</text>
+  <text x="100" y="331" font-size="20" class="t-mono">⊢ p ⇒ (q ⇒ p)</text>
+  <text x="400" y="331" font-size="18" class="t-mid" data-hide="3">énoncé à prouver</text>
+  <g data-step="2">
+    <text x="60" y="121" font-size="20" class="t-mid">1</text>
+    <text x="100" y="121" font-size="20" class="t-mono">p ⊢ p</text>
+    <text x="400" y="121" font-size="18" class="t-mid">hypothèse utilisée</text>
+    <text x="60" y="191" font-size="20" class="t-mid">2</text>
+    <text x="100" y="191" font-size="20" class="t-mono">p, q ⊢ p</text>
+    <text x="400" y="191" font-size="18" class="t-mid">hypothèse ajoutée</text>
+  </g>
+  <g data-step="3">
+    <text x="60" y="261" font-size="20" class="t-mid">3</text>
+    <text x="100" y="261" font-size="20" class="t-mono">p ⊢ q ⇒ p</text>
+    <text x="400" y="261" font-size="18" class="t-mid">hypothèse retirée</text>
+    <text x="400" y="331" font-size="18" class="t-mid">hypothèse retirée</text>
+  </g>
+  <g data-step="4">
+    <path d="M690 114 l9 9 l16 -20" class="draw s-acc" pathLength="1" fill="none" stroke-width="3"/>
+    <path d="M690 184 l9 9 l16 -20" class="draw s-acc" pathLength="1" fill="none" stroke-width="3"/>
+    <path d="M690 254 l9 9 l16 -20" class="draw s-acc" pathLength="1" fill="none" stroke-width="3"/>
+    <path d="M690 324 l9 9 l16 -20" class="draw s-acc" pathLength="1" fill="none" stroke-width="3"/>
+    <text x="400" y="408" font-size="20" text-anchor="middle" class="t-acc">4 lignes, 4 contrôles : preuve acceptée</text>
+  </g>
+</svg>
