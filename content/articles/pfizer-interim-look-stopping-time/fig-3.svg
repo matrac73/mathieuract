@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="80" y="50" font-size="16" class="t-mid">probabilité si le vaccin est inutile</text>
+<line x1="80" y1="66" x2="80" y2="330" class="s-mid" stroke-width="1.5"/>
+<line x1="80" y1="330" x2="738" y2="330" class="s-mid" stroke-width="1.5"/>
+<text x="80" y="356" font-size="16" text-anchor="middle" class="t-mid">0</text>
+<text x="409" y="356" font-size="16" text-anchor="middle" class="t-mid">47</text>
+<text x="738" y="356" font-size="16" text-anchor="middle" class="t-mid">94</text>
+<text x="409" y="396" font-size="16" text-anchor="middle" class="t-mid">malades vaccinés parmi les 94 (nombre)</text>
+<g data-step="1">
+<path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M80,330 L283,330 L297,329 L311,327 L325,320 L339,304 L346,291 L353,274 L360,252 L367,228 L374,201 L381,174 L388,148 L395,128 L402,115 L409,110 L416,115 L423,128 L430,148 L437,174 L444,201 L451,228 L458,252 L465,274 L472,291 L479,304 L493,320 L507,327 L521,329 L535,330 L738,330"/>
+</g>
+<g data-step="2">
+<line x1="346" y1="100" x2="346" y2="330" class="s-mid" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="472" y1="100" x2="472" y2="330" class="s-mid" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="409" y="90" font-size="16" text-anchor="middle">95 % des tirages</text>
+<text x="346" y="356" font-size="16" text-anchor="middle">38</text>
+<text x="472" y="356" font-size="16" text-anchor="middle">56</text>
+</g>
+<g data-step="3">
+<line x1="136" y1="330" x2="136" y2="202" class="s-acc" stroke-width="2.5"/>
+<circle cx="136" cy="330" r="7" class="f-acc"/>
+<text x="136" y="190" font-size="16" text-anchor="middle" class="t-acc">essai : 8 au plus</text>
+<text x="136" y="356" font-size="16" text-anchor="middle" class="t-acc">8</text>
+</g>
+<g data-step="4">
+<line x1="144" y1="300" x2="332" y2="300" class="s-acc" stroke-width="2"/>
+<line x1="144" y1="292" x2="144" y2="308" class="s-acc" stroke-width="2"/>
+<line x1="332" y1="292" x2="332" y2="308" class="s-acc" stroke-width="2"/>
+<text x="238" y="288" font-size="16" text-anchor="middle" class="t-acc">8 écarts-types</text>
+<text x="738" y="196" font-size="16" text-anchor="end" class="t-acc">par hasard : moins d'une chance</text>
+<text x="738" y="222" font-size="16" text-anchor="end" class="t-acc">sur 100 millions de milliards</text>
+</g>
+</svg>
