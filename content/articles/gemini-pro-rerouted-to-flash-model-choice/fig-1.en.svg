@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="40" y="44" font-size="18" class="t-mid">Price per million tokens</text>
+<rect x="40" y="170" width="260" height="100" rx="8" class="f-panel s-fg" stroke-width="2"/>
+<text x="60" y="206" font-size="18">My code</text>
+<text x="60" y="244" font-size="16" class="t-mono">model: "gemini-2.5-pro"</text>
+<text x="633" y="58" font-size="16" text-anchor="middle" class="t-mid">until November 30</text>
+<rect x="490" y="70" width="286" height="80" rx="8" class="f-panel s-mid" stroke-width="2"/>
+<text x="633" y="104" font-size="20" text-anchor="middle">Gemini 2.5 Pro</text>
+<text x="633" y="132" font-size="16" text-anchor="middle" class="t-mid">input $1.25 · output $10</text>
+<g data-hide="2">
+<path d="M300 200 L478 125" fill="none" class="s-fg" stroke-width="3"/>
+<polygon points="490,120 479.4,131 474.8,119.9" class="f-fg"/>
+</g>
+<g data-step="2">
+<path d="M300 240 L478 324.3" fill="none" class="draw s-acc" pathLength="1" stroke-width="3"/>
+<polygon points="490,330 474.8,329.4 479.9,318.6" class="f-acc"/>
+<text x="633" y="278" font-size="16" text-anchor="middle" class="t-acc">since December 1</text>
+<rect x="490" y="290" width="286" height="80" rx="8" class="f-panel s-acc" stroke-width="2"/>
+<text x="633" y="324" font-size="20" text-anchor="middle">Gemini 3.8 Flash</text>
+<text x="633" y="352" font-size="16" text-anchor="middle" class="t-mid">input $0.75 · output $3.75</text>
+</g>
+<g data-step="3">
+<text x="40" y="326" font-size="18">What changes without warning</text>
+<text x="40" y="356" font-size="16" class="t-mono">thinking_budget → thinking_level</text>
+<text x="40" y="384" font-size="16" class="t-mono">temperature, top_p: remove them</text>
+<text x="40" y="412" font-size="16" class="t-mono">prefilled turns: rejected</text>
+</g>
+</svg>
