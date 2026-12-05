@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="36" y="240" font-size="16" class="t-mid" text-anchor="middle" transform="rotate(-90 36 240)">rapport signal sur bruit (dB)</text>
+  <line class="s-mid" x1="110" y1="60" x2="110" y2="410" stroke-width="1.5"/>
+  <line class="s-line" x1="110" y1="70" x2="770" y2="70" stroke-width="1"/>
+  <line class="s-line" x1="110" y1="240" x2="770" y2="240" stroke-width="1"/>
+  <line class="s-line" x1="110" y1="325" x2="770" y2="325" stroke-width="1"/>
+  <line class="s-line" x1="110" y1="410" x2="770" y2="410" stroke-width="1"/>
+  <text x="100" y="76" font-size="16" class="t-mid" text-anchor="end">+20</text>
+  <text x="100" y="161" font-size="16" class="t-mid" text-anchor="end">0</text>
+  <text x="100" y="246" font-size="16" class="t-mid" text-anchor="end">−20</text>
+  <text x="100" y="331" font-size="16" class="t-mid" text-anchor="end">−40</text>
+  <text x="100" y="416" font-size="16" class="t-mid" text-anchor="end">−60</text>
+  <line class="s-mid" x1="110" y1="155" x2="770" y2="155" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="770" y="146" font-size="16" class="t-mid" text-anchor="end">signal = bruit</text>
+  <text x="300" y="44" font-size="18" text-anchor="middle">Sans brouilleur</text>
+  <g data-step="1">
+    <rect class="f-mid" x="200" y="155" width="70" height="85"/>
+    <text x="235" y="262" font-size="18" text-anchor="middle">−20 dB</text>
+    <text x="235" y="436" font-size="16" class="t-mid" text-anchor="middle">reçu</text>
+  </g>
+  <g data-step="2">
+    <rect class="f-fg" x="330" y="112.5" width="70" height="42.5"/>
+    <text x="365" y="102" font-size="18" text-anchor="middle">+10 dB</text>
+    <text x="365" y="436" font-size="16" class="t-mid" text-anchor="middle">corrélé</text>
+    <text x="412" y="195" font-size="16" class="t-mid">× 1 023</text>
+    <text x="412" y="218" font-size="16" class="t-mid">soit +30 dB</text>
+  </g>
+  <g data-step="3">
+    <text x="620" y="44" font-size="18" text-anchor="middle">Avec brouilleur : bruit × 1 000</text>
+    <rect class="f-mid" x="540" y="155" width="70" height="212.5"/>
+    <text x="575" y="390" font-size="18" text-anchor="middle">−50 dB</text>
+    <text x="575" y="436" font-size="16" class="t-mid" text-anchor="middle">reçu</text>
+  </g>
+  <g data-step="4">
+    <rect class="f-acc" x="660" y="155" width="70" height="85"/>
+    <text x="695" y="262" font-size="18" class="t-acc" text-anchor="middle">−20 dB</text>
+    <text x="695" y="286" font-size="18" class="t-acc" text-anchor="middle">pic noyé</text>
+    <text x="695" y="436" font-size="16" class="t-mid" text-anchor="middle">corrélé</text>
+  </g>
+</svg>
