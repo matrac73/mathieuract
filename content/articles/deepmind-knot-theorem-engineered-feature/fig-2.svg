@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <text x="24" y="44" font-size="20">Sensibilité du réseau à chaque mesure</text>
+  <line x1="270" y1="68" x2="270" y2="372" class="s-mid" stroke-width="2"/>
+  <text x="250" y="96" font-size="17" text-anchor="end">volume</text>
+  <text x="250" y="146" font-size="17" text-anchor="end">rayon d'injectivité</text>
+  <text x="250" y="196" font-size="17" text-anchor="end">Chern-Simons</text>
+  <text x="250" y="246" font-size="17" text-anchor="end">Re(μ)</text>
+  <text x="250" y="296" font-size="17" text-anchor="end">Im(μ)</text>
+  <text x="250" y="346" font-size="17" text-anchor="end">λ</text>
+  <text x="270" y="404" font-size="16" class="t-mid">sensibilité (échelle indicative)</text>
+  <g data-step="2">
+    <rect x="270" y="77" width="40" height="26" class="f-mid"/>
+    <rect x="270" y="127" width="30" height="26" class="f-mid"/>
+    <rect x="270" y="177" width="22" height="26" class="f-mid"/>
+  </g>
+  <g data-step="3">
+    <rect x="270" y="227" width="220" height="26" class="f-acc"/>
+    <rect x="270" y="277" width="330" height="26" class="f-acc"/>
+    <rect x="270" y="327" width="290" height="26" class="f-acc"/>
+  </g>
+  <g data-step="4">
+    <path d="M615 227 H630 V353 H615" fill="none" class="s-acc" stroke-width="2"/>
+    <path d="M630 290 H700 V196" fill="none" class="s-acc" stroke-width="2"/>
+    <polygon points="700,182 692,198 708,198" class="f-acc"/>
+    <text x="776" y="134" font-size="17" text-anchor="end" class="t-mid">une seule variable</text>
+    <text x="776" y="164" font-size="22" text-anchor="end" class="t-acc">pente = Re(λ/μ)</text>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+  <text x="24" y="40" font-size="18" class="t-mid">signature (even integer)</text>
+  <text x="776" y="446" font-size="18" text-anchor="end" class="t-mid">natural slope (no unit)</text>
+  <line x1="70" y1="324" x2="770" y2="324" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="272" x2="770" y2="272" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="220" x2="770" y2="220" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="168" x2="770" y2="168" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="116" x2="770" y2="116" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="60" x2="70" y2="395" class="s-mid" stroke-width="2"/>
+  <line x1="70" y1="395" x2="770" y2="395" class="s-mid" stroke-width="2"/>
+  <text x="58" y="330" font-size="16" text-anchor="end" class="t-mid">−4</text>
+  <text x="58" y="278" font-size="16" text-anchor="end" class="t-mid">−2</text>
+  <text x="58" y="226" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="58" y="174" font-size="16" text-anchor="end" class="t-mid">2</text>
+  <text x="58" y="122" font-size="16" text-anchor="end" class="t-mid">4</text>
+  <text x="212" y="417" font-size="16" text-anchor="middle" class="t-mid">−8</text>
+  <text x="316" y="417" font-size="16" text-anchor="middle" class="t-mid">−4</text>
+  <text x="420" y="417" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="524" y="417" font-size="16" text-anchor="middle" class="t-mid">4</text>
+  <text x="628" y="417" font-size="16" text-anchor="middle" class="t-mid">8</text>
+  <g data-step="3">
+    <polygon points="77,363 191,363 763,77 649,77" class="f-panel"/>
+    <line x1="77" y1="363" x2="649" y2="77" class="s-acc" stroke-width="2" stroke-dasharray="8 6"/>
+    <line x1="191" y1="363" x2="763" y2="77" class="s-acc" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="100" y="124" font-size="18" class="t-acc">gap bounded by</text>
+    <text x="100" y="150" font-size="18" class="t-acc">c × volume / radius³</text>
+  </g>
+  <g data-step="2">
+    <path d="M134 363 L706 77" fill="none" class="draw s-fg" stroke-width="2" pathLength="1"/>
+    <text x="100" y="90" font-size="18">signature ≈ slope / 2</text>
+  </g>
+  <g data-step="1">
+    <circle cx="180" cy="324" r="5" class="f-fg"/>
+    <circle cx="205" cy="324" r="5" class="f-fg"/>
+    <circle cx="222" cy="324" r="5" class="f-fg"/>
+    <circle cx="250" cy="324" r="5" class="f-fg"/>
+    <circle cx="280" cy="272" r="5" class="f-fg"/>
+    <circle cx="305" cy="272" r="5" class="f-fg"/>
+    <circle cx="325" cy="272" r="5" class="f-fg"/>
+    <circle cx="350" cy="272" r="5" class="f-fg"/>
+    <circle cx="385" cy="220" r="5" class="f-fg"/>
+    <circle cx="405" cy="220" r="5" class="f-fg"/>
+    <circle cx="420" cy="220" r="5" class="f-fg"/>
+    <circle cx="440" cy="220" r="5" class="f-fg"/>
+    <circle cx="460" cy="220" r="5" class="f-fg"/>
+    <circle cx="490" cy="168" r="5" class="f-fg"/>
+    <circle cx="512" cy="168" r="5" class="f-fg"/>
+    <circle cx="530" cy="168" r="5" class="f-fg"/>
+    <circle cx="555" cy="168" r="5" class="f-fg"/>
+    <circle cx="595" cy="116" r="5" class="f-fg"/>
+    <circle cx="620" cy="116" r="5" class="f-fg"/>
+    <circle cx="640" cy="116" r="5" class="f-fg"/>
+    <circle cx="662" cy="116" r="5" class="f-fg"/>
+  </g>
+</svg>
