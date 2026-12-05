@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="24" y="40" font-size="18">Coût pour 1 000 requêtes ($)</text>
+<rect x="470" y="26" width="16" height="16" class="f-mid"/>
+<text x="494" y="40" font-size="16" class="t-mid">entrée : 2 000 tokens</text>
+<rect x="470" y="52" width="16" height="16" class="f-panel s-fg" stroke-width="1.5"/>
+<text x="494" y="66" font-size="16" class="t-mid">sortie : 500 tokens</text>
+<line x1="110" y1="320" x2="700" y2="320" class="s-line" stroke-width="1"/>
+<line x1="110" y1="260" x2="700" y2="260" class="s-line" stroke-width="1"/>
+<line x1="110" y1="200" x2="700" y2="200" class="s-line" stroke-width="1"/>
+<line x1="110" y1="140" x2="700" y2="140" class="s-line" stroke-width="1"/>
+<line x1="110" y1="80" x2="700" y2="80" class="s-line" stroke-width="1"/>
+<line x1="110" y1="80" x2="110" y2="380" class="s-mid" stroke-width="2"/>
+<line x1="110" y1="380" x2="700" y2="380" class="s-mid" stroke-width="2"/>
+<text x="100" y="385" font-size="16" text-anchor="end" class="t-mid">0</text>
+<text x="100" y="325" font-size="16" text-anchor="end" class="t-mid">2</text>
+<text x="100" y="265" font-size="16" text-anchor="end" class="t-mid">4</text>
+<text x="100" y="205" font-size="16" text-anchor="end" class="t-mid">6</text>
+<text x="100" y="145" font-size="16" text-anchor="end" class="t-mid">8</text>
+<text x="100" y="85" font-size="16" text-anchor="end" class="t-mid">10</text>
+<rect x="150" y="305" width="120" height="75" class="f-mid"/>
+<rect x="150" y="155" width="120" height="150" class="f-panel s-fg" stroke-width="1.5"/>
+<text x="210" y="145" font-size="18" text-anchor="middle">7,50 $</text>
+<text x="210" y="402" font-size="16" text-anchor="middle">2.5 Pro</text>
+<g data-step="2">
+<rect x="340" y="335" width="120" height="45" class="f-mid"/>
+<rect x="340" y="278.75" width="120" height="56.25" class="f-panel s-fg" stroke-width="1.5"/>
+<text x="400" y="270" font-size="18" text-anchor="middle">3,38 $</text>
+<text x="400" y="246" font-size="16" text-anchor="middle" class="t-mid">−55 %</text>
+<text x="400" y="402" font-size="16" text-anchor="middle">3.8 Flash</text>
+<text x="400" y="422" font-size="16" text-anchor="middle" class="t-mid">décembre 2026</text>
+</g>
+<g data-step="3">
+<rect x="530" y="290" width="120" height="90" class="f-mid"/>
+<rect x="530" y="177.5" width="120" height="112.5" class="f-panel s-fg" stroke-width="1.5"/>
+<line x1="270" y1="155" x2="650" y2="155" class="s-acc" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="590" y="172" font-size="18" text-anchor="middle">6,75 $</text>
+<text x="590" y="146" font-size="18" text-anchor="middle" class="t-acc">−10 %</text>
+<text x="590" y="402" font-size="16" text-anchor="middle">3.8 Flash</text>
+<text x="590" y="422" font-size="16" text-anchor="middle" class="t-mid">dès janvier 2027</text>
+</g>
+</svg>
