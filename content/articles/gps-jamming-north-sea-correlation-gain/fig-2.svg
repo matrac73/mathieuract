@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="60" y="48" font-size="18">Amplitude de la somme</text>
+  <line class="s-mid" x1="90" y1="390" x2="760" y2="390" stroke-width="1.5"/>
+  <line class="s-mid" x1="90" y1="390" x2="90" y2="65" stroke-width="1.5"/>
+  <text x="80" y="396" font-size="16" class="t-mid" text-anchor="end">0</text>
+  <text x="90" y="414" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <line class="s-mid" x1="410" y1="390" x2="410" y2="396" stroke-width="1.5"/>
+  <text x="410" y="414" font-size="16" class="t-mid" text-anchor="middle">500</text>
+  <line class="s-mid" x1="745" y1="390" x2="745" y2="396" stroke-width="1.5"/>
+  <text x="745" y="414" font-size="16" class="t-mid" text-anchor="middle">1 023</text>
+  <text x="410" y="440" font-size="16" class="t-mid" text-anchor="middle">N, nombre de valeurs additionnées</text>
+  <g data-step="1">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="2.5" d="M90,390 L96.4,380.8 L106,375.5 L122,369.4 L154,360.9 L218,348.9 L282,339.6 L346,331.8 L410,325 L474,318.8 L538,313 L602,307.7 L666,302.7 L744.7,297"/>
+    <text x="520" y="345" font-size="18" class="t-mid">bruit : √N</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M90,390 L744.7,92.4"/>
+    <text x="440" y="212" font-size="18" text-anchor="end">signal : 0,1 × N</text>
+  </g>
+  <g data-step="3">
+    <circle class="f-fg" cx="154" cy="360.9" r="6"/>
+    <line class="s-mid" x1="154" y1="390" x2="154" y2="396" stroke-width="1.5"/>
+    <text x="154" y="414" font-size="16" class="t-mid" text-anchor="middle">100</text>
+    <text x="172" y="382" font-size="16">N = 100 : égalité</text>
+  </g>
+  <g data-step="4">
+    <line class="s-line" x1="90" y1="92.4" x2="745" y2="92.4" stroke-width="1"/>
+    <line class="s-line" x1="90" y1="297" x2="745" y2="297" stroke-width="1"/>
+    <text x="80" y="98" font-size="16" class="t-mid" text-anchor="end">102</text>
+    <text x="80" y="303" font-size="16" class="t-mid" text-anchor="end">32</text>
+    <line class="s-acc" x1="745" y1="297" x2="745" y2="92.4" stroke-width="3.5"/>
+    <circle class="f-acc" cx="745" cy="92.4" r="6"/>
+    <circle class="f-acc" cx="745" cy="297" r="6"/>
+    <text x="730" y="240" font-size="18" class="t-acc" text-anchor="end">3,2 fois le bruit</text>
+  </g>
+</svg>

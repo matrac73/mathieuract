@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <g data-step="1">
+    <text x="60" y="48" font-size="18">Signal reçu : surtout du bruit</text>
+    <polyline class="s-mid" fill="none" stroke-width="2" points="60,107 70,73 80,100 90,123 100,80 110,92 120,114 130,68 140,103 150,84 160,119 170,89 180,66 190,110 200,97 210,77 220,122 230,86 240,108 250,71 260,101 270,116 280,81 290,93 300,124 310,75 320,105 330,88 340,112 350,69 360,98 370,118 380,83 390,65 400,109 410,91 420,121 430,78 440,104 450,74 460,96 470,113 480,67 490,102 500,85 510,120 520,90 530,72 540,111 550,94 560,115 570,79 580,106 590,70 600,99 610,123 620,82 630,87 640,117 650,76 660,95 670,110 680,68 690,101 700,83 710,119 720,92 730,114 740,73 750,104 760,81"/>
+  </g>
+  <g data-step="2">
+    <text x="60" y="166" font-size="18">Code connu du récepteur</text>
+    <path class="s-fg" fill="none" stroke-width="2.5" d="M60,185 H100 V215 H120 V185 H140 V215 H180 V185 H240 V215 H260 V185 H280 V215 H340 V185 H360 V215 H380 V185 H420 V215 H460 V185 H480 V215 H500 V185 H560 V215 H600 V185 H620 V215 H640 V185 H660 V215 H700 V185 H740 V215 H760"/>
+  </g>
+  <g data-step="3">
+    <text x="60" y="266" font-size="18">Ressemblance mesurée</text>
+    <line class="s-mid" x1="60" y1="400" x2="760" y2="400" stroke-width="1.5"/>
+    <text x="60" y="428" font-size="16" class="t-mid">0</text>
+    <text x="410" y="428" font-size="16" class="t-mid" text-anchor="middle">décalage testé du code</text>
+    <text x="760" y="428" font-size="16" class="t-mid" text-anchor="end">1 ms</text>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="60,386 80,382 100,389 120,384 140,380 160,388 180,385 200,381 220,387 240,383 260,390 280,384 300,381 320,387 340,385 360,380 380,388 400,383 420,386 440,382 460,388 480,384"/>
+    <polyline class="s-fg" fill="none" stroke-width="2" points="520,386 540,382 560,389 580,384 600,381 620,387 640,383 660,388 680,385 700,381 720,387 740,384 760,386"/>
+  </g>
+  <g data-step="4">
+    <polyline class="s-acc" fill="none" stroke-width="3.5" points="480,384 500,285 520,386"/>
+    <text x="528" y="300" font-size="18" class="t-acc">pic : code aligné</text>
+  </g>
+</svg>
