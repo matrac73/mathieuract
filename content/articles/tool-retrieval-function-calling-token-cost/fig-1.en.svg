@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+<text x="24" y="38" font-size="19">Structured output: 1 call</text>
+<rect x="40" y="54" width="150" height="76" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+<text x="115" y="98" font-size="18" text-anchor="middle">Code</text>
+<rect x="610" y="54" width="150" height="76" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+<text x="685" y="98" font-size="18" text-anchor="middle">Model</text>
+<text x="400" y="72" font-size="16" text-anchor="middle">text + schema of the answer</text>
+<line x1="200" y1="82" x2="590" y2="82" class="s-fg" stroke-width="2"/>
+<polygon points="600,82 588,76 588,88" class="f-fg"/>
+<line x1="210" y1="106" x2="600" y2="106" class="s-fg" stroke-width="2"/>
+<polygon points="200,106 212,100 212,112" class="f-fg"/>
+<text x="400" y="128" font-size="16" text-anchor="middle">JSON object matching the schema</text>
+<line x1="24" y1="154" x2="776" y2="154" class="s-line" stroke-width="1"/>
+<text x="24" y="186" font-size="19">Function calling: at least 2 calls</text>
+<rect x="40" y="202" width="150" height="228" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+<text x="115" y="300" font-size="18" text-anchor="middle">Code</text>
+<rect x="610" y="202" width="150" height="228" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+<text x="685" y="322" font-size="18" text-anchor="middle">Model</text>
+<g data-step="2">
+<text x="400" y="228" font-size="16" text-anchor="middle">question + tool schemas</text>
+<line x1="200" y1="238" x2="590" y2="238" class="s-fg" stroke-width="2"/>
+<polygon points="600,238 588,232 588,244" class="f-fg"/>
+<text x="400" y="272" font-size="16" text-anchor="middle">function name + arguments</text>
+<line x1="210" y1="282" x2="600" y2="282" class="s-fg" stroke-width="2"/>
+<polygon points="200,282 212,276 212,288" class="f-fg"/>
+</g>
+<g data-step="3">
+<text x="115" y="328" font-size="16" text-anchor="middle" class="t-mid">runs</text>
+<text x="115" y="348" font-size="16" text-anchor="middle" class="t-mid">the function</text>
+<text x="400" y="332" font-size="16" text-anchor="middle">result + schemas, once more</text>
+<line x1="200" y1="342" x2="590" y2="342" class="s-fg" stroke-width="2"/>
+<polygon points="600,342 588,336 588,348" class="f-fg"/>
+</g>
+<g data-step="4">
+<text x="400" y="390" font-size="16" text-anchor="middle" class="t-acc">final written answer</text>
+<line x1="210" y1="400" x2="600" y2="400" class="s-acc" stroke-width="2"/>
+<polygon points="200,400 212,394 212,406" class="f-acc"/>
+</g>
+</svg>
