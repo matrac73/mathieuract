@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+<text x="24" y="36" font-size="18" class="t-mid">nombre d'opérations (échelle log)</text>
+<line x1="110" y1="300" x2="760" y2="300" class="s-line" stroke-width="1"/>
+<line x1="110" y1="220" x2="760" y2="220" class="s-line" stroke-width="1"/>
+<line x1="110" y1="140" x2="760" y2="140" class="s-line" stroke-width="1"/>
+<line x1="110" y1="60" x2="760" y2="60" class="s-line" stroke-width="1"/>
+<line x1="110" y1="380" x2="760" y2="380" class="s-mid" stroke-width="2"/>
+<line x1="110" y1="380" x2="110" y2="50" class="s-mid" stroke-width="2"/>
+<text x="100" y="306" text-anchor="end" font-size="16" class="t-mid">2⁶⁴</text>
+<text x="100" y="226" text-anchor="end" font-size="16" class="t-mid">2¹²⁸</text>
+<text x="100" y="146" text-anchor="end" font-size="16" class="t-mid">2¹⁹²</text>
+<text x="100" y="66" text-anchor="end" font-size="16" class="t-mid">2²⁵⁶</text>
+<line x1="272.5" y1="380" x2="272.5" y2="388" class="s-mid" stroke-width="2"/>
+<line x1="435" y1="380" x2="435" y2="388" class="s-mid" stroke-width="2"/>
+<line x1="597.5" y1="380" x2="597.5" y2="388" class="s-mid" stroke-width="2"/>
+<line x1="760" y1="380" x2="760" y2="388" class="s-mid" stroke-width="2"/>
+<text x="272.5" y="410" text-anchor="middle" font-size="16" class="t-mid">2¹⁶</text>
+<text x="435" y="410" text-anchor="middle" font-size="16" class="t-mid">2³²</text>
+<text x="597.5" y="410" text-anchor="middle" font-size="16" class="t-mid">2⁴⁸</text>
+<text x="760" y="410" text-anchor="middle" font-size="16" class="t-mid">2⁶⁴</text>
+<text x="435" y="444" text-anchor="middle" font-size="18" class="t-mid">taille n de la matrice (échelle log)</text>
+<g data-step="1">
+<path d="M110,380 L760,220" fill="none" class="draw s-fg" stroke-width="2" pathLength="1"/>
+<path d="M110,380 L760,140" fill="none" class="draw s-fg" stroke-width="2" pathLength="1"/>
+<text x="690" y="262" font-size="18">n²</text>
+<text x="690" y="192" font-size="18">n³</text>
+</g>
+<g data-step="2">
+<path d="M110,379 L130.3,375 L150.6,360 L160.8,340 L170.9,300 L176,267 L181.1,220 L186.2,154 L191.3,60" fill="none" class="draw s-mid" stroke-width="3" pathLength="1"/>
+<text x="204" y="84" font-size="18" class="t-mid">2ⁿ : meilleure méthode connue</text>
+</g>
+<g data-step="3">
+<path d="M110,380 L150.6,372.1 L191.3,360 L272.5,329.6 L353.8,293.5 L384.2,278.8 L435,253 L516.3,209 L597.5,162 L678.8,112.3 L760,60" fill="none" class="draw s-acc" stroke-width="3" pathLength="1"/>
+<text x="665" y="112" text-anchor="end" font-size="18" class="t-acc">plancher prouvé</text>
+<text x="230" y="166" font-size="18" class="t-mid">coût réel du permanent :</text>
+<text x="230" y="190" font-size="18" class="t-mid">quelque part entre les deux</text>
+</g>
+<g data-step="4">
+<circle cx="384.2" cy="278.8" r="7" class="f-acc"/>
+<text x="372" y="254" text-anchor="end" font-size="16" class="t-acc">n = 2²⁷ : dépasse n³</text>
+</g>
+</svg>
