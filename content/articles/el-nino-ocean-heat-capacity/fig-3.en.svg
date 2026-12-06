@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="18" class="t-mid">mean air temperature (°C)</text>
+  <line x1="80" y1="380" x2="760" y2="380" class="s-mid" stroke-width="2"/>
+  <line x1="80" y1="380" x2="80" y2="60" class="s-mid" stroke-width="2"/>
+  <text x="760" y="415" font-size="18" text-anchor="end" class="t-mid">time (years)</text>
+  <line x1="80" y1="330" x2="760" y2="130" class="s-mid" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="100" y="200" font-size="18">trend: greenhouse effect</text>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M80,330 C97,330 97,300 115,300 C132,300 132,324 150,324 C170,324 170,268 190,268 C207,268 207,307 225,307 C242,307 242,265 260,265 C280,265 280,290 300,290 C320,290 320,228 340,228 C362,228 362,258 385,258 C402,258 402,215 420,215 C440,215 440,246 460,246 C480,246 480,182 500,182 C520,182 520,210 540,210 C557,210 557,144 575,144 C597,144 597,196 620,196 C640,196 640,150 660,150 C680,150 680,176 700,176 C730,176 730,115 760,115"/>
+  </g>
+  <g data-step="3">
+    <line x1="575" y1="146" x2="575" y2="184" class="s-acc" stroke-width="4"/>
+    <text x="560" y="120" font-size="18" text-anchor="middle" class="t-acc">El Niño: + 0.2 °C at most</text>
+  </g>
+  <g data-step="4">
+    <circle cx="460" cy="246" r="6" class="f-fg"/>
+    <text x="460" y="300" font-size="18" text-anchor="middle">La Niña: ocean absorbs</text>
+  </g>
+</svg>

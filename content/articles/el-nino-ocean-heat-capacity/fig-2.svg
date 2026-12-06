@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="18" class="t-mid">Énergie pour 1 °C, aires à l'échelle</text>
+  <rect x="60" y="80" width="320" height="320" class="f-panel s-fg" stroke-width="2"/>
+  <text x="220" y="230" font-size="22" text-anchor="middle">Océan</text>
+  <text x="220" y="262" font-size="18" text-anchor="middle" class="t-mono">5,9 × 10²¹ kJ</text>
+  <g data-step="2">
+    <rect x="470" y="390.6" width="9.4" height="9.4" class="f-acc"/>
+    <text x="500" y="345" font-size="18" class="t-mid">environ 1 000 fois moins</text>
+    <text x="500" y="375" font-size="22">Atmosphère</text>
+    <text x="500" y="400" font-size="18" class="t-mono">5,1 × 10¹⁸ kJ</text>
+  </g>
+  <g data-step="3">
+    <line x1="392" y1="145" x2="436" y2="145" class="s-acc" stroke-width="3"/>
+    <polygon points="450,145 434,137 434,153" class="f-acc"/>
+    <text x="470" y="120" font-size="22" class="t-acc">Air : + 0,2 °C</text>
+    <text x="470" y="155" font-size="22" class="t-acc">Océan : − 0,00017 °C</text>
+    <text x="470" y="190" font-size="18" class="t-mid">même quantité de chaleur</text>
+  </g>
+</svg>

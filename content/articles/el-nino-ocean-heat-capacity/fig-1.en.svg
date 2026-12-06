@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="18" class="t-mid">Equatorial Pacific, cross-section</text>
+  <rect x="60" y="200" width="680" height="190" class="f-panel s-mid" stroke-width="2"/>
+  <text x="400" y="370" font-size="18" text-anchor="middle" class="t-mid">cold water at depth</text>
+  <text x="60" y="425" font-size="18">West: Indonesia</text>
+  <text x="740" y="425" font-size="18" text-anchor="end">East: South America</text>
+  <g data-hide="2">
+    <line x1="640" y1="130" x2="180" y2="130" class="s-fg" stroke-width="6"/>
+    <polygon points="160,130 184,118 184,142" class="f-fg"/>
+    <text x="400" y="108" font-size="18" text-anchor="middle">strong trade winds, westward</text>
+  </g>
+  <g data-hide="3">
+    <path d="M60,200 L740,200 L740,215 Q400,240 60,320 Z" class="f-mid" fill-opacity="0.45"/>
+    <text x="80" y="250" font-size="18">warm water</text>
+    <line x1="700" y1="370" x2="700" y2="240" class="s-fg" stroke-width="3"/>
+    <polygon points="700,226 692,242 708,242" class="f-fg"/>
+    <text x="684" y="310" font-size="18" text-anchor="end">cold water rising</text>
+  </g>
+  <g data-step="2">
+    <line x1="480" y1="130" x2="336" y2="130" class="s-fg" stroke-width="2"/>
+    <polygon points="320,130 338,123 338,137" class="f-fg"/>
+    <text x="400" y="108" font-size="18" text-anchor="middle">weakened trade winds</text>
+  </g>
+  <g data-step="3">
+    <path d="M60,200 L740,200 L740,255 Q400,262 60,270 Z" class="f-mid" fill-opacity="0.45"/>
+    <text x="400" y="238" font-size="18" text-anchor="middle">warm water spreads east</text>
+  </g>
+  <g data-step="4">
+    <line x1="540" y1="192" x2="540" y2="152" class="s-acc" stroke-width="3"/>
+    <polygon points="540,140 532,154 548,154" class="f-acc"/>
+    <line x1="620" y1="192" x2="620" y2="152" class="s-acc" stroke-width="3"/>
+    <polygon points="620,140 612,154 628,154" class="f-acc"/>
+    <line x1="700" y1="192" x2="700" y2="152" class="s-acc" stroke-width="3"/>
+    <polygon points="700,140 692,154 708,154" class="f-acc"/>
+    <text x="740" y="70" font-size="18" text-anchor="end" class="t-acc">heat released to the air</text>
+  </g>
+</svg>
