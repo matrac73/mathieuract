@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="24" y="38" font-size="19">Tokens d'entrée, 128 outils déclarés</text>
+<text x="40" y="84" font-size="17">Tout envoyer : 1 appel</text>
+<text x="747" y="84" font-size="17" text-anchor="end">21 200 tokens</text>
+<rect x="40" y="96" width="67" height="44" class="f-mid"/>
+<rect x="107" y="96" width="640" height="44" class="f-panel s-fg" stroke-width="1.5"/>
+<text x="427" y="124" font-size="16" text-anchor="middle">128 schémas complets : 19 200</text>
+<text x="40" y="162" font-size="16" class="t-mid">contexte : 2 000</text>
+<g data-step="2">
+<text x="40" y="214" font-size="17">Différé, appel 1 : la recherche</text>
+<rect x="40" y="226" width="67" height="44" class="f-mid"/>
+<rect x="107" y="226" width="85" height="44" class="f-panel s-fg" stroke-width="1.5"/>
+<text x="206" y="254" font-size="16">128 noms et résumés : 2 560</text>
+</g>
+<g data-step="3">
+<text x="40" y="318" font-size="17">Différé, appel 2 : la fonction</text>
+<rect x="40" y="330" width="67" height="44" class="f-mid"/>
+<rect x="107" y="330" width="85" height="44" class="f-panel s-fg" stroke-width="1.5"/>
+<rect x="192" y="330" width="6" height="44" class="f-acc"/>
+<text x="212" y="358" font-size="16" class="t-acc">+ 1 schéma chargé : 150</text>
+<text x="40" y="416" font-size="18" class="t-acc">2 × 4 560 + 150 = 9 270 tokens, soit −56 %</text>
+</g>
+</svg>
