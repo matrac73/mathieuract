@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="140" y="42" text-anchor="middle" font-size="18" class="t-mid">2 × 2 matrix</text>
+<rect x="60" y="60" width="160" height="160" class="f-panel s-mid" stroke-width="2"/>
+<line x1="140" y1="60" x2="140" y2="220" class="s-line" stroke-width="2"/>
+<line x1="60" y1="140" x2="220" y2="140" class="s-line" stroke-width="2"/>
+<text x="100" y="108" text-anchor="middle" font-size="22">1</text>
+<text x="180" y="108" text-anchor="middle" font-size="22">2</text>
+<text x="100" y="188" text-anchor="middle" font-size="22">3</text>
+<text x="180" y="188" text-anchor="middle" font-size="22">4</text>
+<g data-step="1">
+<line x1="114" y1="116" x2="166" y2="168" class="s-fg" stroke-width="3"/>
+<line x1="166" y1="116" x2="114" y2="168" class="s-mid" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="270" y="105" font-size="18">solid diagonal: 1 × 4 = 4</text>
+<text x="270" y="140" font-size="18" class="t-mid">dashed diagonal: 2 × 3 = 6</text>
+</g>
+<g data-step="2">
+<text x="270" y="190" font-size="20">determinant: 4 − 6 = −2</text>
+</g>
+<g data-step="3">
+<text x="270" y="225" font-size="20" class="t-acc">permanent: 4 + 6 = 10</text>
+</g>
+<g data-step="4">
+<rect x="40" y="290" width="350" height="120" class="f-panel s-mid" stroke-width="2"/>
+<text x="215" y="322" text-anchor="middle" font-size="18">determinant, 100 × 100 matrix</text>
+<text x="215" y="354" text-anchor="middle" font-size="16" class="t-mid">known shortcut, about n³</text>
+<text x="215" y="390" text-anchor="middle" font-size="20">≈ 1 million operations</text>
+<rect x="410" y="290" width="350" height="120" class="f-panel s-acc" stroke-width="2"/>
+<text x="585" y="322" text-anchor="middle" font-size="18">permanent, 100 × 100 matrix</text>
+<text x="585" y="354" text-anchor="middle" font-size="16" class="t-mid">best known method, about 2ⁿ</text>
+<text x="585" y="390" text-anchor="middle" font-size="20" class="t-acc">≈ 10³⁰ operations</text>
+</g>
+</svg>

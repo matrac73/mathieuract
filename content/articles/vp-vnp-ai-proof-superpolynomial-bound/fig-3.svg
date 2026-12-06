@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect x="40" y="60" width="330" height="250" class="f-panel s-mid" stroke-width="2"/>
+<text x="205" y="92" text-anchor="middle" font-size="20">calcul algébrique</text>
+<text x="205" y="118" text-anchor="middle" font-size="16" class="t-mid">additions et multiplications</text>
+<ellipse cx="205" cy="215" rx="130" ry="75" fill="none" class="s-fg" stroke-width="2"/>
+<ellipse cx="150" cy="225" rx="50" ry="32" fill="none" class="s-fg" stroke-width="2"/>
+<text x="205" y="166" text-anchor="middle" font-size="18">VNP</text>
+<text x="150" y="231" text-anchor="middle" font-size="18">VP</text>
+<g data-step="2">
+<circle cx="262" cy="220" r="7" class="f-acc"/>
+<text x="262" y="252" text-anchor="middle" font-size="16" class="t-acc">permanent</text>
+<text x="205" y="345" text-anchor="middle" font-size="18" class="t-acc">VP ≠ VNP : annoncé le 23 novembre</text>
+</g>
+<g data-step="3">
+<rect x="430" y="60" width="330" height="250" class="f-panel s-mid" stroke-width="2"/>
+<text x="595" y="92" text-anchor="middle" font-size="20">calcul général</text>
+<text x="595" y="118" text-anchor="middle" font-size="16" class="t-mid">tests, bits, mémoire</text>
+<ellipse cx="595" cy="215" rx="130" ry="75" fill="none" class="s-fg" stroke-width="2"/>
+<ellipse cx="540" cy="225" rx="50" ry="32" fill="none" class="s-mid" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="595" y="166" text-anchor="middle" font-size="18">NP</text>
+<text x="540" y="231" text-anchor="middle" font-size="18">P</text>
+<text x="652" y="232" text-anchor="middle" font-size="22" class="t-mid">?</text>
+</g>
+<g data-step="4">
+<line x1="378" y1="215" x2="422" y2="215" class="s-mid" stroke-width="2"/>
+<line x1="389" y1="204" x2="411" y2="226" class="s-acc" stroke-width="3"/>
+<line x1="411" y1="204" x2="389" y2="226" class="s-acc" stroke-width="3"/>
+<text x="595" y="345" text-anchor="middle" font-size="18">P ≠ NP : toujours ouvert</text>
+<text x="400" y="400" text-anchor="middle" font-size="18" class="t-acc">le résultat ne traverse pas</text>
+</g>
+</svg>
