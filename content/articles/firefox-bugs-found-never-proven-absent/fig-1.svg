@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+<text x="24" y="40" font-size="18" class="t-mid">question posée</text>
+<text x="480" y="40" text-anchor="middle" font-size="18" class="t-mid">réponse « oui »</text>
+<text x="683" y="40" text-anchor="middle" font-size="18" class="t-mid">réponse « non »</text>
+<g data-step="1">
+<rect x="24" y="60" width="346" height="80" class="f-panel s-mid" stroke-width="2"/>
+<text x="40" y="93" font-size="18">Le code contient-il</text>
+<text x="40" y="120" font-size="18">le mot Turing ?</text>
+<rect x="390" y="60" width="180" height="80" class="f-panel s-fg" stroke-width="2"/>
+<text x="480" y="107" text-anchor="middle" font-size="18">en temps fini</text>
+<rect x="590" y="60" width="186" height="80" class="f-panel s-fg" stroke-width="2"/>
+<text x="683" y="107" text-anchor="middle" font-size="18">en temps fini</text>
+</g>
+<g data-step="2">
+<rect x="24" y="160" width="346" height="80" class="f-panel s-mid" stroke-width="2"/>
+<text x="40" y="193" font-size="18">Le programme affiche-t-il</text>
+<text x="40" y="220" font-size="18">Turing à l'exécution ?</text>
+<rect x="390" y="160" width="180" height="80" class="f-panel s-fg" stroke-width="2"/>
+<text x="480" y="207" text-anchor="middle" font-size="18">en temps fini</text>
+<rect x="590" y="160" width="186" height="80" class="s-mid" fill="none" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="683" y="207" text-anchor="middle" font-size="18" class="t-mid">attente sans fin</text>
+</g>
+<g data-step="3">
+<rect x="24" y="260" width="346" height="80" class="f-panel s-mid" stroke-width="2"/>
+<text x="40" y="293" font-size="18">Le programme plante-t-il</text>
+<text x="40" y="320" font-size="18">sur au moins une entrée ?</text>
+<rect x="390" y="260" width="180" height="80" class="f-panel s-fg" stroke-width="2"/>
+<text x="480" y="307" text-anchor="middle" font-size="18">une entrée suffit</text>
+<rect x="590" y="260" width="186" height="80" class="s-acc" fill="none" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="683" y="307" text-anchor="middle" font-size="18" class="t-acc">attente sans fin</text>
+</g>
+<g data-step="4">
+<text x="400" y="395" text-anchor="middle" font-size="20" class="t-acc">une faille se montre, son absence non</text>
+</g>
+</svg>
