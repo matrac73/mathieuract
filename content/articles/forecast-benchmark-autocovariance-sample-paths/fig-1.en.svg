@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="80" y="40" font-size="18" class="t-mid">Value of the series</text>
+  <line class="s-mid" x1="80" y1="395" x2="760" y2="395" stroke-width="1.5"/>
+  <text x="420" y="428" font-size="16" class="t-mid" text-anchor="middle">Forecast date (steps 1 to 21)</text>
+  <g data-step="1">
+    <rect class="f-panel" x="80" y="120" width="680" height="200"/>
+    <line class="s-mid" x1="80" y1="120" x2="760" y2="120" stroke-width="1.5"/>
+    <line class="s-mid" x1="80" y1="320" x2="760" y2="320" stroke-width="1.5"/>
+    <text x="760" y="108" font-size="16" class="t-mid" text-anchor="end">95% quantile</text>
+    <text x="760" y="342" font-size="16" class="t-mid" text-anchor="end">5% quantile</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M80,230 L114,220 L148,212 L182,222 L216,210 L250,198 L284,188 L318,196 L352,184 L386,176 L420,186 L454,198 L488,206 L522,218 L556,208 L590,222 L624,236 L658,248 L692,240 L726,252 L760,244"/>
+    <text x="80" y="72" font-size="18">real path, neighbouring values linked</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="2" d="M80,220 L114,165 L148,265 L182,200 L216,290 L250,180 L284,240 L318,150 L352,225 L386,280 L420,170 L454,250 L488,205 L522,300 L556,190 L590,145 L624,255 L658,210 L692,275 L726,175 L760,235"/>
+    <text x="80" y="100" font-size="18" class="t-acc">shuffled path, same law per date</text>
+  </g>
+  <g data-step="4">
+    <text x="80" y="372" font-size="18" class="t-acc">same score, 7 times more movement</text>
+  </g>
+</svg>
