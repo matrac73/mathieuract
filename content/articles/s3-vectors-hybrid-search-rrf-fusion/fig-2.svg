@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <line x1="90" y1="380" x2="770" y2="380" class="s-fg" stroke-width="1.5"/>
+  <line x1="90" y1="380" x2="90" y2="50" class="s-fg" stroke-width="1.5"/>
+  <line x1="90" y1="285.7" x2="770" y2="285.7" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="191.4" x2="770" y2="191.4" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="97.1" x2="770" y2="97.1" class="s-line" stroke-width="1"/>
+  <text x="24" y="34" font-size="17" class="t-mid">score RRF</text>
+  <text x="82" y="385" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="82" y="291" font-size="16" text-anchor="end" class="t-mid">0,01</text>
+  <text x="82" y="197" font-size="16" text-anchor="end" class="t-mid">0,02</text>
+  <text x="82" y="103" font-size="16" text-anchor="end" class="t-mid">0,03</text>
+  <text x="97" y="404" font-size="16" text-anchor="middle" class="t-mid">1</text>
+  <text x="224" y="404" font-size="16" text-anchor="middle" class="t-mid">20</text>
+  <text x="358" y="404" font-size="16" text-anchor="middle" class="t-mid">40</text>
+  <text x="626" y="404" font-size="16" text-anchor="middle" class="t-mid">80</text>
+  <text x="760" y="404" font-size="16" text-anchor="middle" class="t-mid">100</text>
+  <text x="770" y="436" font-size="17" text-anchor="end" class="t-mid">rang r dans la liste</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M96.7,225.4 L123.5,234.9 L157,245.3 L224,262.1 L291,275.2 L358,285.7 L425,294.3 L505.4,302.7 L559,307.5 L626,312.7 L693,317.1 L760,321.1"/>
+    <text x="530" y="352" font-size="17">une seule liste : 1/(60+r)</text>
+  </g>
+  <g data-step="2">
+    <line x1="90" y1="225.4" x2="770" y2="225.4" class="s-mid" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="96.7" cy="225.4" r="6" class="f-fg"/>
+    <text x="760" y="214" font-size="17" text-anchor="end" class="t-mid">1er d'une seule liste</text>
+    <text x="82" y="240" font-size="16" text-anchor="end">1/61</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M96.7,70.9 L123.5,89.9 L157,110.6 L190.5,128.6 L224,144.3 L291,170.5 L358,191.4 L425,208.6 L505.4,225.4 L559,234.9 L626,245.3 L693,254.3 L760,262.1"/>
+    <text x="400" y="150" font-size="17">même rang r dans les deux : 2/(60+r)</text>
+  </g>
+  <g data-step="4">
+    <line x1="505.4" y1="225.4" x2="505.4" y2="380" class="s-acc" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="505.4" cy="225.4" r="7" class="f-acc"/>
+    <text x="505" y="404" font-size="16" text-anchor="middle" class="t-acc">62</text>
+    <text x="440" y="38" font-size="18" text-anchor="middle" class="t-acc">Avant le rang 62, le consensus passe devant</text>
+  </g>
+</svg>
