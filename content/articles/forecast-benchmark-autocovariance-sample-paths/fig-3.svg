@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <line class="s-mid" x1="270" y1="360" x2="730" y2="360" stroke-width="1.5"/>
+  <line class="s-mid" x1="270" y1="40" x2="270" y2="360" stroke-width="1.5"/>
+  <text x="270" y="384" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <line class="s-mid" x1="500" y1="360" x2="500" y2="366" stroke-width="1.5"/>
+  <text x="500" y="384" font-size="16" class="t-mid" text-anchor="middle">50</text>
+  <line class="s-mid" x1="730" y1="360" x2="730" y2="366" stroke-width="1.5"/>
+  <text x="730" y="384" font-size="16" class="t-mid" text-anchor="middle">100</text>
+  <text x="500" y="414" font-size="16" class="t-mid" text-anchor="middle">Fenêtres de prévision réussies (%)</text>
+  <g data-step="1">
+    <text x="30" y="50" font-size="16" class="t-mid">Séries simulées</text>
+    <text x="30" y="88" font-size="18">Prévision exacte</text>
+    <rect class="f-fg" x="270" y="66" width="358.8" height="30"/>
+    <text x="640" y="88" font-size="18">78 %</text>
+  </g>
+  <g data-step="2">
+    <text x="30" y="138" font-size="18" class="t-acc">Copies mélangées</text>
+    <rect class="f-acc" x="270" y="116" width="32.2" height="13"/>
+    <rect class="f-acc" x="270" y="133" width="9.2" height="13"/>
+    <text x="316" y="138" font-size="18" class="t-acc">7 % et 2 %, même score</text>
+  </g>
+  <g data-step="3">
+    <text x="30" y="190" font-size="16" class="t-mid">Séries réelles de 2026</text>
+    <text x="30" y="228" font-size="18">Naïve saisonnière</text>
+    <rect class="f-mid" x="270" y="206" width="96.6" height="30"/>
+    <text x="380" y="228" font-size="18" class="t-mid">21 %</text>
+    <text x="30" y="278" font-size="18">Modèles de fondation</text>
+    <rect class="f-fg" x="270" y="256" width="69" height="30"/>
+    <rect class="f-mid" x="339" y="256" width="27.6" height="30"/>
+    <text x="380" y="278" font-size="18">15 à 21 %, erreur moitié moindre</text>
+  </g>
+  <g data-step="4">
+    <text x="30" y="328" font-size="18">Modèles corrigés</text>
+    <rect class="f-fg" x="270" y="306" width="151.8" height="30"/>
+    <rect class="f-mid" x="421.8" y="306" width="36.8" height="30"/>
+    <text x="472" y="328" font-size="18">33 à 41 %</text>
+  </g>
+</svg>
