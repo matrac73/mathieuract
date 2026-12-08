@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="44" font-size="18" class="t-mid">De la collection au contexte, en deux étages</text>
+  <g data-step="1">
+    <rect x="24" y="90" width="170" height="110" rx="8" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="109" y="138" font-size="19" text-anchor="middle">Collection</text>
+    <text x="109" y="168" font-size="16" text-anchor="middle" class="t-mid">8,8 M de passages</text>
+  </g>
+  <g data-step="2">
+    <text x="254" y="126" font-size="17" text-anchor="middle">BM25</text>
+    <line x1="202" y1="145" x2="300" y2="145" class="s-fg" stroke-width="2"/>
+    <path d="M300,145 L288,138 L288,152 Z" class="f-fg"/>
+    <rect x="315" y="90" width="170" height="110" rx="8" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="400" y="138" font-size="19" text-anchor="middle">100 candidats</text>
+    <text x="400" y="168" font-size="16" text-anchor="middle" class="t-mid">étage rapide</text>
+  </g>
+  <g data-step="3">
+    <text x="545" y="126" font-size="17" text-anchor="middle">reranker</text>
+    <line x1="493" y1="145" x2="591" y2="145" class="s-fg" stroke-width="2"/>
+    <path d="M591,145 L579,138 L579,152 Z" class="f-fg"/>
+    <rect x="606" y="90" width="170" height="110" rx="8" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="691" y="138" font-size="19" text-anchor="middle">10 premiers</text>
+    <text x="691" y="168" font-size="16" text-anchor="middle" class="t-mid">reclassés</text>
+    <text x="545" y="244" font-size="17" text-anchor="middle">100 lectures × 0,145 s = 14,5 s</text>
+  </g>
+  <g data-step="4">
+    <line x1="109" y1="204" x2="109" y2="316" class="s-acc" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M109,326 L102,312 L116,312 Z" class="f-acc"/>
+    <text x="24" y="362" font-size="18" class="t-acc">Reranker sur toute la collection :</text>
+    <text x="24" y="394" font-size="19" class="t-acc">8,8 M × 0,145 s ≈ 15 jours par question</text>
+  </g>
+</svg>
