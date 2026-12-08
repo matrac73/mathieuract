@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <line x1="60" y1="380" x2="740" y2="380" class="s-mid" stroke-width="2"/>
+  <line x1="60" y1="380" x2="60" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="230" y1="380" x2="230" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="400" y1="380" x2="400" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="570" y1="380" x2="570" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="380" x2="740" y2="388" class="s-mid" stroke-width="2"/>
+  <text x="60" y="406" font-size="16" text-anchor="middle" class="t-mid">−10</text>
+  <text x="230" y="406" font-size="16" text-anchor="middle" class="t-mid">−5</text>
+  <text x="400" y="406" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="570" y="406" font-size="16" text-anchor="middle" class="t-mid">+5</text>
+  <text x="740" y="406" font-size="16" text-anchor="middle" class="t-mid">+10</text>
+  <text x="400" y="434" font-size="17" text-anchor="middle" class="t-mid">index move over one session (%)</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M196,380 L230,379.7 L264,376.4 L281,370 L298,355.9 L315,329 L332,285.8 L349,228.3 L366,166.7 L383,118.4 L400,100 L417,118.4 L434,166.7 L451,228.3 L468,285.8 L485,329 L502,355.9 L519,370 L536,376.4 L570,379.7 L604,380"/>
+    <text x="500" y="120" font-size="18">Wednesday close: VIX 21.5</text>
+    <text x="500" y="144" font-size="18" class="t-mid">σ ≈ 1.4% per day</text>
+  </g>
+  <g data-step="2">
+    <line x1="236.8" y1="380" x2="236.8" y2="250" class="s-fg" stroke-width="2"/>
+    <text x="206" y="216" font-size="18">Thu −4.8%</text>
+    <text x="206" y="240" font-size="18" class="t-mid">1 in 4,000</text>
+  </g>
+  <g data-step="3">
+    <line x1="196" y1="380" x2="196" y2="150" class="s-fg" stroke-width="2"/>
+    <text x="40" y="110" font-size="18">Friday −6.0%</text>
+    <text x="40" y="134" font-size="18" class="t-mid">1 in 190,000</text>
+  </g>
+  <g data-step="4">
+    <path class="f-acc" d="M196,380 L196,365.4 L162,373.4 L128,377.4 L94,379.1 L60,379.7 L60,380 Z"/>
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M60,379.7 L94,379.1 L128,377.4 L162,373.4 L196,365.4 L230,351.3 L264,330.2 L298,303.5 L332,276 L366,254.9 L400,247 L434,254.9 L468,276 L502,303.5 L536,330.2 L570,351.3 L604,365.4 L638,373.4 L672,377.4 L706,379.1 L740,379.7"/>
+    <text x="540" y="226" font-size="18" class="t-acc">Friday close: VIX 45</text>
+    <text x="540" y="250" font-size="18" class="t-acc">σ ≈ 2.9% per day</text>
+    <text x="540" y="274" font-size="18" class="t-acc">−6%: 1 session in 55</text>
+  </g>
+</svg>

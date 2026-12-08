@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="50" font-size="17" class="t-mid">écart-type du rendement (%)</text>
+  <line x1="90" y1="320" x2="740" y2="320" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="260" x2="740" y2="260" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="200" x2="740" y2="200" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="140" x2="740" y2="140" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="80" x2="740" y2="80" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="380" x2="740" y2="380" class="s-mid" stroke-width="2"/>
+  <line x1="90" y1="380" x2="90" y2="70" class="s-mid" stroke-width="2"/>
+  <text x="80" y="386" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="80" y="326" font-size="16" text-anchor="end" class="t-mid">10</text>
+  <text x="80" y="266" font-size="16" text-anchor="end" class="t-mid">20</text>
+  <text x="80" y="206" font-size="16" text-anchor="end" class="t-mid">30</text>
+  <text x="80" y="146" font-size="16" text-anchor="end" class="t-mid">40</text>
+  <text x="80" y="86" font-size="16" text-anchor="end" class="t-mid">50</text>
+  <line x1="144.2" y1="380" x2="144.2" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="415" y1="380" x2="415" y2="388" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="380" x2="740" y2="388" class="s-mid" stroke-width="2"/>
+  <text x="90" y="406" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="144.2" y="406" font-size="16" text-anchor="middle" class="t-mid">1 mois</text>
+  <text x="415" y="406" font-size="16" text-anchor="middle" class="t-mid">6 mois</text>
+  <text x="740" y="406" font-size="16" text-anchor="middle" class="t-mid">1 an</text>
+  <text x="415" y="434" font-size="17" text-anchor="middle" class="t-mid">durée (séances de Bourse : 252 par an)</text>
+  <g data-step="1">
+    <circle cx="740" cy="108.1" r="7" class="f-fg"/>
+    <text x="726" y="96" font-size="18" text-anchor="end">VIX : 45 % sur un an</text>
+  </g>
+  <g data-step="2">
+    <line x1="90" y1="380" x2="740" y2="108.1" class="s-mid" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="500" y="290" font-size="17" class="t-mid">÷ 252 : 0,18 % par jour</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M90,380 L92.6,362.9 L95.2,355.8 L97.7,350.3 L102.9,341.7 L115.8,325.8 L144.2,301.5 L198.3,269 L252.5,244.1 L347.9,208.7 L415,187.8 L528.5,156.7 L631.7,131.8 L740,108.1"/>
+    <text x="110" y="150" font-size="18" class="t-acc">brownien : écart-type en √t</text>
+  </g>
+  <g data-step="4">
+    <circle cx="144.2" cy="301.5" r="6" class="f-acc"/>
+    <line x1="144.2" y1="294" x2="144.2" y2="238" class="s-mid" stroke-width="1"/>
+    <text x="110" y="230" font-size="18">1 mois : 13 %</text>
+    <circle cx="92.6" cy="362.9" r="6" class="f-acc"/>
+    <line x1="100" y1="363" x2="292" y2="363" class="s-mid" stroke-width="1"/>
+    <text x="300" y="369" font-size="18">1 jour : 2,9 %</text>
+  </g>
+</svg>
