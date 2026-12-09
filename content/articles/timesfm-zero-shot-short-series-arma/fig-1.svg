@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="100" y="50" font-size="18" class="t-mid">bande de hasard ±1,96/√T</text>
+  <line x1="100" y1="294.3" x2="740" y2="294.3" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="208.6" x2="740" y2="208.6" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="122.9" x2="740" y2="122.9" class="s-line" stroke-width="1"/>
+  <line x1="100" y1="80" x2="100" y2="380" class="s-mid" stroke-width="2"/>
+  <line x1="100" y1="380" x2="740" y2="380" class="s-mid" stroke-width="2"/>
+  <text x="90" y="386" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="90" y="300" font-size="16" text-anchor="end" class="t-mid">0,2</text>
+  <text x="90" y="214" font-size="16" text-anchor="end" class="t-mid">0,4</text>
+  <text x="90" y="129" font-size="16" text-anchor="end" class="t-mid">0,6</text>
+  <line x1="313.3" y1="380" x2="313.3" y2="387" class="s-mid" stroke-width="2"/>
+  <line x1="526.7" y1="380" x2="526.7" y2="387" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="380" x2="740" y2="387" class="s-mid" stroke-width="2"/>
+  <text x="100" y="406" font-size="16" text-anchor="middle" class="t-mid">10</text>
+  <text x="313.3" y="406" font-size="16" text-anchor="middle" class="t-mid">100</text>
+  <text x="526.7" y="406" font-size="16" text-anchor="middle" class="t-mid">1000</text>
+  <text x="736" y="406" font-size="16" text-anchor="middle" class="t-mid">10 000</text>
+  <text x="420" y="434" font-size="18" text-anchor="middle" class="t-mid">longueur T de la série (points, échelle log)</text>
+  <g data-step="4">
+    <rect x="100" y="80" width="364.6" height="300" class="f-acc" opacity="0.12"/>
+    <line x1="464.6" y1="80" x2="464.6" y2="380" class="s-acc" stroke-width="2"/>
+  </g>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M100,114.3 L137.6,157.3 L164.2,192.2 L201.8,226.6 L249.1,261.2 L313.3,296 L377.5,320.6 L464.6,342.9 L526.7,353.4 L590.9,361.2 L675.8,368.1 L740,371.6"/>
+  </g>
+  <g data-step="2">
+    <line x1="100" y1="251.4" x2="740" y2="251.4" class="s-mid" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="740" y="240" font-size="18" text-anchor="end" class="t-mid">effet réel à détecter : 0,3</text>
+    <line x1="249.1" y1="380" x2="249.1" y2="261.2" class="s-fg" stroke-width="1.5"/>
+    <circle cx="249.1" cy="261.2" r="6" class="f-fg"/>
+    <text x="262" y="215" font-size="18">T = 50 : ±0,28</text>
+  </g>
+  <g data-step="3">
+    <line x1="526.7" y1="380" x2="526.7" y2="353.4" class="s-fg" stroke-width="1.5"/>
+    <circle cx="526.7" cy="353.4" r="6" class="f-fg"/>
+    <text x="540" y="335" font-size="18">T = 1000 : ±0,06</text>
+  </g>
+  <g data-step="4">
+    <circle cx="464.6" cy="342.9" r="7" class="f-acc"/>
+    <text x="456" y="304" font-size="18" text-anchor="end" class="t-acc">±0,09</text>
+    <text x="150" y="110" font-size="18" class="t-acc">TimesFM lit 512 points au plus</text>
+  </g>
+</svg>
