@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="45" font-size="18" class="t-mid">prévision (écart à la moyenne)</text>
+  <line x1="90" y1="230" x2="740" y2="230" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="100" x2="740" y2="100" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="70" x2="90" y2="360" class="s-mid" stroke-width="2"/>
+  <line x1="90" y1="360" x2="740" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="78" y="106" font-size="16" text-anchor="end" class="t-mid">1</text>
+  <text x="78" y="236" font-size="16" text-anchor="end" class="t-mid">0,5</text>
+  <text x="78" y="366" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="120" y="390" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="195" y="390" font-size="16" text-anchor="middle" class="t-mid">1</text>
+  <text x="270" y="390" font-size="16" text-anchor="middle" class="t-mid">2</text>
+  <text x="345" y="390" font-size="16" text-anchor="middle" class="t-mid">3</text>
+  <text x="420" y="390" font-size="16" text-anchor="middle" class="t-mid">4</text>
+  <text x="495" y="390" font-size="16" text-anchor="middle" class="t-mid">5</text>
+  <text x="570" y="390" font-size="16" text-anchor="middle" class="t-mid">6</text>
+  <text x="645" y="390" font-size="16" text-anchor="middle" class="t-mid">7</text>
+  <text x="720" y="390" font-size="16" text-anchor="middle" class="t-mid">8</text>
+  <text x="420" y="428" font-size="18" text-anchor="middle" class="t-mid">horizon h (pas de temps)</text>
+  <g data-step="1">
+    <circle cx="120" cy="100" r="7" class="f-fg"/>
+    <text x="136" y="92" font-size="18">dernière valeur observée</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M120,100 L195,178 L270,232.6 L345,270.8 L420,297.6 L495,316.3 L570,329.4 L645,338.6 L720,345"/>
+    <circle cx="195" cy="178" r="5" class="f-fg"/>
+    <circle cx="270" cy="232.6" r="5" class="f-fg"/>
+    <circle cx="345" cy="270.8" r="5" class="f-fg"/>
+    <circle cx="420" cy="297.6" r="5" class="f-fg"/>
+    <circle cx="495" cy="316.3" r="5" class="f-fg"/>
+    <circle cx="570" cy="329.4" r="5" class="f-fg"/>
+    <circle cx="645" cy="338.6" r="5" class="f-fg"/>
+    <circle cx="720" cy="345" r="5" class="f-fg"/>
+    <text x="300" y="212" font-size="18">mémoire ρ = 0,7</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M120,100 L195,360 L720,360"/>
+    <circle cx="195" cy="360" r="6" class="f-acc"/>
+    <circle cx="270" cy="360" r="6" class="f-acc"/>
+    <circle cx="345" cy="360" r="6" class="f-acc"/>
+    <circle cx="420" cy="360" r="6" class="f-acc"/>
+    <circle cx="495" cy="360" r="6" class="f-acc"/>
+    <circle cx="570" cy="360" r="6" class="f-acc"/>
+    <circle cx="645" cy="360" r="6" class="f-acc"/>
+    <circle cx="720" cy="360" r="6" class="f-acc"/>
+    <text x="730" y="150" font-size="19" text-anchor="end" class="t-acc">sans mémoire, ρ = 0 :</text>
+    <text x="730" y="177" font-size="19" text-anchor="end" class="t-acc">prévision = moyenne</text>
+  </g>
+</svg>
