@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="17" class="t-mid">The check after the answer</text>
+  <rect x="24" y="70" width="210" height="76" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+  <text x="129" y="102" font-size="17" text-anchor="middle">Question</text>
+  <text x="129" y="126" font-size="17" text-anchor="middle">+ 17 passages</text>
+  <g data-step="1">
+    <line x1="234" y1="108" x2="278" y2="108" class="s-mid" stroke-width="2"/>
+    <polygon points="288,108 276,101 276,115" class="f-mid"/>
+    <rect x="290" y="70" width="200" height="76" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="390" y="102" font-size="17" text-anchor="middle">Proposed</text>
+    <text x="390" y="126" font-size="17" text-anchor="middle">answer</text>
+  </g>
+  <g data-step="2">
+    <line x1="490" y1="108" x2="530" y2="108" class="s-mid" stroke-width="2"/>
+    <polygon points="540,108 528,101 528,115" class="f-mid"/>
+    <rect x="542" y="70" width="234" height="76" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="659" y="102" font-size="17" text-anchor="middle">Second model:</text>
+    <text x="659" y="126" font-size="17" text-anchor="middle">quote the support</text>
+  </g>
+  <g data-step="3">
+    <line x1="659" y1="146" x2="659" y2="198" class="s-mid" stroke-width="2"/>
+    <polygon points="659,208 652,196 666,196" class="f-mid"/>
+    <rect x="440" y="210" width="336" height="76" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="608" y="242" font-size="17" text-anchor="middle">String test, no model:</text>
+    <text x="608" y="266" font-size="17" text-anchor="middle">120 characters word for word?</text>
+  </g>
+  <g data-step="4">
+    <path d="M440 248 L200 248 L200 322" fill="none" class="s-mid" stroke-width="2"/>
+    <polygon points="200,332 193,320 207,320" class="f-mid"/>
+    <rect x="60" y="334" width="280" height="70" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="200" y="364" font-size="17" text-anchor="middle">Yes: answer</text>
+    <text x="200" y="388" font-size="17" text-anchor="middle">with its quote</text>
+    <line x1="608" y1="286" x2="608" y2="322" class="s-acc" stroke-width="2"/>
+    <polygon points="608,332 601,320 615,320" class="f-acc"/>
+    <rect x="468" y="334" width="280" height="70" rx="6" class="f-panel s-acc" stroke-width="2"/>
+    <text x="608" y="364" font-size="17" text-anchor="middle" class="t-acc">No: rejected,</text>
+    <text x="608" y="388" font-size="17" text-anchor="middle" class="t-acc">"I don't know"</text>
+  </g>
+</svg>

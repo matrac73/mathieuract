@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+  <text x="90" y="40" font-size="17" class="t-mid">Réponses justes (%), 350 questions PubMedQA</text>
+  <line x1="90" y1="90" x2="776" y2="90" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="230" x2="776" y2="230" class="s-line" stroke-width="1"/>
+  <line x1="90" y1="370" x2="776" y2="370" class="s-fg" stroke-width="1.5"/>
+  <line x1="90" y1="370" x2="90" y2="70" class="s-fg" stroke-width="1.5"/>
+  <text x="80" y="376" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="80" y="236" font-size="16" text-anchor="end" class="t-mid">50</text>
+  <text x="80" y="96" font-size="16" text-anchor="end" class="t-mid">100</text>
+  <g data-step="1">
+    <rect x="140" y="208.4" width="110" height="161.6" class="f-mid"/>
+    <text x="195" y="198" font-size="18" text-anchor="middle">57,7</text>
+    <text x="195" y="394" font-size="16" text-anchor="middle" class="t-mid">de mémoire,</text>
+    <text x="195" y="414" font-size="16" text-anchor="middle" class="t-mid">sans document</text>
+  </g>
+  <g data-step="2">
+    <rect x="345" y="159.7" width="110" height="210.3" class="f-fg"/>
+    <text x="400" y="149" font-size="18" text-anchor="middle">75,1</text>
+    <text x="400" y="394" font-size="16" text-anchor="middle" class="t-mid">17 passages,</text>
+    <text x="400" y="414" font-size="16" text-anchor="middle" class="t-mid">source présente</text>
+  </g>
+  <g data-step="3">
+    <rect x="550" y="249.9" width="110" height="120.1" class="f-acc"/>
+    <text x="605" y="240" font-size="18" text-anchor="middle" class="t-acc">42,9</text>
+    <text x="605" y="394" font-size="16" text-anchor="middle" class="t-acc">17 passages,</text>
+    <text x="605" y="414" font-size="16" text-anchor="middle" class="t-acc">source absente</text>
+  </g>
+  <g data-step="4">
+    <line x1="90" y1="208.4" x2="776" y2="208.4" class="s-acc" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="776" y="448" font-size="17" text-anchor="end" class="t-acc">Sans la source, lire coûte 14,8 points</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+  <text x="24" y="36" font-size="17" class="t-mid">Accepted answers (%)</text>
+  <rect x="400" y="22" width="16" height="16" class="f-fg"/>
+  <text x="424" y="36" font-size="16" class="t-mid">source present</text>
+  <rect x="590" y="22" width="16" height="16" class="f-mid"/>
+  <text x="614" y="36" font-size="16" class="t-mid">source absent</text>
+  <line x1="80" y1="100" x2="776" y2="100" class="s-line" stroke-width="1"/>
+  <line x1="80" y1="230" x2="776" y2="230" class="s-line" stroke-width="1"/>
+  <line x1="80" y1="360" x2="776" y2="360" class="s-fg" stroke-width="1.5"/>
+  <line x1="80" y1="360" x2="80" y2="80" class="s-fg" stroke-width="1.5"/>
+  <text x="70" y="366" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="70" y="236" font-size="16" text-anchor="end" class="t-mid">50</text>
+  <text x="70" y="106" font-size="16" text-anchor="end" class="t-mid">100</text>
+  <g data-step="1">
+    <rect x="120" y="167.6" width="60" height="192.4" class="f-fg"/>
+    <text x="150" y="158" font-size="18" text-anchor="middle">74</text>
+    <rect x="190" y="341.8" width="60" height="18.2" class="f-mid"/>
+    <text x="220" y="332" font-size="18" text-anchor="middle">7</text>
+    <text x="185" y="386" font-size="16" text-anchor="middle" class="t-mid">separate</text>
+    <text x="185" y="406" font-size="16" text-anchor="middle" class="t-mid">verifier</text>
+  </g>
+  <g data-step="2">
+    <rect x="350" y="102.6" width="60" height="257.4" class="f-fg"/>
+    <text x="380" y="93" font-size="18" text-anchor="middle">99</text>
+    <rect x="420" y="224.8" width="60" height="135.2" class="f-mid"/>
+    <text x="450" y="215" font-size="18" text-anchor="middle">52</text>
+    <text x="415" y="386" font-size="16" text-anchor="middle" class="t-mid">quote in the</text>
+    <text x="415" y="406" font-size="16" text-anchor="middle" class="t-mid">same call</text>
+  </g>
+  <g data-step="3">
+    <rect x="610" y="178" width="60" height="182" class="f-acc"/>
+    <text x="640" y="168" font-size="18" text-anchor="middle" class="t-acc">70</text>
+    <text x="640" y="386" font-size="16" text-anchor="middle" class="t-acc">falsified</text>
+    <text x="640" y="406" font-size="16" text-anchor="middle" class="t-acc">source</text>
+    <text x="776" y="448" font-size="17" text-anchor="end" class="t-acc">An exact quote does not make the passage true</text>
+  </g>
+</svg>
