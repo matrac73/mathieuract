@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+  <text x="30" y="40" font-size="18" class="t-mid">charge accumulated in the pixel</text>
+  <line x1="100" y1="60" x2="100" y2="390" class="s-mid" stroke-width="1.5"/>
+  <line x1="100" y1="390" x2="760" y2="390" class="s-mid" stroke-width="1.5"/>
+  <text x="140" y="414" font-size="16" text-anchor="middle" class="t-mid">1</text>
+  <text x="220" y="414" font-size="16" text-anchor="middle" class="t-mid">2</text>
+  <text x="300" y="414" font-size="16" text-anchor="middle" class="t-mid">3</text>
+  <text x="380" y="414" font-size="16" text-anchor="middle" class="t-mid">4</text>
+  <text x="460" y="414" font-size="16" text-anchor="middle" class="t-mid">5</text>
+  <text x="540" y="414" font-size="16" text-anchor="middle" class="t-mid">6</text>
+  <text x="620" y="414" font-size="16" text-anchor="middle" class="t-mid">7</text>
+  <text x="700" y="414" font-size="16" text-anchor="middle" class="t-mid">8</text>
+  <text x="430" y="444" font-size="18" text-anchor="middle" class="t-mid">readout number during the exposure</text>
+  <path d="M140,368 L700,214" fill="none" class="s-mid" stroke-width="2"/>
+  <circle cx="140" cy="368" r="5" class="f-mid"/>
+  <circle cx="220" cy="346" r="5" class="f-mid"/>
+  <circle cx="300" cy="324" r="5" class="f-mid"/>
+  <circle cx="380" cy="302" r="5" class="f-mid"/>
+  <circle cx="460" cy="280" r="5" class="f-mid"/>
+  <circle cx="540" cy="258" r="5" class="f-mid"/>
+  <circle cx="620" cy="236" r="5" class="f-mid"/>
+  <circle cx="700" cy="214" r="5" class="f-mid"/>
+  <text x="470" y="336" font-size="18" class="t-mid">no incident: a steady rise</text>
+  <g data-step="2">
+    <path d="M140,368 L380,302 L460,170 L700,104" fill="none" class="draw s-fg" pathLength="1" stroke-width="2.5"/>
+    <circle cx="460" cy="170" r="5" class="f-fg"/>
+    <circle cx="540" cy="148" r="5" class="f-fg"/>
+    <circle cx="620" cy="126" r="5" class="f-fg"/>
+    <circle cx="700" cy="104" r="5" class="f-fg"/>
+    <text x="125" y="120" font-size="18">with a cosmic ray: a jump</text>
+  </g>
+  <g data-step="3">
+    <line x1="380" y1="302" x2="460" y2="170" class="s-acc" stroke-width="5"/>
+    <text x="125" y="160" font-size="18" class="t-acc">jump spotted and discarded</text>
+    <text x="125" y="190" font-size="18" class="t-acc">slope measured before and after</text>
+  </g>
+</svg>

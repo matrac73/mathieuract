@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="30" y="40" font-size="18" class="t-mid">niveau du pixel</text>
+  <line x1="95" y1="260" x2="760" y2="260" class="s-line" stroke-width="1"/>
+  <line x1="95" y1="140" x2="760" y2="140" class="s-line" stroke-width="1"/>
+  <line x1="95" y1="60" x2="95" y2="380" class="s-mid" stroke-width="1.5"/>
+  <line x1="95" y1="380" x2="760" y2="380" class="s-mid" stroke-width="1.5"/>
+  <text x="85" y="386" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="85" y="266" font-size="16" text-anchor="end" class="t-mid">100</text>
+  <text x="85" y="146" font-size="16" text-anchor="end" class="t-mid">200</text>
+  <text x="135" y="402" font-size="16" text-anchor="middle" class="t-mid">1</text>
+  <text x="205" y="402" font-size="16" text-anchor="middle" class="t-mid">2</text>
+  <text x="275" y="402" font-size="16" text-anchor="middle" class="t-mid">3</text>
+  <text x="345" y="402" font-size="16" text-anchor="middle" class="t-mid">4</text>
+  <text x="415" y="402" font-size="16" text-anchor="middle" class="t-mid">5</text>
+  <text x="485" y="402" font-size="16" text-anchor="middle" class="t-mid">6</text>
+  <text x="555" y="402" font-size="16" text-anchor="middle" class="t-mid">7</text>
+  <text x="625" y="402" font-size="16" text-anchor="middle" class="t-mid">8</text>
+  <text x="695" y="402" font-size="16" text-anchor="middle" class="t-mid">9</text>
+  <text x="427" y="432" font-size="18" text-anchor="middle" class="t-mid">position sur une ligne de l'image (pixels)</text>
+  <path d="M100,367 H170 V308 H240 V367 H380 V80 H450 V367 H730" fill="none" class="s-mid" stroke-width="2.5"/>
+  <line x1="470" y1="99" x2="500" y2="99" class="s-mid" stroke-width="2.5"/>
+  <text x="510" y="105" font-size="18" class="t-mid">image brute : impact à 250</text>
+  <text x="205" y="298" font-size="18" text-anchor="middle" class="t-mid">étoile faible : 60</text>
+  <text x="600" y="352" font-size="18" class="t-mid">ciel : 11</text>
+  <g data-step="2">
+    <path d="M100,360 H310 V335 H520 V367 H730" fill="none" class="draw s-fg" pathLength="1" stroke-width="3"/>
+    <line x1="470" y1="164" x2="500" y2="164" class="s-fg" stroke-width="3"/>
+    <text x="510" y="170" font-size="18">moyenne : 37 sur 3 pixels</text>
+  </g>
+  <g data-step="3">
+    <path d="M100,367 H730" fill="none" class="draw s-acc" pathLength="1" stroke-width="4"/>
+    <line x1="470" y1="209" x2="500" y2="209" class="s-acc" stroke-width="4"/>
+    <text x="510" y="215" font-size="18" class="t-acc">médiane : 11 partout</text>
+  </g>
+  <g data-step="4">
+    <rect x="162" y="304" width="86" height="70" class="s-acc f-none" stroke-width="2"/>
+    <text x="205" y="246" font-size="18" text-anchor="middle" class="t-acc">effacée elle aussi</text>
+  </g>
+</svg>
