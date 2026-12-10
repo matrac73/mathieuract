@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+<text x="40" y="48" font-size="18">Exécutable : un bloc par fichier objet</text>
+<g class="s-fg f-panel">
+<rect x="40" y="70" width="120" height="60"/>
+<rect x="160" y="70" width="120" height="60"/>
+<rect x="280" y="70" width="120" height="60"/>
+<rect x="400" y="70" width="120" height="60"/>
+<rect x="520" y="70" width="120" height="60"/>
+<rect x="640" y="70" width="120" height="60"/>
+</g>
+<g font-size="18" text-anchor="middle" class="t-mono">
+<text x="100" y="107">a.o</text>
+<text x="220" y="107">b.o</text>
+<text x="340" y="107">c.o</text>
+<text x="460" y="107">d.o</text>
+<text x="580" y="107">e.o</text>
+<text x="700" y="107">f.o</text>
+</g>
+<g data-step="2">
+<rect x="280" y="70" width="120" height="60" fill="none" class="s-acc" stroke-width="3"/>
+<text x="340" y="160" font-size="18" text-anchor="middle" class="t-acc">c.o est modifié</text>
+</g>
+<g data-step="3">
+<text x="40" y="218" font-size="18">Édition complète : 6 blocs refaits</text>
+<g class="s-fg f-mid">
+<rect x="40" y="232" width="120" height="50"/>
+<rect x="160" y="232" width="120" height="50"/>
+<rect x="280" y="232" width="120" height="50"/>
+<rect x="400" y="232" width="120" height="50"/>
+<rect x="520" y="232" width="120" height="50"/>
+<rect x="640" y="232" width="120" height="50"/>
+</g>
+</g>
+<g data-step="4">
+<text x="40" y="334" font-size="18" class="t-acc">Édition incrémentale : 1 bloc refait</text>
+<g class="s-mid" fill="none">
+<rect x="40" y="348" width="120" height="50"/>
+<rect x="160" y="348" width="120" height="50"/>
+<rect x="400" y="348" width="120" height="50"/>
+<rect x="520" y="348" width="120" height="50"/>
+<rect x="640" y="348" width="120" height="50"/>
+</g>
+<rect x="280" y="348" width="120" height="50" class="s-acc f-acc"/>
+<text x="40" y="432" font-size="18" class="t-mid">si les autres adresses ne bougent pas</text>
+</g>
+</svg>

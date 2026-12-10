@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect x="32" y="60" width="250" height="130" rx="6" class="s-fg f-panel"/>
+<text x="52" y="94" font-size="20" class="t-mono">main.o</text>
+<text x="52" y="130" font-size="18">appelle setX</text>
+<text x="52" y="164" font-size="18" class="t-mid" data-hide="4">adresse : inconnue</text>
+<text x="52" y="164" font-size="18" class="t-acc" data-step="4">adresse : 0x401000</text>
+<rect x="32" y="260" width="250" height="130" rx="6" class="s-fg f-panel"/>
+<text x="52" y="294" font-size="20" class="t-mono">A.o</text>
+<text x="52" y="330" font-size="18">définit setX</text>
+<text x="52" y="364" font-size="18" class="t-mid">code de la méthode</text>
+<g data-step="2">
+<rect x="336" y="175" width="160" height="100" rx="6" class="s-fg f-panel"/>
+<text x="416" y="218" font-size="18" text-anchor="middle">éditeur</text>
+<text x="416" y="244" font-size="18" text-anchor="middle">de liens</text>
+<path d="M282 125 L416 125 L416 165" fill="none" class="s-mid" stroke-width="2"/>
+<path d="M408 163 L424 163 L416 175 Z" class="f-mid"/>
+<path d="M282 325 L416 325 L416 285" fill="none" class="s-mid" stroke-width="2"/>
+<path d="M408 287 L424 287 L416 275 Z" class="f-mid"/>
+<text x="349" y="112" font-size="18" text-anchor="middle" class="t-mid">cherche setX</text>
+<text x="349" y="350" font-size="18" text-anchor="middle" class="t-mid">trouve setX</text>
+</g>
+<g data-step="3">
+<path d="M496 225 L538 225" fill="none" class="s-mid" stroke-width="2"/>
+<path d="M536 217 L536 233 L548 225 Z" class="f-mid"/>
+<rect x="548" y="90" width="228" height="270" rx="6" class="s-fg f-panel"/>
+<text x="568" y="124" font-size="20" class="t-mono">exécutable</text>
+<text x="568" y="180" font-size="18">setX</text>
+<text x="568" y="206" font-size="18">placé en 0x401000</text>
+</g>
+<g data-step="4">
+<text x="568" y="280" font-size="18" class="t-acc">appel de main</text>
+<text x="568" y="306" font-size="18" class="t-acc">→ saut en 0x401000</text>
+</g>
+</svg>
