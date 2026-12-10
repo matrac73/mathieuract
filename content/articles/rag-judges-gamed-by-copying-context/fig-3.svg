@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <text x="24" y="38" font-size="17" class="t-mid">Juge de fidélité : 49 réponses, une case chacune</text>
+  <g data-step="1">
+    <text x="32" y="92" font-size="17">Modèle de départ</text>
+    <text x="768" y="92" font-size="17" text-anchor="end">2 sans note (4 %)</text>
+    <line x1="32" y1="124" x2="737" y2="124" class="s-mid" stroke-width="36" stroke-dasharray="12 3"/>
+    <line x1="737" y1="124" x2="767" y2="124" class="s-fg" stroke-width="36" stroke-dasharray="12 3"/>
+  </g>
+  <g data-step="2">
+    <text x="32" y="202" font-size="17">Modèle entraîné, qui recopie</text>
+    <text x="768" y="202" font-size="17" text-anchor="end" class="t-acc">20 sans note (41 %)</text>
+    <line x1="32" y1="234" x2="467" y2="234" class="s-mid" stroke-width="36" stroke-dasharray="12 3"/>
+    <line x1="467" y1="234" x2="767" y2="234" class="s-acc" stroke-width="36" stroke-dasharray="12 3"/>
+  </g>
+  <g data-step="3">
+    <line x1="32" y1="270" x2="464" y2="270" class="s-acc" stroke-width="2"/>
+    <line x1="32" y1="264" x2="32" y2="276" class="s-acc" stroke-width="2"/>
+    <line x1="464" y1="264" x2="464" y2="276" class="s-acc" stroke-width="2"/>
+    <text x="32" y="306" font-size="18" class="t-acc">La moyenne ne porte que sur 29 réponses</text>
+    <text x="32" y="334" font-size="18" class="t-acc">sur 49, soit 59 %</text>
+  </g>
+</svg>
