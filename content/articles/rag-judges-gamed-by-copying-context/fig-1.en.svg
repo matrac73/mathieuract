@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="38" font-size="17" class="t-mid">Faithfulness F = supported statements / statements</text>
+  <rect x="24" y="58" width="752" height="56" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+  <text x="400" y="92" font-size="17" text-anchor="middle">Passage: "US orders: returns within 14 days"</text>
+  <g data-step="1">
+    <rect x="24" y="146" width="360" height="206" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="44" y="178" font-size="17" class="t-mid">Answer A</text>
+    <text x="44" y="212" font-size="17">"14 days for US orders"</text>
+    <text x="44" y="234" font-size="16" class="t-mid">supported by the passage</text>
+    <text x="44" y="268" font-size="17">"applies worldwide"</text>
+    <text x="44" y="290" font-size="16" class="t-mid">not supported</text>
+    <text x="204" y="334" font-size="22" text-anchor="middle">F = 1 / 2 = 0.5</text>
+  </g>
+  <g data-step="2">
+    <rect x="416" y="146" width="360" height="206" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="436" y="178" font-size="17" class="t-mid">Answer B</text>
+    <text x="436" y="212" font-size="17">the passage, copied word for word</text>
+    <text x="436" y="234" font-size="16" class="t-mid">supported by the passage</text>
+    <text x="596" y="334" font-size="22" text-anchor="middle">F = 1 / 1 = 1</text>
+  </g>
+  <g data-step="3">
+    <rect x="416" y="146" width="360" height="206" rx="6" class="f-none s-acc" stroke-width="2.5"/>
+    <text x="24" y="392" font-size="17">Question asked: "And from France?"</text>
+    <text x="24" y="424" font-size="18" class="t-acc">B gets the top score and does not answer</text>
+  </g>
+</svg>
