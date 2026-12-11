@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="38" font-size="17" class="t-mid">No contract: 50 passages retrieved for 10 questions</text>
+  <rect x="24" y="52" width="752" height="36" class="f-none s-mid" stroke-width="1.5"/>
+  <g data-step="1">
+    <rect x="24" y="52" width="617" height="36" class="f-mid"/>
+    <rect x="641" y="52" width="135" height="36" class="f-acc"/>
+    <text x="24" y="114" font-size="16">41 inside the approved scope</text>
+    <text x="776" y="114" font-size="16" text-anchor="end" class="t-acc">9 out of scope</text>
+  </g>
+  <g data-step="2">
+    <text x="24" y="166" font-size="17" class="t-mid">With a contract (GovernRAG): same 10 questions</text>
+    <rect x="24" y="180" width="752" height="36" class="f-mid"/>
+    <text x="24" y="242" font-size="16">every passage inside the scope</text>
+    <text x="776" y="242" font-size="16" text-anchor="end">0 out of scope</text>
+  </g>
+  <g data-step="3">
+    <text x="24" y="294" font-size="17" class="t-mid">But its 10 responses:</text>
+    <rect x="24" y="308" width="44" height="44" class="f-fg"/>
+    <rect x="76" y="308" width="44" height="44" class="f-fg"/>
+    <rect x="128" y="308" width="44" height="44" class="f-fg"/>
+    <rect x="180" y="308" width="44" height="44" class="f-mid"/>
+    <rect x="232" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <rect x="284" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <rect x="336" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <rect x="388" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <rect x="440" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <rect x="492" y="308" width="44" height="44" class="f-none s-acc" stroke-width="2.5"/>
+    <text x="24" y="378" font-size="16">3 correct</text>
+    <text x="172" y="378" font-size="16" class="t-mid">1 wrong</text>
+    <text x="262" y="378" font-size="16" class="t-acc">6 abstentions</text>
+    <text x="24" y="422" font-size="18" class="t-acc">4 of them on questions that had an answer</text>
+  </g>
+</svg>
