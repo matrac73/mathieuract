@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+<text x="24" y="36" font-size="18" class="t-mid">90% margin (points)</text>
+<line x1="100" y1="50" x2="100" y2="360" class="s-fg" stroke-width="2"/>
+<line x1="100" y1="360" x2="760" y2="360" class="s-fg" stroke-width="2"/>
+<g class="s-line" stroke-width="1">
+<line x1="100" y1="300" x2="760" y2="300"/>
+<line x1="100" y1="240" x2="760" y2="240"/>
+<line x1="100" y1="180" x2="760" y2="180"/>
+<line x1="100" y1="120" x2="760" y2="120"/>
+<line x1="100" y1="60" x2="760" y2="60"/>
+</g>
+<g font-size="16" text-anchor="end" class="t-mid">
+<text x="90" y="365">0</text>
+<text x="90" y="305">2</text>
+<text x="90" y="245">4</text>
+<text x="90" y="185">6</text>
+<text x="90" y="125">8</text>
+<text x="90" y="65">10</text>
+</g>
+<g class="s-fg" stroke-width="2">
+<line x1="260" y1="360" x2="260" y2="368"/>
+<line x1="420" y1="360" x2="420" y2="368"/>
+<line x1="580" y1="360" x2="580" y2="368"/>
+<line x1="740" y1="360" x2="740" y2="368"/>
+</g>
+<g font-size="16" text-anchor="middle" class="t-mid">
+<text x="260" y="388">1,000</text>
+<text x="420" y="388">2,000</text>
+<text x="580" y="388">3,000</text>
+<text x="740" y="388">4,000</text>
+</g>
+<text x="430" y="416" font-size="18" text-anchor="middle" class="t-mid">number of judgments n</text>
+<path d="M110.9,60 L112.8,84.1 L116,113.3 L119.2,134.8 L124,158.5 L132,185.5 L150.4,221 L180,249.7 L220,269.9 L260,282 L340,296.3 L420,304.8 L500,310.7 L567.5,314.4 L660,318.3 L740,321" fill="none" class="s-fg" stroke-width="3"/>
+<text x="740" y="76" font-size="18" text-anchor="end">margin ≈ 82 / √n</text>
+<g data-step="2">
+<circle cx="150.4" cy="221" r="7" class="f-fg"/>
+<text x="168" y="176" font-size="18">one model: 315 judgments</text>
+<text x="168" y="200" font-size="18">margin ± 4.6 points</text>
+</g>
+<g data-step="3">
+<circle cx="567.5" cy="314.4" r="7" class="f-fg"/>
+<text x="567" y="250" font-size="18" text-anchor="middle">nine models: 2,922 judgments</text>
+<text x="567" y="274" font-size="18" text-anchor="middle">margin ± 1.5 points</text>
+</g>
+<g data-step="4">
+<line x1="150.4" y1="221" x2="150.4" y2="360" class="s-acc" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="567.5" y1="314.4" x2="567.5" y2="360" class="s-acc" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="150.4" y1="340" x2="553" y2="340" class="s-acc" stroke-width="3"/>
+<path d="M567,340 L553,333 L553,347 Z" class="f-acc"/>
+<circle cx="150.4" cy="221" r="7" class="f-acc"/>
+<circle cx="567.5" cy="314.4" r="7" class="f-acc"/>
+<text x="290" y="332" font-size="18" text-anchor="middle" class="t-acc">judgments × 9</text>
+<text x="740" y="130" font-size="20" text-anchor="end" class="t-acc">9 times more judgments,</text>
+<text x="740" y="158" font-size="20" text-anchor="end" class="t-acc">margin divided by 3</text>
+</g>
+</svg>
