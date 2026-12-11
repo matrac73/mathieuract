@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect x="60" y="30" width="680" height="60" rx="8" class="f-panel s-fg"/>
+  <text x="400" y="67" font-size="20" text-anchor="middle">Software: systems and applications</text>
+  <text x="400" y="128" font-size="18" text-anchor="middle" class="t-mid">instruction set: the contract between the two</text>
+  <rect x="60" y="350" width="680" height="60" rx="8" class="f-panel s-fg"/>
+  <text x="400" y="387" font-size="20" text-anchor="middle">Processor circuits</text>
+  <g data-step="1">
+    <rect x="60" y="150" width="210" height="110" rx="8" class="f-none s-fg"/>
+    <text x="165" y="200" font-size="22" text-anchor="middle">16-bit</text>
+    <text x="165" y="232" font-size="16" text-anchor="middle" class="t-mid">8086, 1978</text>
+  </g>
+  <g data-step="2">
+    <rect x="295" y="150" width="210" height="110" rx="8" class="f-none s-fg"/>
+    <text x="400" y="200" font-size="22" text-anchor="middle">32-bit</text>
+    <text x="400" y="232" font-size="16" text-anchor="middle" class="t-mid">added later</text>
+  </g>
+  <g data-step="3">
+    <rect x="530" y="150" width="210" height="110" rx="8" class="f-none s-fg"/>
+    <text x="635" y="200" font-size="22" text-anchor="middle">64-bit</text>
+    <text x="635" y="232" font-size="16" text-anchor="middle" class="t-mid">current systems</text>
+  </g>
+  <g data-step="4">
+    <path d="M70 160 L260 250 M260 160 L70 250" pathLength="1" class="draw s-acc" fill="none" stroke-width="3"/>
+    <rect x="530" y="150" width="210" height="110" rx="8" class="f-none s-acc" stroke-width="3"/>
+    <text x="165" y="300" font-size="16" text-anchor="middle" class="t-acc">removed</text>
+    <text x="400" y="300" font-size="16" text-anchor="middle" class="t-acc">applications only</text>
+    <text x="635" y="300" font-size="16" text-anchor="middle" class="t-acc">only mode at start-up</text>
+  </g>
+</svg>
