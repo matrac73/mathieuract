@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="48" font-size="20" class="t-mid">Today</text>
+  <g data-step="1">
+    <text x="40" y="88" font-size="16">power on</text>
+    <path d="M115 98 L115 122" pathLength="1" class="draw s-fg" fill="none" stroke-width="2"/>
+    <path d="M115 130 l-6 -12 h12 z" class="f-fg"/>
+    <rect x="40" y="130" width="150" height="70" rx="8" class="f-panel s-fg"/>
+    <text x="115" y="160" font-size="18" text-anchor="middle">real mode</text>
+    <text x="115" y="185" font-size="16" text-anchor="middle" class="t-mid">16-bit</text>
+  </g>
+  <g data-step="2">
+    <path d="M190 165 L313 165" pathLength="1" class="draw s-fg" fill="none" stroke-width="2"/>
+    <path d="M325 165 l-12 -6 v12 z" class="f-fg"/>
+    <text x="257" y="150" font-size="16" text-anchor="middle" class="t-mid">transition 1</text>
+    <rect x="325" y="130" width="150" height="70" rx="8" class="f-panel s-fg"/>
+    <text x="400" y="160" font-size="18" text-anchor="middle">protected mode</text>
+    <text x="400" y="185" font-size="16" text-anchor="middle" class="t-mid">32-bit</text>
+  </g>
+  <g data-step="3">
+    <path d="M475 165 L598 165" pathLength="1" class="draw s-fg" fill="none" stroke-width="2"/>
+    <path d="M610 165 l-12 -6 v12 z" class="f-fg"/>
+    <text x="542" y="150" font-size="16" text-anchor="middle" class="t-mid">transition 2</text>
+    <rect x="610" y="130" width="150" height="70" rx="8" class="f-panel s-fg"/>
+    <text x="685" y="160" font-size="18" text-anchor="middle">long mode</text>
+    <text x="685" y="185" font-size="16" text-anchor="middle" class="t-mid">64-bit</text>
+  </g>
+  <g data-step="4">
+    <text x="40" y="290" font-size="20" class="t-acc">With x86S</text>
+    <text x="40" y="350" font-size="16">power on</text>
+    <path d="M200 345 L598 345" pathLength="1" class="draw s-acc" fill="none" stroke-width="3"/>
+    <path d="M610 345 l-12 -6 v12 z" class="f-acc"/>
+    <text x="400" y="328" font-size="16" text-anchor="middle" class="t-acc">no transition</text>
+    <rect x="610" y="310" width="150" height="70" rx="8" class="f-panel s-acc" stroke-width="3"/>
+    <text x="685" y="340" font-size="18" text-anchor="middle">long mode</text>
+    <text x="685" y="365" font-size="16" text-anchor="middle" class="t-mid">64-bit</text>
+  </g>
+</svg>
