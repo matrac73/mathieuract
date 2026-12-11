@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="38" font-size="17" class="t-mid">Remplacer la version 7 d'un document par la version 8</text>
+  <text x="24" y="84" font-size="16" class="t-mid">Servi aux requêtes</text>
+  <line x1="24" y1="228" x2="776" y2="228" class="s-line" stroke-width="1.5"/>
+  <text x="24" y="262" font-size="16" class="t-mid">Hors service</text>
+  <rect x="24" y="100" width="300" height="96" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+  <text x="44" y="140" font-size="20">Version 7</text>
+  <text x="44" y="172" font-size="16" class="t-mid" data-hide="4">active</text>
+  <g data-step="1">
+    <rect x="24" y="278" width="300" height="96" rx="6" class="f-panel s-mid" stroke-width="1.5"/>
+    <text x="44" y="318" font-size="20">Version 8</text>
+    <text x="44" y="350" font-size="16" class="t-mid">indexée, en attente</text>
+  </g>
+  <g data-step="2">
+    <path d="M 324 326 L 396 326" fill="none" class="s-fg" stroke-width="2"/>
+    <path d="M 386 318 L 398 326 L 386 334" fill="none" class="s-fg" stroke-width="2"/>
+    <rect x="400" y="278" width="376" height="96" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="420" y="318" font-size="18">Contrôles avant activation</text>
+    <text x="420" y="350" font-size="16" class="t-mid">volumes, droits, recherche test</text>
+  </g>
+  <g data-step="3">
+    <path d="M 588 278 L 588 200" fill="none" class="s-fg" stroke-width="2"/>
+    <path d="M 580 210 L 588 198 L 596 210" fill="none" class="s-fg" stroke-width="2"/>
+    <rect x="400" y="100" width="376" height="96" rx="6" class="f-panel s-fg" stroke-width="1.5"/>
+    <text x="420" y="140" font-size="20">Version 8</text>
+    <text x="420" y="172" font-size="16" class="t-mid">active</text>
+  </g>
+  <g data-step="4">
+    <rect x="24" y="100" width="300" height="96" rx="6" class="f-none s-acc" stroke-width="2.5"/>
+    <line x1="40" y1="134" x2="140" y2="134" class="s-acc" stroke-width="2.5"/>
+    <text x="44" y="172" font-size="16" class="t-acc">retirée : index et caches</text>
+    <text x="24" y="420" font-size="18" class="t-acc">Puis vérifier qu'aucune requête ne la retrouve</text>
+  </g>
+</svg>
