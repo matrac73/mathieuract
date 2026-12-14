@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+<text x="24" y="38" font-size="18" class="t-mid">Score : 10/10 dans les trois cas</text>
+<line x1="260" y1="58" x2="260" y2="345" class="s-mid" stroke-width="2"/>
+<line x1="393" y1="58" x2="393" y2="345" class="s-line" stroke-width="1"/>
+<line x1="527" y1="58" x2="527" y2="345" class="s-line" stroke-width="1"/>
+<line x1="660" y1="58" x2="660" y2="345" class="s-line" stroke-width="1"/>
+<line x1="260" y1="345" x2="776" y2="345" class="s-mid" stroke-width="2"/>
+<text x="260" y="370" font-size="16" text-anchor="middle" class="t-mid">0</text>
+<text x="393" y="370" font-size="16" text-anchor="middle" class="t-mid">0,03</text>
+<text x="527" y="370" font-size="16" text-anchor="middle" class="t-mid">0,06</text>
+<text x="660" y="370" font-size="16" text-anchor="middle" class="t-mid">0,09</text>
+<text x="518" y="404" font-size="16" text-anchor="middle" class="t-mid">Coût par tâche (dollars)</text>
+<text x="24" y="88" font-size="18">Sonnet seul</text>
+<text x="24" y="110" font-size="16" class="t-mid">6,8 s</text>
+<rect x="260" y="72" width="300" height="36" class="f-panel s-fg" stroke-width="2"/>
+<rect x="560" y="72" width="87" height="36" class="f-none s-mid" stroke-width="2"/>
+<text x="272" y="96" font-size="16">lecture : 0,068 $</text>
+<text x="657" y="96" font-size="18">0,087 $</text>
+<g data-step="2">
+<text x="24" y="178" font-size="18">Sonnet + 5 Haiku</text>
+<text x="24" y="200" font-size="16" class="t-mid">14,4 s</text>
+<rect x="260" y="162" width="20" height="36" class="f-panel s-fg" stroke-width="2"/>
+<text x="260" y="222" font-size="16" class="t-mid">lecture par Haiku : 0,0045 $</text>
+</g>
+<g data-step="3">
+<rect x="280" y="162" width="67" height="36" class="f-none s-mid" stroke-width="2"/>
+<text x="357" y="186" font-size="16">+ orchestrateur 0,015 $ = 0,020 $</text>
+</g>
+<g data-step="4">
+<text x="24" y="288" font-size="18" class="t-acc">Haiku seul</text>
+<text x="24" y="310" font-size="16" class="t-mid">6,3 s</text>
+<rect x="260" y="272" width="20" height="36" class="f-acc s-acc" stroke-width="2"/>
+<text x="292" y="296" font-size="18" class="t-acc">0,0044 $, vingt fois moins</text>
+</g>
+</svg>
