@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="400" y="60" font-size="20" text-anchor="middle">CO₂ in the air</text>
+  <text x="630" y="60" font-size="20" text-anchor="middle">O₂ in the air</text>
+  <line x1="24" y1="85" x2="776" y2="85" class="s-mid" stroke-width="2"/>
+  <line x1="24" y1="165" x2="776" y2="165" class="s-line" stroke-width="1"/>
+  <line x1="24" y1="245" x2="776" y2="245" class="s-line" stroke-width="1"/>
+  <line x1="24" y1="325" x2="776" y2="325" class="s-mid" stroke-width="2"/>
+  <g data-step="1">
+    <text x="24" y="132" font-size="20">Fossil fuel burning</text>
+    <path d="M345 142 L345 110 M337 120 L345 110 L353 120" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="365" y="132" font-size="18">rises</text>
+    <path d="M575 110 L575 142 M567 132 L575 142 L583 132" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="595" y="132" font-size="18">falls</text>
+  </g>
+  <g data-step="2">
+    <text x="24" y="212" font-size="20">Land plants</text>
+    <path d="M345 190 L345 222 M337 212 L345 222 L353 212" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="365" y="212" font-size="18">falls</text>
+    <path d="M575 222 L575 190 M567 200 L575 190 L583 200" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="595" y="212" font-size="18">rises</text>
+  </g>
+  <g data-step="3">
+    <text x="24" y="292" font-size="20">Ocean</text>
+    <path d="M345 270 L345 302 M337 292 L345 302 L353 292" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="365" y="292" font-size="18">falls</text>
+    <line x1="563" y1="286" x2="587" y2="286" class="s-fg" stroke-width="3"/>
+    <text x="595" y="292" font-size="18">unchanged</text>
+  </g>
+  <g data-step="4">
+    <rect x="530" y="28" width="200" height="290" rx="8" class="f-none s-acc" stroke-width="3"/>
+    <text x="400" y="372" font-size="20" text-anchor="middle" class="t-acc">Oxygen tells plants from ocean</text>
+    <text x="400" y="404" font-size="18" text-anchor="middle" class="t-mid">Two gases measured, two sinks separated</text>
+  </g>
+</svg>

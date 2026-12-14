@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <text x="24" y="46" font-size="20">Where fossil CO₂ went, 1990-2019</text>
+  <rect x="60" y="110" width="680" height="70" class="f-none s-mid" stroke-width="2"/>
+  <text x="60" y="206" font-size="16" class="t-mid">0%</text>
+  <text x="740" y="206" font-size="16" text-anchor="end" class="t-mid">100% of emissions</text>
+  <g data-step="1">
+    <rect x="60" y="110" width="238" height="70" class="f-panel s-fg" stroke-width="2"/>
+    <text x="179" y="96" font-size="18" text-anchor="middle">Ocean</text>
+    <text x="179" y="152" font-size="20" text-anchor="middle">35%</text>
+  </g>
+  <g data-step="2">
+    <rect x="298" y="110" width="88" height="70" class="f-panel s-fg" stroke-width="2"/>
+    <text x="342" y="96" font-size="18" text-anchor="middle">Plants</text>
+    <text x="342" y="152" font-size="20" text-anchor="middle">13%</text>
+  </g>
+  <g data-step="3">
+    <rect x="386" y="110" width="354" height="70" class="f-none s-fg" stroke-width="2"/>
+    <text x="563" y="96" font-size="18" text-anchor="middle">Stays in the air</text>
+    <text x="563" y="152" font-size="20" text-anchor="middle">52%</text>
+  </g>
+  <g data-step="4">
+    <text x="60" y="256" font-size="18" class="t-mid">Thirty-year trend</text>
+    <path d="M70 320 L250 280 M236 274 L250 280 L240 292" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="60" y="352" font-size="18">Ocean: +0.63 GtC/yr</text>
+    <text x="60" y="376" font-size="18">per decade</text>
+    <path d="M340 300 L520 300 M508 292 L520 300 L508 308" class="s-acc" fill="none" stroke-width="3"/>
+    <text x="340" y="352" font-size="18" class="t-acc">Plants: no increase</text>
+  </g>
+</svg>
