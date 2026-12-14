@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <g data-step="1">
+    <text x="40" y="40" font-size="18">400 fabriqués à 300 € pièce (1 carré = 50)</text>
+    <rect x="40" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="96" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="152" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="208" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="264" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="320" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="376" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+    <rect x="432" y="58" width="44" height="44" fill="none" class="s-mid" stroke-width="2"/>
+  </g>
+  <g data-step="2">
+    <rect x="40" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="96" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="152" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="208" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="264" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="320" y="58" width="44" height="44" class="f-fg"/>
+    <rect x="376" y="58" width="44" height="44" class="f-fg"/>
+    <text x="500" y="76" font-size="18">350 vendus à 500 €</text>
+  </g>
+  <g data-step="4">
+    <rect x="432" y="58" width="44" height="44" class="f-acc"/>
+    <text x="500" y="102" font-size="18" class="t-acc">50 restent en stock</text>
+  </g>
+  <rect x="40" y="136" width="348" height="196" rx="6" class="f-panel"/>
+  <rect x="412" y="136" width="348" height="196" rx="6" class="f-panel"/>
+  <text x="56" y="168" font-size="19" class="t-mid">Compte de résultat</text>
+  <text x="428" y="168" font-size="19" class="t-mid">Trésorerie</text>
+  <g data-step="3">
+    <text x="56" y="204" font-size="17">Ventes</text>
+    <text x="372" y="204" font-size="17" text-anchor="end" class="t-mono">+175 000 €</text>
+    <text x="56" y="234" font-size="17">Production stockée</text>
+    <text x="372" y="234" font-size="17" text-anchor="end" class="t-mono">+15 000 €</text>
+    <text x="56" y="264" font-size="17">Charges de fabrication</text>
+    <text x="372" y="264" font-size="17" text-anchor="end" class="t-mono">−120 000 €</text>
+    <line x1="56" y1="278" x2="372" y2="278" class="s-mid" stroke-width="1.5"/>
+    <text x="56" y="308" font-size="19">Résultat</text>
+    <text x="372" y="308" font-size="19" text-anchor="end" class="t-mono">+70 000 €</text>
+  </g>
+  <g data-step="2">
+    <text x="428" y="204" font-size="17">Ventes encaissées</text>
+    <text x="744" y="204" font-size="17" text-anchor="end" class="t-mono">+175 000 €</text>
+  </g>
+  <g data-step="1">
+    <text x="428" y="234" font-size="17">Fabrication payée</text>
+    <text x="744" y="234" font-size="17" text-anchor="end" class="t-mono">−120 000 €</text>
+  </g>
+  <g data-step="4">
+    <line x1="428" y1="278" x2="744" y2="278" class="s-mid" stroke-width="1.5"/>
+    <text x="428" y="308" font-size="19">Solde</text>
+    <text x="744" y="308" font-size="19" text-anchor="end" class="t-mono">+55 000 €</text>
+    <text x="400" y="378" font-size="20" text-anchor="middle" class="t-acc">Écart de 15 000 € = 50 produits × 300 €</text>
+    <text x="400" y="410" font-size="17" text-anchor="middle" class="t-mid">Le stock est payé, mais pas encore une charge</text>
+  </g>
+</svg>
