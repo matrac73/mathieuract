@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <text x="70" y="36" font-size="18" class="t-mid">Tesla, first quarter 2024, $ billion</text>
+  <line x1="70" y1="130" x2="770" y2="130" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="370" x2="770" y2="370" class="s-line" stroke-width="1"/>
+  <line x1="70" y1="60" x2="70" y2="436" class="s-mid" stroke-width="1.5"/>
+  <line x1="70" y1="250" x2="770" y2="250" class="s-mid" stroke-width="1.5"/>
+  <text x="58" y="136" font-size="16" text-anchor="end" class="t-mid">+2</text>
+  <text x="58" y="256" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="58" y="376" font-size="16" text-anchor="end" class="t-mid">−2</text>
+  <g data-step="1">
+    <rect x="84" y="181.6" width="84" height="68.4" class="f-fg"/>
+    <text x="126" y="172" font-size="17" text-anchor="middle">+1.14</text>
+    <text x="126" y="464" font-size="16" text-anchor="middle">Net income</text>
+  </g>
+  <g data-step="2">
+    <line x1="168" y1="181.6" x2="202" y2="181.6" class="s-mid" stroke-width="1"/>
+    <rect x="202" y="106.6" width="84" height="75" class="f-fg"/>
+    <text x="244" y="97" font-size="17" text-anchor="middle">+1.25</text>
+    <text x="244" y="464" font-size="16" text-anchor="middle">Depreciation</text>
+  </g>
+  <g data-step="3">
+    <line x1="286" y1="106.6" x2="320" y2="106.6" class="s-mid" stroke-width="1"/>
+    <rect x="320" y="106.6" width="84" height="162" class="f-acc"/>
+    <text x="362" y="292" font-size="17" text-anchor="middle" class="t-acc">−2.7</text>
+    <text x="362" y="464" font-size="16" text-anchor="middle" class="t-acc">Inventory</text>
+    <line x1="404" y1="268.6" x2="438" y2="268.6" class="s-mid" stroke-width="1"/>
+    <rect x="438" y="235.6" width="84" height="33" class="f-mid"/>
+    <text x="480" y="292" font-size="17" text-anchor="middle" class="t-mid">+0.55</text>
+    <text x="480" y="464" font-size="16" text-anchor="middle" class="t-mid">Other</text>
+  </g>
+  <g data-step="4">
+    <line x1="522" y1="235.6" x2="556" y2="235.6" class="s-mid" stroke-width="1"/>
+    <rect x="556" y="235.6" width="84" height="166.2" class="f-mid"/>
+    <text x="598" y="424" font-size="17" text-anchor="middle">−2.77</text>
+    <text x="598" y="464" font-size="16" text-anchor="middle">Investment</text>
+    <line x1="640" y1="401.8" x2="674" y2="401.8" class="s-mid" stroke-width="1"/>
+    <rect x="674" y="250" width="84" height="151.8" fill="none" class="s-acc" stroke-width="3"/>
+    <text x="716" y="424" font-size="17" text-anchor="middle" class="t-acc">−2.53</text>
+    <text x="716" y="464" font-size="16" text-anchor="middle" class="t-acc">Free cash flow</text>
+  </g>
+</svg>

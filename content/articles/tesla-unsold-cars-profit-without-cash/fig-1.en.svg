@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="40" y="40" font-size="18" class="t-mid">Tesla, January to March 2024</text>
+  <g data-step="1">
+    <text x="40" y="88" font-size="18">Cars produced: 433,371</text>
+    <rect x="40" y="100" width="560" height="44" class="f-mid"/>
+  </g>
+  <g data-step="2">
+    <text x="40" y="186" font-size="18">Cars delivered: 386,810</text>
+    <rect x="40" y="198" width="500" height="44" class="f-fg"/>
+  </g>
+  <g data-step="3">
+    <rect x="540" y="198" width="60" height="44" class="f-acc"/>
+    <line x1="600" y1="144" x2="600" y2="198" class="s-mid" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text x="600" y="270" font-size="18" text-anchor="end" class="t-acc">46,561 produced but not delivered</text>
+  </g>
+  <g data-step="4">
+    <text x="40" y="322" font-size="18" class="t-mid">Inventory on the balance sheet, $ billion</text>
+    <rect x="40" y="336" width="408" height="30" class="f-mid"/>
+    <text x="460" y="358" font-size="18">13.6 at end of December 2023</text>
+    <rect x="40" y="382" width="408" height="30" class="f-mid"/>
+    <rect x="448" y="382" width="72" height="30" class="f-acc"/>
+    <text x="532" y="404" font-size="18" class="t-acc">16.0 at end of March 2024</text>
+  </g>
+</svg>
