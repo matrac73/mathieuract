@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <rect x="40" y="40" width="348" height="240" rx="6" class="f-panel"/>
+  <rect x="412" y="40" width="348" height="240" rx="6" class="f-panel"/>
+  <text x="56" y="74" font-size="18" class="t-mid">Une commande, six mois avant</text>
+  <text x="428" y="74" font-size="18" class="t-mid">Petites séries, en saison</text>
+  <g data-step="1">
+    <text x="56" y="114" font-size="17">100 pièces à 40 €</text>
+    <text x="372" y="114" font-size="17" text-anchor="end" class="t-mono">−4 000 €</text>
+  </g>
+  <g data-step="2">
+    <text x="56" y="146" font-size="17">70 vendues à 100 €</text>
+    <text x="372" y="146" font-size="17" text-anchor="end" class="t-mono">+7 000 €</text>
+    <text x="56" y="178" font-size="17">30 soldées à 50 €</text>
+    <text x="372" y="178" font-size="17" text-anchor="end" class="t-mono">+1 500 €</text>
+    <line x1="56" y1="196" x2="372" y2="196" class="s-mid" stroke-width="1.5"/>
+    <text x="56" y="228" font-size="19">Marge brute</text>
+    <text x="372" y="228" font-size="19" text-anchor="end" class="t-mono">4 500 €</text>
+    <text x="372" y="258" font-size="17" text-anchor="end" class="t-mid">52,9 % des ventes</text>
+  </g>
+  <g data-step="3">
+    <text x="428" y="114" font-size="17">100 pièces à 44 €</text>
+    <text x="744" y="114" font-size="17" text-anchor="end" class="t-mono">−4 400 €</text>
+  </g>
+  <g data-step="4">
+    <text x="428" y="146" font-size="17">95 vendues à 100 €</text>
+    <text x="744" y="146" font-size="17" text-anchor="end" class="t-mono">+9 500 €</text>
+    <text x="428" y="178" font-size="17">5 soldées à 50 €</text>
+    <text x="744" y="178" font-size="17" text-anchor="end" class="t-mono">+250 €</text>
+    <line x1="428" y1="196" x2="744" y2="196" class="s-mid" stroke-width="1.5"/>
+    <text x="428" y="228" font-size="19" class="t-acc">Marge brute</text>
+    <text x="744" y="228" font-size="19" text-anchor="end" class="t-acc">5 350 €</text>
+    <text x="744" y="258" font-size="17" text-anchor="end" class="t-acc">54,9 % des ventes</text>
+    <text x="400" y="330" font-size="20" text-anchor="middle" class="t-acc">+850 € de marge, pour 4 € de plus par pièce</text>
+    <text x="400" y="364" font-size="17" text-anchor="middle" class="t-mid">Exemple fictif, chiffres choisis par moi</text>
+  </g>
+</svg>

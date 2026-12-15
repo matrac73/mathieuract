@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <text x="40" y="40" font-size="20">Chaîne de valeur d'un vendeur de mode</text>
+  <rect x="40" y="120" width="160" height="80" rx="6" class="f-panel s-mid" stroke-width="2"/>
+  <rect x="227" y="120" width="160" height="80" rx="6" class="f-panel s-mid" stroke-width="2"/>
+  <rect x="414" y="120" width="160" height="80" rx="6" class="f-panel s-mid" stroke-width="2"/>
+  <rect x="601" y="120" width="160" height="80" rx="6" class="f-panel s-mid" stroke-width="2"/>
+  <text x="120" y="166" font-size="19" text-anchor="middle">Création</text>
+  <text x="307" y="166" font-size="19" text-anchor="middle">Fabrication</text>
+  <text x="494" y="166" font-size="19" text-anchor="middle">Logistique</text>
+  <text x="681" y="166" font-size="19" text-anchor="middle">Magasins et site</text>
+  <path d="M202 160 L218 160" fill="none" class="s-mid" stroke-width="2"/>
+  <polygon points="217,154 226,160 217,166" class="f-mid"/>
+  <path d="M389 160 L405 160" fill="none" class="s-mid" stroke-width="2"/>
+  <polygon points="404,154 413,160 404,166" class="f-mid"/>
+  <path d="M576 160 L592 160" fill="none" class="s-mid" stroke-width="2"/>
+  <polygon points="591,154 600,160 591,166" class="f-mid"/>
+  <g data-step="2">
+    <text x="120" y="228" font-size="17" text-anchor="middle" class="t-mid">en interne</text>
+    <text x="307" y="228" font-size="17" text-anchor="middle">sous-traitée</text>
+    <text x="307" y="252" font-size="17" text-anchor="middle">près du siège, séries courtes</text>
+    <text x="494" y="228" font-size="17" text-anchor="middle" class="t-mid">en interne</text>
+    <text x="681" y="228" font-size="17" text-anchor="middle" class="t-mid">en interne</text>
+  </g>
+  <g data-step="3">
+    <path d="M681 120 L681 92 L120 92 L120 110" fill="none" class="draw s-acc" stroke-width="3" pathLength="1"/>
+    <polygon points="113,109 127,109 120,119" class="f-acc"/>
+    <text x="400" y="80" font-size="17" text-anchor="middle" class="t-acc">ventes de chaque jour</text>
+  </g>
+  <g data-step="4">
+    <path d="M202 160 L218 160" fill="none" class="s-acc" stroke-width="3"/>
+    <polygon points="217,154 226,160 217,166" class="f-acc"/>
+    <path d="M389 160 L405 160" fill="none" class="s-acc" stroke-width="3"/>
+    <polygon points="404,154 413,160 404,166" class="f-acc"/>
+    <path d="M576 160 L592 160" fill="none" class="s-acc" stroke-width="3"/>
+    <polygon points="591,154 600,160 591,166" class="f-acc"/>
+    <text x="400" y="320" font-size="20" text-anchor="middle" class="t-acc">On fabrique ce qui se vend déjà</text>
+    <text x="400" y="352" font-size="18" text-anchor="middle" class="t-mid">L'avantage est dans les liens</text>
+  </g>
+</svg>
