@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+<text x="48" y="40" font-size="18">Verdicts that change, out of 396 cases (%)</text>
+<path d="M250 64 V320 H760" class="s-fg" fill="none"/>
+<path d="M350 64 V320 M450 64 V320 M550 64 V320 M650 64 V320 M750 64 V320" class="s-line" fill="none"/>
+<text x="250" y="346" font-size="16" text-anchor="middle" class="t-mid">0</text>
+<text x="350" y="346" font-size="16" text-anchor="middle" class="t-mid">10</text>
+<text x="450" y="346" font-size="16" text-anchor="middle" class="t-mid">20</text>
+<text x="550" y="346" font-size="16" text-anchor="middle" class="t-mid">30</text>
+<text x="650" y="346" font-size="16" text-anchor="middle" class="t-mid">40</text>
+<text x="750" y="346" font-size="16" text-anchor="middle" class="t-mid">50</text>
+<g data-step="1">
+<text x="238" y="108" font-size="16" text-anchor="end">New sample</text>
+<rect x="250" y="80" width="131" height="44" class="f-panel s-fg"/>
+<text x="391" y="108" font-size="18">13.1%</text>
+</g>
+<g data-step="2">
+<text x="238" y="178" font-size="16" text-anchor="end">Other model family</text>
+<rect x="250" y="150" width="121" height="44" class="f-panel s-fg"/>
+<text x="391" y="178" font-size="18">12.1%</text>
+</g>
+<g data-step="3">
+<text x="238" y="248" font-size="16" text-anchor="end" class="t-acc">Other rubric</text>
+<rect x="250" y="220" width="394" height="44" class="f-acc"/>
+<text x="654" y="248" font-size="18" class="t-acc">39.4%</text>
+</g>
+<g data-step="4">
+<path d="M381 124 V312" class="s-acc" fill="none" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="512" y="296" font-size="16" text-anchor="middle" class="t-acc">3 times the sampling noise</text>
+</g>
+</svg>
