@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+<text x="110" y="40" font-size="18">The same 213 questions, rule L0</text>
+<text x="98" y="111" font-size="16" text-anchor="end">Before</text>
+<g data-step="1">
+<rect x="110" y="80" width="381" height="50" class="f-panel s-fg"/>
+<rect x="491" y="80" width="258" height="50" class="f-none s-mid"/>
+<text x="300" y="111" font-size="18" text-anchor="middle">127 correct</text>
+<text x="628" y="111" font-size="18" text-anchor="middle" class="t-mid">86 wrong</text>
+</g>
+<g data-step="2">
+<text x="98" y="221" font-size="16" text-anchor="end">After</text>
+<rect x="110" y="190" width="378" height="50" class="f-panel s-fg"/>
+<rect x="488" y="190" width="3" height="50" class="f-none s-mid"/>
+<rect x="491" y="190" width="15" height="50" class="f-panel s-fg"/>
+<rect x="506" y="190" width="243" height="50" class="f-none s-mid"/>
+<text x="300" y="221" font-size="18" text-anchor="middle">131 correct</text>
+<text x="628" y="221" font-size="18" text-anchor="middle" class="t-mid">82 wrong</text>
+</g>
+<g data-step="3">
+<text x="300" y="166" font-size="16" text-anchor="middle" class="t-mid">207 answers unchanged</text>
+<rect x="484" y="70" width="26" height="180" class="f-none s-acc" stroke-width="2"/>
+<text x="497" y="284" font-size="16" text-anchor="middle" class="t-acc">6 answers change: 5 gained, 1 lost</text>
+</g>
+<g data-step="4">
+<text x="430" y="336" font-size="18" text-anchor="middle">By chance: 5 of 6 or more, 7 times in 64</text>
+<text x="430" y="366" font-size="18" text-anchor="middle" class="t-acc">≈ 11%: gain not demonstrated</text>
+</g>
+</svg>
