@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<text x="24" y="78" font-size="17" class="t-mid">nDCG@10 (de 0 à 1)</text>
+<line x1="110" y1="95" x2="110" y2="380" class="s-fg" stroke-width="2"/>
+<line x1="110" y1="380" x2="740" y2="380" class="s-fg" stroke-width="2"/>
+<g class="s-line" stroke-width="1">
+<line x1="110" y1="300" x2="740" y2="300"/>
+<line x1="110" y1="220" x2="740" y2="220"/>
+<line x1="110" y1="140" x2="740" y2="140"/>
+</g>
+<g font-size="16" text-anchor="end" class="t-mid">
+<text x="100" y="385">0</text>
+<text x="100" y="305">0,2</text>
+<text x="100" y="225">0,4</text>
+<text x="100" y="145">0,6</text>
+</g>
+<g font-size="17" text-anchor="middle" class="t-mid">
+<text x="260" y="412">472 tickets triés</text>
+<text x="580" y="412">367 demandes de fusion, 2022</text>
+</g>
+<g data-step="1">
+<rect x="110" y="26" width="16" height="16" class="f-mid"/>
+<text x="134" y="40" font-size="17">BM25 seul</text>
+<rect x="150" y="180.8" width="70" height="199.2" class="f-mid"/>
+<text x="185" y="172" font-size="17" text-anchor="middle">0,50</text>
+<rect x="470" y="201.2" width="70" height="178.8" class="f-mid"/>
+<text x="505" y="193" font-size="17" text-anchor="middle">0,45</text>
+</g>
+<g data-step="2">
+<rect x="290" y="26" width="16" height="16" class="f-fg"/>
+<text x="314" y="40" font-size="17">modèle dense</text>
+<rect x="225" y="167.2" width="70" height="212.8" class="f-fg"/>
+<text x="260" y="159" font-size="17" text-anchor="middle">0,53</text>
+<rect x="545" y="151.2" width="70" height="228.8" class="f-fg"/>
+<text x="580" y="143" font-size="17" text-anchor="middle">0,57</text>
+</g>
+<g data-step="3">
+<rect x="500" y="26" width="16" height="16" class="f-acc"/>
+<text x="524" y="40" font-size="17" class="t-acc">BM25 + identifiants</text>
+<rect x="300" y="134.8" width="70" height="245.2" class="f-acc"/>
+<text x="335" y="126" font-size="17" text-anchor="middle" class="t-acc">0,61</text>
+<rect x="620" y="126" width="70" height="254" class="f-acc"/>
+<text x="655" y="118" font-size="17" text-anchor="middle" class="t-acc">0,64</text>
+</g>
+</svg>
