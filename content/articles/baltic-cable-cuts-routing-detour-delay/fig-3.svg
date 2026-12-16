@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <text x="24" y="40" font-size="18" class="t-mid">Part des chemins mesurés après la coupure</text>
+  <g data-step="1">
+    <text x="24" y="84" font-size="20">Suède-Lituanie</text>
+    <rect x="24" y="98" width="601.6" height="44" class="f-panel s-mid" stroke-width="2"/>
+    <rect x="625.6" y="98" width="150.4" height="44" class="f-fg"/>
+    <text x="24" y="168" font-size="17" class="t-mid">80 % : délai inchangé</text>
+    <text x="776" y="168" font-size="17" text-anchor="end">20 % : plus lent</text>
+  </g>
+  <g data-step="2">
+    <text x="24" y="226" font-size="20">Allemagne-Finlande</text>
+    <rect x="24" y="240" width="526.4" height="44" class="f-panel s-mid" stroke-width="2"/>
+    <rect x="550.4" y="240" width="225.6" height="44" class="f-fg"/>
+    <text x="24" y="310" font-size="17" class="t-mid">70 % : délai inchangé</text>
+    <text x="776" y="310" font-size="17" text-anchor="end">30 % : plus lent</text>
+  </g>
+  <g data-step="3">
+    <rect x="24" y="340" width="752" height="56" rx="6" class="f-none s-acc" stroke-width="2"/>
+    <text x="400" y="375" font-size="20" text-anchor="middle" class="t-acc">Paquets perdus : aucune hausse mesurée</text>
+  </g>
+</svg>

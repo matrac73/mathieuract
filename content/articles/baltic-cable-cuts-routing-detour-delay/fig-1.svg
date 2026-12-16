@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="36" font-size="18" class="t-mid">Coût de chaque lien, en ms</text>
+  <line x1="120" y1="225" x2="680" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="120" y1="225" x2="330" y2="110" class="s-mid" stroke-width="2"/>
+  <line x1="330" y1="110" x2="540" y2="110" class="s-mid" stroke-width="2"/>
+  <line x1="540" y1="110" x2="680" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="120" y1="225" x2="400" y2="350" class="s-mid" stroke-width="2"/>
+  <line x1="400" y1="350" x2="680" y2="225" class="s-mid" stroke-width="2"/>
+  <text x="230" y="213" font-size="18" text-anchor="middle">6</text>
+  <text x="205" y="155" font-size="18" text-anchor="middle">4</text>
+  <text x="435" y="98" font-size="18" text-anchor="middle">3</text>
+  <text x="632" y="155" font-size="18" text-anchor="middle">4</text>
+  <text x="236" y="310" font-size="18" text-anchor="middle">5</text>
+  <text x="564" y="310" font-size="18" text-anchor="middle">5</text>
+  <g data-step="2">
+    <g data-hide="3">
+      <path d="M120 225 L680 225" pathLength="1" class="draw s-acc" stroke-width="5" fill="none"/>
+      <text x="400" y="205" font-size="18" text-anchor="middle" class="t-acc">plus court : 6 ms</text>
+    </g>
+  </g>
+  <g data-step="3">
+    <line x1="384" y1="209" x2="416" y2="241" class="s-fg" stroke-width="5"/>
+    <line x1="416" y1="209" x2="384" y2="241" class="s-fg" stroke-width="5"/>
+    <text x="400" y="272" font-size="18" text-anchor="middle">lien coupé</text>
+  </g>
+  <g data-step="4">
+    <path d="M120 225 L400 350 L680 225" pathLength="1" class="draw s-acc" stroke-width="5" fill="none"/>
+    <text x="400" y="418" font-size="18" text-anchor="middle" class="t-acc">nouveau plus court : 10 ms</text>
+    <text x="435" y="62" font-size="18" text-anchor="middle" class="t-mid">par B et C : 11 ms</text>
+  </g>
+  <circle cx="120" cy="225" r="24" class="f-panel s-fg" stroke-width="2"/>
+  <circle cx="330" cy="110" r="24" class="f-panel s-fg" stroke-width="2"/>
+  <circle cx="540" cy="110" r="24" class="f-panel s-fg" stroke-width="2"/>
+  <circle cx="680" cy="225" r="24" class="f-panel s-fg" stroke-width="2"/>
+  <circle cx="400" cy="350" r="24" class="f-panel s-fg" stroke-width="2"/>
+  <text x="120" y="232" font-size="20" text-anchor="middle">A</text>
+  <text x="330" y="117" font-size="20" text-anchor="middle">B</text>
+  <text x="540" y="117" font-size="20" text-anchor="middle">C</text>
+  <text x="680" y="232" font-size="20" text-anchor="middle">D</text>
+  <text x="400" y="357" font-size="20" text-anchor="middle">E</text>
+</svg>
