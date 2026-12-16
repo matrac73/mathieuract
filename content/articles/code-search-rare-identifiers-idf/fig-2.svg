@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+<text x="776" y="40" font-size="16" text-anchor="end" class="t-mid">score nDCG@10, de 0 à 1</text>
+<g data-step="1">
+<text x="40" y="40" font-size="16" class="t-mid">requête avec un nom de fonction</text>
+<text x="40" y="68" font-size="17" class="t-mono"><tspan class="t-acc">simplify_regexp</tspan> doesn't replace trailing groups</text>
+<text x="40" y="105" font-size="17">BM25</text>
+<rect x="130" y="88" width="400" height="22" class="f-mid"/>
+<text x="542" y="105" font-size="17">1,00</text>
+<text x="40" y="139" font-size="17">dense</text>
+<rect x="130" y="122" width="132" height="22" class="f-fg"/>
+<text x="274" y="139" font-size="17">0,33</text>
+</g>
+<g data-step="2">
+<text x="40" y="192" font-size="16" class="t-mid">requête en mots courants</text>
+<text x="40" y="220" font-size="17" class="t-mono">Skipped DB cache deletion when culling offset is zero</text>
+<text x="40" y="257" font-size="17">BM25</text>
+<rect x="130" y="240" width="3" height="22" class="f-mid"/>
+<text x="145" y="257" font-size="17">0,00</text>
+<text x="40" y="291" font-size="17">dense</text>
+<rect x="130" y="274" width="400" height="22" class="f-fg"/>
+<text x="542" y="291" font-size="17">1,00</text>
+</g>
+<g data-step="3">
+<line x1="40" y1="324" x2="760" y2="324" class="s-mid" stroke-width="1"/>
+<text x="40" y="362" font-size="19" class="t-acc">sans mot rare : dense devant de 0,22</text>
+<text x="40" y="396" font-size="19" class="t-acc">avec mot rare : dense devant de 0,05</text>
+</g>
+</svg>
