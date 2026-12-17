@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="44" font-size="20">Ce que le réseau répond pour une case</text>
+  <rect x="40" y="130" width="160" height="160" class="f-panel s-mid" stroke-width="2"/>
+  <text x="120" y="205" font-size="18" text-anchor="middle" class="t-mid">une case</text>
+  <text x="120" y="230" font-size="18" text-anchor="middle" class="t-mid">de la grille</text>
+  <text x="120" y="320" font-size="16" text-anchor="middle">Consigne : les bus</text>
+  <path d="M 208 210 L 240 210 M 232 203 L 240 210 L 232 217" class="s-mid" fill="none" stroke-width="2"/>
+  <line x1="290" y1="100" x2="290" y2="360" class="s-fg" stroke-width="2"/>
+  <line x1="290" y1="360" x2="770" y2="360" class="s-fg" stroke-width="2"/>
+  <line x1="290" y1="160" x2="770" y2="160" class="s-line" stroke-width="1"/>
+  <line x1="290" y1="260" x2="770" y2="260" class="s-line" stroke-width="1"/>
+  <text x="280" y="366" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="280" y="266" font-size="16" text-anchor="end" class="t-mid">0,2</text>
+  <text x="280" y="166" font-size="16" text-anchor="end" class="t-mid">0,4</text>
+  <text x="296" y="88" font-size="16" class="t-mid">probabilité</text>
+  <g data-step="2">
+    <rect x="330" y="128" width="80" height="232" class="f-mid"/>
+    <text x="370" y="120" font-size="18" text-anchor="middle">0,46</text>
+    <text x="370" y="385" font-size="16" text-anchor="middle">voiture</text>
+    <rect x="450" y="219" width="80" height="141" class="f-mid"/>
+    <text x="490" y="211" font-size="18" text-anchor="middle">0,28</text>
+    <text x="490" y="385" font-size="16" text-anchor="middle">bus</text>
+    <rect x="570" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="586" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="602" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="618" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="634" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="650" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="666" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="682" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="698" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="714" y="348" width="10" height="12" class="f-mid"/>
+    <rect x="730" y="348" width="10" height="12" class="f-mid"/>
+    <text x="655" y="335" font-size="16" text-anchor="middle" class="t-mid">0,02 chacune</text>
+    <text x="655" y="385" font-size="16" text-anchor="middle">11 autres classes</text>
+  </g>
+  <g data-step="3">
+    <rect x="330" y="128" width="80" height="232" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="24" y="425" font-size="16" class="t-mid">Règle 1 : la plus probable → ignorée</text>
+  </g>
+  <g data-step="4">
+    <line x1="290" y1="260" x2="770" y2="260" class="s-acc" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="770" y="250" font-size="18" text-anchor="end" class="t-acc">seuil 0,2</text>
+    <rect x="450" y="219" width="80" height="141" class="s-acc" fill="none" stroke-width="4"/>
+    <text x="776" y="425" font-size="16" text-anchor="end" class="t-acc">Règle 2 : bus &gt; 0,2 → cochée</text>
+  </g>
+</svg>
