@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <text x="24" y="40" font-size="20">Poids d'Ergo selon la précision</text>
+  <line x1="215" y1="280" x2="745" y2="280" class="s-mid"/>
+  <line x1="215" y1="280" x2="215" y2="288" class="s-mid"/>
+  <line x1="435.8" y1="280" x2="435.8" y2="288" class="s-mid"/>
+  <line x1="656.7" y1="280" x2="656.7" y2="288" class="s-mid"/>
+  <text x="215" y="306" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <text x="435.8" y="306" font-size="16" class="t-mid" text-anchor="middle">1 000 Go</text>
+  <text x="656.7" y="306" font-size="16" class="t-mid" text-anchor="middle">2 000 Go</text>
+  <g data-step="1">
+    <rect x="215" y="80" width="490.2" height="36" class="f-mid"/>
+    <rect x="215" y="80" width="17.7" height="36" class="f-acc"/>
+    <text x="200" y="96" font-size="18" text-anchor="end">BF16</text>
+    <text x="200" y="116" font-size="16" class="t-mid" text-anchor="end">2 220 Go · 28 GPU</text>
+    <text x="240" y="138" font-size="16" class="t-acc">case orange : 1 GPU de 80 Go</text>
+  </g>
+  <g data-step="2">
+    <rect x="215" y="150" width="258.3" height="36" class="f-mid"/>
+    <text x="200" y="166" font-size="18" text-anchor="end">MXFP8</text>
+    <text x="200" y="186" font-size="16" class="t-mid" text-anchor="end">1 170 Go · 15 GPU</text>
+    <rect x="215" y="220" width="138.2" height="36" class="f-mid"/>
+    <text x="200" y="236" font-size="18" text-anchor="end">MXFP4</text>
+    <text x="200" y="256" font-size="16" class="t-mid" text-anchor="end">626 Go · 8 GPU</text>
+  </g>
+  <g data-step="3">
+    <line x1="356.3" y1="146" x2="356.3" y2="280" class="s-mid" stroke-dasharray="6 5"/>
+    <text x="356.3" y="334" font-size="16" text-anchor="middle">1 nœud : 640 Go</text>
+  </g>
+  <g data-step="3" data-hide="4">
+    <line x1="356.3" y1="146" x2="356.3" y2="280" class="s-acc" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="366" y="243" font-size="16" class="t-acc">reste 14 Go</text>
+  </g>
+  <g data-step="4">
+    <line x1="497.6" y1="146" x2="497.6" y2="280" class="s-mid" stroke-dasharray="6 5"/>
+    <text x="497.6" y="360" font-size="16" text-anchor="middle">2 nœuds : 1 280 Go</text>
+    <rect x="353.2" y="220" width="144.4" height="36" class="f-none s-acc" stroke-width="2"/>
+    <text x="507" y="243" font-size="16" class="t-acc">654 Go pour le cache KV</text>
+  </g>
+</svg>
