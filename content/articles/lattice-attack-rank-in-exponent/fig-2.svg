@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <text x="24" y="40" font-size="18" class="t-mid">Exposant c · k⁸ · (log₂ n)², en unités de c</text>
+  <line x1="260" y1="76" x2="260" y2="385" class="s-line"/>
+  <line x1="406.7" y1="76" x2="406.7" y2="385" class="s-line"/>
+  <line x1="553.3" y1="76" x2="553.3" y2="385" class="s-line"/>
+  <line x1="700" y1="76" x2="700" y2="385" class="s-line"/>
+  <line x1="260" y1="385" x2="700" y2="385" class="s-mid"/>
+  <text x="260" y="410" font-size="16" text-anchor="middle" class="t-mid">10⁴</text>
+  <text x="406.7" y="410" font-size="16" text-anchor="middle" class="t-mid">10⁵</text>
+  <text x="553.3" y="410" font-size="16" text-anchor="middle" class="t-mid">10⁶</text>
+  <text x="700" y="410" font-size="16" text-anchor="middle" class="t-mid">10⁷</text>
+  <text x="244" y="116" font-size="17" text-anchor="end">ML-KEM-512 (k = 2)</text>
+  <g data-step="1" data-hide="2">
+    <rect x="260" y="92" width="31.4" height="36" class="f-acc"/>
+    <text x="301" y="116" font-size="18" class="t-acc">16 384</text>
+  </g>
+  <g data-step="2">
+    <rect x="260" y="92" width="31.4" height="36" class="f-mid"/>
+    <text x="301" y="116" font-size="18">16 384</text>
+  </g>
+  <g data-step="2" data-hide="3">
+    <text x="244" y="191" font-size="17" text-anchor="end" class="t-acc">n doublé (k = 2)</text>
+    <rect x="260" y="167" width="46.5" height="36" class="f-acc"/>
+    <text x="317" y="191" font-size="18" class="t-acc">× 1,27</text>
+  </g>
+  <g data-step="3">
+    <text x="244" y="191" font-size="17" text-anchor="end">n doublé (k = 2)</text>
+    <rect x="260" y="167" width="46.5" height="36" class="f-mid"/>
+    <text x="317" y="191" font-size="18">× 1,27</text>
+  </g>
+  <g data-step="3" data-hide="4">
+    <text x="244" y="266" font-size="17" text-anchor="end" class="t-acc">ML-KEM-768 (k = 3)</text>
+    <rect x="260" y="242" width="238.1" height="36" class="f-acc"/>
+    <text x="508" y="266" font-size="18" class="t-acc">× 25,6</text>
+  </g>
+  <g data-step="4">
+    <text x="244" y="266" font-size="17" text-anchor="end">ML-KEM-768 (k = 3)</text>
+    <rect x="260" y="242" width="238.1" height="36" class="f-mid"/>
+    <text x="508" y="266" font-size="18">× 25,6</text>
+  </g>
+  <g data-step="4">
+    <text x="244" y="341" font-size="17" text-anchor="end" class="t-acc">ML-KEM-1024 (k = 4)</text>
+    <rect x="260" y="317" width="384.8" height="36" class="f-acc"/>
+    <text x="655" y="341" font-size="18" class="t-acc">× 256</text>
+  </g>
+</svg>
