@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <g data-step="1">
+    <rect class="f-panel s-mid" x="120" y="30" width="560" height="70" rx="10"/>
+    <text x="400" y="60" font-size="20" text-anchor="middle">un zéro de ζ hors de la droite</text>
+    <text x="400" y="86" font-size="16" class="t-mid" text-anchor="middle">partie réelle σ &gt; 1/2</text>
+  </g>
+  <g data-step="2">
+    <line class="s-fg" x1="400" y1="104" x2="400" y2="131"/>
+    <path class="f-fg" d="M392 123 L400 133 L408 123 Z"/>
+    <rect class="f-panel s-mid" x="120" y="135" width="560" height="70" rx="10"/>
+    <text x="400" y="165" font-size="20" text-anchor="middle">force un grand pic</text>
+    <text x="400" y="191" font-size="16" class="t-mid" text-anchor="middle">d'un polynôme de Dirichlet</text>
+  </g>
+  <g data-step="3">
+    <line class="s-fg" x1="400" y1="209" x2="400" y2="236"/>
+    <path class="f-fg" d="M392 228 L400 238 L408 228 Z"/>
+    <rect class="f-panel s-mid" x="120" y="240" width="560" height="70" rx="10"/>
+    <text x="400" y="270" font-size="20" text-anchor="middle">moins de pics, donc moins de zéros</text>
+    <text x="400" y="296" font-size="16" class="t-mid" text-anchor="middle">exposant de densité : 12/5 → 30/13</text>
+  </g>
+  <g data-step="4">
+    <line class="s-fg" x1="400" y1="314" x2="400" y2="341"/>
+    <path class="f-fg" d="M392 333 L400 343 L408 333 Z"/>
+    <rect class="f-panel s-acc" x="120" y="345" width="560" height="70" rx="10"/>
+    <text x="400" y="375" font-size="20" class="t-acc" text-anchor="middle">premiers bien comptés sur [x, x + y]</text>
+    <text x="400" y="401" font-size="16" text-anchor="middle">dès y = x^(17/30), contre x^(7/12)</text>
+  </g>
+</svg>

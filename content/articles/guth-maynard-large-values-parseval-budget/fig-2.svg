@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <line class="s-line" x1="100" y1="100" x2="700" y2="100"/>
+  <line class="s-line" x1="100" y1="150" x2="700" y2="150"/>
+  <line class="s-line" x1="100" y1="200" x2="700" y2="200"/>
+  <line class="s-line" x1="100" y1="350" x2="700" y2="350"/>
+  <line class="s-line" x1="400" y1="100" x2="400" y2="400"/>
+  <line class="s-fg" x1="100" y1="400" x2="720" y2="400"/>
+  <line class="s-fg" x1="100" y1="400" x2="100" y2="76"/>
+  <text x="110" y="52" font-size="18">nombre de pics ≤ T^e : exposant e</text>
+  <text x="90" y="106" font-size="16" class="t-mid" text-anchor="end">0,8</text>
+  <text x="90" y="156" font-size="16" class="t-mid" text-anchor="end">0,7</text>
+  <text x="90" y="206" font-size="16" class="t-mid" text-anchor="end">0,6</text>
+  <text x="90" y="306" font-size="16" class="t-mid" text-anchor="end">0,4</text>
+  <text x="90" y="356" font-size="16" class="t-mid" text-anchor="end">0,3</text>
+  <text x="100" y="424" font-size="16" class="t-mid" text-anchor="middle">0,65</text>
+  <text x="250" y="424" font-size="16" class="t-mid" text-anchor="middle">0,70</text>
+  <text x="400" y="424" font-size="16" class="t-mid" text-anchor="middle">0,75</text>
+  <text x="550" y="424" font-size="16" class="t-mid" text-anchor="middle">0,80</text>
+  <text x="700" y="424" font-size="16" class="t-mid" text-anchor="middle">0,85</text>
+  <text x="720" y="458" font-size="18" class="t-mid" text-anchor="end">hauteur du pic V = N^σ : exposant σ</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M100 120 L700 280"/>
+    <text x="700" y="312" font-size="16" text-anchor="end">Parseval + Markov</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="3" d="M250 80 L587.5 350"/>
+    <text x="240" y="88" font-size="16" class="t-mid" text-anchor="end">Huxley</text>
+    <circle class="f-fg" cx="400" cy="200" r="6"/>
+    <text x="414" y="186" font-size="16">coin : T^0,6 pour les deux</text>
+  </g>
+  <g data-step="3">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M190 128 L610 352"/>
+    <text x="300" y="216" font-size="16" class="t-acc" text-anchor="end">Guth–Maynard</text>
+  </g>
+  <g data-step="4">
+    <line class="s-acc" x1="100" y1="240" x2="400" y2="240" stroke-dasharray="6 6"/>
+    <line class="s-acc" x1="400" y1="200" x2="400" y2="240" stroke-width="4"/>
+    <circle class="f-acc" cx="400" cy="240" r="6"/>
+    <text x="90" y="246" font-size="16" class="t-acc" text-anchor="end">0,52</text>
+    <text x="388" y="266" font-size="16" class="t-acc" text-anchor="end">T^0,60 → T^0,52</text>
+  </g>
+</svg>

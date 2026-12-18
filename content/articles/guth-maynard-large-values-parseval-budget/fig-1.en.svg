@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490">
+  <line class="s-line" x1="100" y1="390" x2="700" y2="390"/>
+  <line class="s-line" x1="100" y1="120" x2="700" y2="120"/>
+  <line class="s-fg" x1="100" y1="420" x2="720" y2="420"/>
+  <line class="s-fg" x1="100" y1="420" x2="100" y2="96"/>
+  <text x="100" y="80" font-size="18" text-anchor="middle">|D(t)|²</text>
+  <text x="90" y="426" font-size="16" class="t-mid" text-anchor="end">0</text>
+  <text x="90" y="396" font-size="16" class="t-mid" text-anchor="end">100</text>
+  <text x="90" y="126" font-size="16" class="t-mid" text-anchor="end">1,000</text>
+  <text x="100" y="444" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <text x="700" y="444" font-size="16" class="t-mid" text-anchor="middle">1,000</text>
+  <text x="720" y="472" font-size="18" class="t-mid" text-anchor="end">time t, from 0 to T = 1,000</text>
+  <g data-step="1">
+    <text x="130" y="180" font-size="18">D(t): a sum of 100 waves</text>
+    <text x="130" y="206" font-size="16" class="t-mid">typical size √100 = 10</text>
+    <text x="130" y="230" font-size="16" class="t-mid">maximum 100² = 10,000, off the chart</text>
+  </g>
+  <g data-step="2">
+    <rect data-hide="4" class="f-mid" x="100" y="390" width="600" height="30"/>
+    <text x="130" y="350" font-size="18">total energy ≈ 1,000 × 100</text>
+    <text x="130" y="376" font-size="16" class="t-mid">mean of |D|² ≈ 100 (Parseval)</text>
+  </g>
+  <g data-step="3">
+    <line class="s-fg" x1="100" y1="120" x2="700" y2="120" stroke-dasharray="8 6"/>
+    <text x="130" y="110" font-size="18">threshold V² = 1,000 (V ≈ 32)</text>
+  </g>
+  <g data-step="4">
+    <rect class="f-acc" x="600" y="120" width="60" height="300"/>
+    <text x="585" y="264" font-size="18" text-anchor="end">same area, stacked to the threshold</text>
+    <text x="585" y="292" font-size="18" class="t-acc" text-anchor="end">100,000 / 1,000 = 100 peaks</text>
+  </g>
+</svg>
