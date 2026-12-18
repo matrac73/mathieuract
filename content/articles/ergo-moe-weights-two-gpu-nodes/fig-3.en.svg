@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+  <text x="24" y="36" font-size="20">Ergo on two nodes of eight GPUs</text>
+  <g data-step="1" data-hide="2">
+    <rect x="340" y="160" width="120" height="90" rx="6" class="f-panel s-acc" stroke-width="2"/>
+    <text x="400" y="198" font-size="18" text-anchor="middle">1 GPU</text>
+    <text x="400" y="226" font-size="16" class="t-mid" text-anchor="middle">80 GB</text>
+    <text x="400" y="290" font-size="18" class="t-acc" text-anchor="middle">MXFP4 weights: 626 GB, 7.8 times too much</text>
+  </g>
+  <g data-step="2" data-hide="3">
+    <text x="24" y="80" font-size="18" class="t-acc">TP = 8: each layer cut into 8</text>
+  </g>
+  <g data-step="3" data-hide="4">
+    <text x="24" y="80" font-size="18" class="t-acc">PP = 2: half the layers per node</text>
+  </g>
+  <g data-step="4">
+    <text x="24" y="80" font-size="18" class="t-acc">EP: 32 experts on each GPU</text>
+  </g>
+  <g data-step="2">
+    <text x="32" y="128" font-size="17">Node 1 · 8 × 80 GB</text>
+    <rect x="32" y="138" width="736" height="96" rx="8" class="f-none s-mid"/>
+    <rect x="43" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="133" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="223" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="313" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="403" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="493" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="583" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="673" y="150" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <text x="85" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="175" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="265" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="355" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="445" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="535" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="625" y="178" font-size="16" text-anchor="middle">1/8</text>
+    <text x="715" y="178" font-size="16" text-anchor="middle">1/8</text>
+  </g>
+  <g data-step="3">
+    <text x="768" y="128" font-size="16" class="t-mid" text-anchor="end">first half of the layers</text>
+    <line x1="400" y1="236" x2="400" y2="290" class="s-mid" stroke-width="2"/>
+    <polygon points="393,288 407,288 400,300" class="f-mid"/>
+    <text x="414" y="274" font-size="16" class="t-mid">activations over the network</text>
+    <text x="32" y="318" font-size="17">Node 2 · 8 × 80 GB</text>
+    <text x="768" y="318" font-size="16" class="t-mid" text-anchor="end">second half of the layers</text>
+    <rect x="32" y="328" width="736" height="96" rx="8" class="f-none s-mid"/>
+    <rect x="43" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="133" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="223" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="313" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="403" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="493" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="583" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <rect x="673" y="340" width="84" height="72" rx="4" class="f-panel s-fg"/>
+    <text x="85" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="175" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="265" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="355" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="445" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="535" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="625" y="368" font-size="16" text-anchor="middle">1/8</text>
+    <text x="715" y="368" font-size="16" text-anchor="middle">1/8</text>
+  </g>
+  <g data-step="4">
+    <text x="85" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="175" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="265" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="355" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="445" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="535" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="625" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="715" y="206" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="85" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="175" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="265" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="355" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="445" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="535" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="625" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+    <text x="715" y="396" font-size="16" class="t-acc" text-anchor="middle">32 exp.</text>
+  </g>
+</svg>
