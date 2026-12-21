@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510">
+  <line x1="400" y1="30" x2="400" y2="425" class="s-line" stroke-width="1.5"/>
+  <text x="200" y="50" font-size="20" text-anchor="middle">S⁴ standard</text>
+  <text x="600" y="50" font-size="20" text-anchor="middle">X, candidate exotique</text>
+  <text x="200" y="80" font-size="16" text-anchor="middle" class="t-mid">structure lisse habituelle</text>
+  <text x="600" y="80" font-size="16" text-anchor="middle" class="t-mid">même sphère topologique</text>
+  <circle cx="200" cy="300" r="4" class="f-fg"/>
+  <circle cx="600" cy="300" r="4" class="f-fg"/>
+  <g data-step="1">
+    <text x="400" y="452" font-size="17" text-anchor="middle" class="t-mid">invariant : calculé sur l'atlas lisse</text>
+  </g>
+  <g data-step="2">
+    <line x1="110" y1="360" x2="329" y2="214" class="s-mid" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="200" y1="300" x2="235" y2="276.7" class="s-fg" stroke-width="3"/>
+    <polygon points="245,270 231.7,271.7 238.3,281.7" class="f-fg"/>
+    <circle cx="281" cy="246" r="5" class="f-fg"/>
+    <circle cx="317" cy="222" r="5" class="f-fg"/>
+    <text x="250" y="294" font-size="18">∅</text>
+    <text x="288" y="270" font-size="18">C₁</text>
+    <text x="324" y="246" font-size="18">C₂</text>
+    <text x="200" y="410" font-size="18" text-anchor="middle">une seule direction</text>
+  </g>
+  <g data-step="3">
+    <line x1="600" y1="300" x2="698" y2="300" class="s-fg" stroke-width="3"/>
+    <polygon points="710,300 698,294 698,306" class="f-fg"/>
+    <line x1="600" y1="300" x2="600" y2="182" class="s-fg" stroke-width="3"/>
+    <polygon points="600,170 594,182 606,182" class="f-fg"/>
+    <line x1="600" y1="300" x2="540.1" y2="338.5" class="s-fg" stroke-width="3"/>
+    <polygon points="530,345 543.3,343.5 536.9,333.5" class="f-fg"/>
+    <text x="716" y="306" font-size="18">C₁</text>
+    <text x="612" y="180" font-size="18">C₂</text>
+    <text x="498" y="368" font-size="18">C₃</text>
+    <text x="640" y="240" font-size="18" class="t-mid">C₄, C₅, …</text>
+    <text x="600" y="410" font-size="18" text-anchor="middle">une infinité de directions</text>
+  </g>
+  <g data-step="4">
+    <text x="400" y="484" font-size="19" text-anchor="middle" class="t-acc">invariants différents : aucun difféomorphisme</text>
+  </g>
+</svg>
