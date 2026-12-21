@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <line x1="386.7" y1="72" x2="386.7" y2="360" class="s-line" stroke-width="2"/>
+  <line x1="573.3" y1="72" x2="573.3" y2="360" class="s-line" stroke-width="2"/>
+  <line x1="760" y1="72" x2="760" y2="360" class="s-line" stroke-width="2"/>
+  <text x="386.7" y="60" font-size="16" text-anchor="middle" class="t-mid">1 H100</text>
+  <text x="573.3" y="60" font-size="16" text-anchor="middle" class="t-mid">2 H100</text>
+  <text x="760" y="60" font-size="16" text-anchor="end" class="t-mid">3 H100</text>
+  <line x1="200" y1="360" x2="760" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="200" y="384" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="386.7" y="384" font-size="16" text-anchor="middle" class="t-mid">80</text>
+  <text x="573.3" y="384" font-size="16" text-anchor="middle" class="t-mid">160</text>
+  <text x="760" y="384" font-size="16" text-anchor="end" class="t-mid">240</text>
+  <text x="760" y="408" font-size="16" text-anchor="end" class="t-mid">Mémoire (Go)</text>
+  <g data-step="1">
+    <text x="188" y="118" font-size="18" text-anchor="end">Poids en BF16</text>
+    <rect x="200" y="92" width="444.3" height="40" class="f-panel s-fg"/>
+    <text x="480" y="118" font-size="18" text-anchor="middle">190,4 Go</text>
+    <text x="654" y="118" font-size="18" class="t-acc" data-hide="2">≥ 3 H100</text>
+  </g>
+  <g data-step="2">
+    <text x="654" y="118" font-size="18" class="t-mid">≥ 3 H100</text>
+    <text x="188" y="198" font-size="18" text-anchor="end">MXFP4 (calcul)</text>
+    <rect x="200" y="172" width="118.1" height="40" class="f-panel s-fg"/>
+    <text x="259" y="198" font-size="18" text-anchor="middle" class="t-acc" data-hide="3">50,6 Go</text>
+    <text x="400" y="198" font-size="16" class="t-mid">4,25 bits par poids</text>
+  </g>
+  <g data-step="3">
+    <text x="259" y="198" font-size="18" text-anchor="middle">50,6 Go</text>
+    <text x="188" y="278" font-size="18" text-anchor="end">Fichier publié</text>
+    <rect x="200" y="252" width="147.7" height="40" class="f-panel s-fg"/>
+    <rect x="347.7" y="252" width="39" height="40" class="f-acc"/>
+    <text x="274" y="278" font-size="18" text-anchor="middle">63,3 Go</text>
+    <text x="400" y="278" font-size="18" class="t-acc">16,7 Go libres</text>
+  </g>
+</svg>

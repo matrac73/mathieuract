@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+  <line x1="110" y1="283.3" x2="760" y2="283.3" class="s-line" stroke-width="1.5"/>
+  <line x1="110" y1="176.7" x2="760" y2="176.7" class="s-line" stroke-width="1.5"/>
+  <line x1="110" y1="70" x2="760" y2="70" class="s-line" stroke-width="1.5"/>
+  <line x1="110" y1="390" x2="760" y2="390" class="s-mid" stroke-width="2"/>
+  <line x1="110" y1="390" x2="110" y2="70" class="s-mid" stroke-width="2"/>
+  <text x="24" y="44" font-size="16" class="t-mid">Coût par mois ($)</text>
+  <text x="100" y="395" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="100" y="288" font-size="16" text-anchor="end" class="t-mid">3 000</text>
+  <text x="100" y="182" font-size="16" text-anchor="end" class="t-mid">6 000</text>
+  <text x="100" y="75" font-size="16" text-anchor="end" class="t-mid">9 000</text>
+  <text x="110" y="414" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="326.7" y="414" font-size="16" text-anchor="middle" class="t-mid">20</text>
+  <text x="543.3" y="414" font-size="16" text-anchor="middle" class="t-mid">40</text>
+  <text x="760" y="414" font-size="16" text-anchor="end" class="t-mid">60</text>
+  <text x="760" y="436" font-size="16" text-anchor="end" class="t-mid">Milliards de tokens par mois</text>
+  <g data-step="1">
+    <g data-hide="2">
+      <path d="M110,390 L760,82.8" class="draw s-acc" pathLength="1" fill="none" stroke-width="3"/>
+      <text x="575" y="200" font-size="18" class="t-acc">API Nano</text>
+    </g>
+  </g>
+  <g data-step="2">
+    <path d="M110,390 L760,82.8" class="s-fg" fill="none" stroke-width="3"/>
+    <text x="575" y="200" font-size="18">API Nano</text>
+    <line x1="110" y1="263.1" x2="760" y2="263.1" class="s-mid" stroke-width="3"/>
+    <text x="120" y="253" font-size="16" class="t-mid">1 H100 : 3 570 $</text>
+    <g data-hide="3">
+      <circle cx="378.7" cy="263.1" r="7" class="f-acc"/>
+      <text x="392" y="312" font-size="16" class="t-acc">24,8 Md ≈ 9 400 tokens/s</text>
+    </g>
+  </g>
+  <g data-step="3">
+    <circle cx="378.7" cy="263.1" r="7" class="f-fg"/>
+    <text x="392" y="312" font-size="16">24,8 Md ≈ 9 400 tokens/s</text>
+    <line x1="110" y1="136.1" x2="760" y2="136.1" class="s-mid" stroke-width="3"/>
+    <text x="120" y="126" font-size="16" class="t-mid">2 H100 (haute dispo.) : 7 140 $</text>
+    <g data-hide="4">
+      <circle cx="647.3" cy="136.1" r="7" class="f-acc"/>
+      <text x="636" y="116" font-size="16" text-anchor="end" class="t-acc">49,6 Md ≈ 18 900 tokens/s</text>
+    </g>
+  </g>
+  <g data-step="4">
+    <circle cx="647.3" cy="136.1" r="7" class="f-fg"/>
+    <text x="636" y="116" font-size="16" text-anchor="end">49,6 Md ≈ 18 900 tokens/s</text>
+    <circle cx="207.5" cy="343.9" r="7" class="f-acc"/>
+    <text x="222" y="374" font-size="16" class="t-acc">2 000 utilisateurs : 1 296 $</text>
+  </g>
+</svg>
