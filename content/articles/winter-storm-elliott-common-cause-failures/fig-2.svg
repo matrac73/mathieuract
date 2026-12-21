@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="20">Si chaque centrale tombait seule</text>
+  <text x="24" y="68" font-size="16" class="t-mid">600 groupes de 310 MW, p ≈ 9 % chacun</text>
+  <line x1="80" y1="120" x2="80" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="88" y="104" font-size="16" class="t-mid">fréquence</text>
+  <line x1="80" y1="360" x2="740" y2="360" class="s-mid" stroke-width="2"/>
+  <line x1="190" y1="360" x2="190" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="300" y1="360" x2="300" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="410" y1="360" x2="410" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="520" y1="360" x2="520" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="630" y1="360" x2="630" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="360" x2="740" y2="366" class="s-mid" stroke-width="2"/>
+  <text x="80" y="386" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <text x="190" y="386" font-size="16" class="t-mid" text-anchor="middle">10</text>
+  <text x="300" y="386" font-size="16" class="t-mid" text-anchor="middle">20</text>
+  <text x="410" y="386" font-size="16" class="t-mid" text-anchor="middle">30</text>
+  <text x="520" y="386" font-size="16" class="t-mid" text-anchor="middle">40</text>
+  <text x="630" y="386" font-size="16" class="t-mid" text-anchor="middle">50</text>
+  <text x="740" y="386" font-size="16" class="t-mid" text-anchor="middle">60</text>
+  <text x="410" y="420" font-size="16" class="t-mid" text-anchor="middle">puissance à l'arrêt (GW)</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M80,360 L173.5,359.7 L184.5,358.6 L195.5,354.6 L206.5,343.4 L217.5,318 L223,297.9 L228.5,273.1 L234,244.6 L239.5,214.4 L245,185.6 L250.5,161.6 L256,145.6 L261.5,140 L267,145.6 L272.5,161.6 L278,185.6 L283.5,214.4 L289,244.6 L294.5,273.1 L300,297.9 L305.5,318 L316.5,343.4 L327.5,354.6 L338.5,358.6 L349.5,359.7 L740,360"/>
+    <text x="261.5" y="128" font-size="18" text-anchor="middle">attendu : 16,5 GW</text>
+  </g>
+  <g data-step="2">
+    <line x1="213" y1="300" x2="310" y2="300" class="s-fg" stroke-width="2"/>
+    <line x1="213" y1="292" x2="213" y2="308" class="s-fg" stroke-width="2"/>
+    <line x1="310" y1="292" x2="310" y2="308" class="s-fg" stroke-width="2"/>
+    <text x="324" y="306" font-size="18">95 % des cas : 12 à 21 GW</text>
+  </g>
+  <g data-step="3">
+    <line x1="575" y1="360" x2="575" y2="170" class="s-acc" stroke-width="3"/>
+    <text x="575" y="158" font-size="18" class="t-acc" text-anchor="middle">24 déc. : ≈ 45 GW</text>
+  </g>
+  <g data-step="4">
+    <text x="590" y="230" font-size="18" class="t-acc">probabilité :</text>
+    <text x="590" y="256" font-size="18" class="t-acc">moins de 10⁻²⁵</text>
+    <text x="590" y="282" font-size="16" class="t-mid">13 écarts-types</text>
+  </g>
+</svg>
