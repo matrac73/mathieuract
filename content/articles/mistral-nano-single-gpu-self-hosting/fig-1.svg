@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <text x="145" y="56" font-size="18" text-anchor="middle">API globale</text>
+  <text x="400" y="56" font-size="18" text-anchor="middle">API région UE (×1,1)</text>
+  <text x="655" y="56" font-size="18" text-anchor="middle">Auto-hébergé</text>
+  <rect x="24" y="80" width="242" height="150" rx="8" class="f-panel s-mid"/>
+  <rect x="279" y="80" width="242" height="150" rx="8" class="f-panel s-mid"/>
+  <rect x="534" y="80" width="242" height="150" rx="8" class="f-panel s-mid"/>
+  <rect x="24" y="270" width="242" height="170" rx="8" class="f-panel s-mid"/>
+  <rect x="279" y="270" width="242" height="170" rx="8" class="f-panel s-mid"/>
+  <rect x="534" y="270" width="242" height="170" rx="8" class="f-panel s-mid"/>
+  <text x="145" y="106" font-size="16" text-anchor="middle" class="t-mid">Chez le client</text>
+  <text x="400" y="106" font-size="16" text-anchor="middle" class="t-mid">Chez le client</text>
+  <text x="655" y="106" font-size="16" text-anchor="middle" class="t-mid">Chez le client</text>
+  <text x="145" y="296" font-size="16" text-anchor="middle" class="t-mid">Chez Mistral</text>
+  <text x="400" y="296" font-size="16" text-anchor="middle" class="t-mid">Chez Mistral</text>
+  <text x="655" y="296" font-size="16" text-anchor="middle" class="t-mid">Chez Mistral</text>
+  <g data-step="1">
+    <text x="145" y="160" font-size="18" text-anchor="middle">Application</text>
+    <line x1="145" y1="234" x2="145" y2="258" class="s-fg" stroke-width="2"/>
+    <polygon points="145,268 139,257 151,257" class="f-fg"/>
+    <text x="145" y="336" font-size="18" text-anchor="middle">Inférence :</text>
+    <text x="145" y="360" font-size="18" text-anchor="middle" class="t-acc" data-hide="2">lieu non garanti</text>
+    <text x="145" y="404" font-size="18" text-anchor="middle">Clés, facturation</text>
+  </g>
+  <g data-step="2">
+    <text x="145" y="360" font-size="18" text-anchor="middle">lieu non garanti</text>
+    <text x="400" y="160" font-size="18" text-anchor="middle">Application</text>
+    <line x1="400" y1="234" x2="400" y2="258" class="s-fg" stroke-width="2"/>
+    <polygon points="400,268 394,257 406,257" class="f-fg"/>
+    <text x="400" y="336" font-size="18" text-anchor="middle">Inférence en UE</text>
+    <text x="400" y="386" font-size="18" text-anchor="middle">Plan de contrôle :</text>
+    <text x="400" y="410" font-size="18" text-anchor="middle" class="t-acc" data-hide="3">pas garanti en UE</text>
+  </g>
+  <g data-step="3">
+    <text x="400" y="410" font-size="18" text-anchor="middle">pas garanti en UE</text>
+    <text x="655" y="140" font-size="18" text-anchor="middle">Application</text>
+    <text x="655" y="172" font-size="18" text-anchor="middle" class="t-acc">Inférence vLLM</text>
+    <text x="655" y="204" font-size="18" text-anchor="middle" class="t-acc">Clés, journal d'audit</text>
+    <line x1="655" y1="266" x2="655" y2="242" class="s-mid" stroke-width="2" stroke-dasharray="5 4"/>
+    <polygon points="655,232 649,243 661,243" class="f-mid"/>
+    <text x="655" y="336" font-size="18" text-anchor="middle" class="t-mid">Poids téléchargés</text>
+    <text x="655" y="360" font-size="18" text-anchor="middle" class="t-mid">une seule fois</text>
+  </g>
+</svg>
