@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <line x1="60" y1="360" x2="740" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="180" y="390" font-size="18" text-anchor="middle">placebo</text>
+  <text x="400" y="390" font-size="18" text-anchor="middle">15 mg per day</text>
+  <text x="620" y="390" font-size="18" text-anchor="middle">25 mg per day</text>
+  <rect x="60" y="36" width="18" height="18" class="f-fg"/>
+  <text x="88" y="51" font-size="18">median drop in monthly seizures</text>
+  <g data-step="1">
+    <rect x="114" y="312.2" width="60" height="47.8" class="f-fg"/>
+    <text x="144" y="302" font-size="18" text-anchor="middle">10.4%</text>
+  </g>
+  <g data-step="2">
+    <rect x="334" y="201.3" width="60" height="158.7" class="f-fg"/>
+    <text x="364" y="191" font-size="18" text-anchor="middle">34.5%</text>
+    <rect x="554" y="115.3" width="60" height="244.7" class="f-fg"/>
+    <text x="584" y="105" font-size="18" text-anchor="middle">53.2%</text>
+  </g>
+  <g data-step="3">
+    <rect x="60" y="66" width="18" height="18" class="f-acc"/>
+    <text x="88" y="81" font-size="18" class="t-acc">withdrawals due to adverse effects</text>
+    <rect x="186" y="345.3" width="60" height="14.7" class="f-acc"/>
+    <text x="216" y="335" font-size="18" class="t-acc" text-anchor="middle">3.2%</text>
+    <rect x="406" y="337.9" width="60" height="22.1" class="f-acc"/>
+    <text x="436" y="328" font-size="18" class="t-acc" text-anchor="middle">4.8%</text>
+    <rect x="626" y="293.3" width="60" height="66.7" class="f-acc"/>
+    <text x="656" y="283" font-size="18" class="t-acc" text-anchor="middle">14.5%</text>
+  </g>
+</svg>
