@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="20">Le froid frappe toutes les centrales</text>
+  <line x1="80" y1="120" x2="80" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="88" y="104" font-size="16" class="t-mid">fréquence</text>
+  <line x1="80" y1="360" x2="740" y2="360" class="s-mid" stroke-width="2"/>
+  <line x1="190" y1="360" x2="190" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="300" y1="360" x2="300" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="410" y1="360" x2="410" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="520" y1="360" x2="520" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="630" y1="360" x2="630" y2="366" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="360" x2="740" y2="366" class="s-mid" stroke-width="2"/>
+  <text x="80" y="386" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <text x="190" y="386" font-size="16" class="t-mid" text-anchor="middle">10</text>
+  <text x="300" y="386" font-size="16" class="t-mid" text-anchor="middle">20</text>
+  <text x="410" y="386" font-size="16" class="t-mid" text-anchor="middle">30</text>
+  <text x="520" y="386" font-size="16" class="t-mid" text-anchor="middle">40</text>
+  <text x="630" y="386" font-size="16" class="t-mid" text-anchor="middle">50</text>
+  <text x="740" y="386" font-size="16" class="t-mid" text-anchor="middle">60</text>
+  <text x="410" y="420" font-size="16" class="t-mid" text-anchor="middle">puissance à l'arrêt (GW)</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="3" d="M80,360 L173.5,359.7 L184.5,358.6 L195.5,354.6 L206.5,343.4 L217.5,318 L223,297.9 L228.5,273.1 L234,244.6 L239.5,214.4 L245,185.6 L250.5,161.6 L256,145.6 L261.5,140 L267,145.6 L272.5,161.6 L278,185.6 L283.5,214.4 L289,244.6 L294.5,273.1 L300,297.9 L305.5,318 L316.5,343.4 L327.5,354.6 L338.5,358.6 L349.5,359.7 L740,360"/>
+    <text x="261.5" y="128" font-size="18" text-anchor="middle">jour ordinaire : p ≈ 9 %</text>
+  </g>
+  <g data-step="2">
+    <line x1="312" y1="250" x2="510" y2="250" class="s-fg" stroke-width="2"/>
+    <line x1="510" y1="250" x2="498" y2="243" class="s-fg" stroke-width="2"/>
+    <line x1="510" y1="250" x2="498" y2="257" class="s-fg" stroke-width="2"/>
+    <text x="411" y="238" font-size="16" class="t-mid" text-anchor="middle">même cause pour tous</text>
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M463.8,358.3 L481.6,353.5 L499.4,339.8 L517.2,311.6 L526.1,291.8 L535,269.6 L543.9,247.5 L552.8,228.5 L561.7,215.6 L570.6,211 L579.5,215.6 L588.4,228.5 L597.3,247.5 L606.2,269.6 L615.1,291.8 L624,311.6 L641.8,339.8 L659.6,353.5 L677.4,358.3"/>
+    <text x="570.6" y="195" font-size="18" class="t-acc" text-anchor="middle">grand froid : p ≈ 24 % partout</text>
+  </g>
+  <g data-step="3">
+    <text x="570.6" y="160" font-size="18" text-anchor="middle">poids = probabilité du grand froid</text>
+  </g>
+  <g data-step="4">
+    <text x="776" y="80" font-size="20" class="t-acc" text-anchor="end">Le risque vient de la cause commune</text>
+  </g>
+</svg>

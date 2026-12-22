@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="24" y="40" font-size="20">PJM grid, orders of magnitude in GW</text>
+  <line x1="60" y1="220" x2="740" y2="220" class="s-mid" stroke-width="2"/>
+  <line x1="60" y1="215" x2="60" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="230" y1="215" x2="230" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="400" y1="215" x2="400" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="570" y1="215" x2="570" y2="225" class="s-mid" stroke-width="2"/>
+  <line x1="740" y1="215" x2="740" y2="225" class="s-mid" stroke-width="2"/>
+  <text x="60" y="246" font-size="16" class="t-mid" text-anchor="middle">0</text>
+  <text x="230" y="246" font-size="16" class="t-mid" text-anchor="middle">50</text>
+  <text x="400" y="246" font-size="16" class="t-mid" text-anchor="middle">100</text>
+  <text x="570" y="246" font-size="16" class="t-mid" text-anchor="middle">150</text>
+  <text x="740" y="246" font-size="16" class="t-mid" text-anchor="end">200 GW</text>
+  <g data-step="1">
+    <rect x="60" y="140" width="632.7" height="60" class="f-panel s-fg" stroke-width="2"/>
+    <text x="60" y="125" font-size="18">186 GW installed</text>
+  </g>
+  <g data-step="4">
+    <rect x="539.7" y="140" width="153" height="60" class="f-acc"/>
+    <rect x="60" y="394" width="20" height="20" class="f-acc"/>
+    <text x="92" y="410" font-size="18" class="t-acc">Dec. 24: about 45 GW offline</text>
+    <text x="530" y="112" font-size="18" class="t-acc" text-anchor="middle">margin almost gone</text>
+  </g>
+  <g data-step="2">
+    <rect x="636.6" y="140" width="56.1" height="60" class="f-none s-fg" stroke-width="2" stroke-dasharray="6 4"/>
+    <rect x="60" y="284" width="20" height="20" class="f-none s-fg" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="92" y="300" font-size="18">Winter plan: 16.5 GW offline</text>
+  </g>
+  <g data-step="3">
+    <line x1="519" y1="128" x2="519" y2="212" class="s-fg" stroke-width="4"/>
+    <line x1="70" y1="329" x2="70" y2="359" class="s-fg" stroke-width="4"/>
+    <text x="92" y="350" font-size="18">Dec. 23 peak: over 135 GW</text>
+  </g>
+</svg>
