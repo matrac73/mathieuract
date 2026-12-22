@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <line x1="110" y1="60" x2="740" y2="60" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="135" x2="740" y2="135" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="210" x2="740" y2="210" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="285" x2="740" y2="285" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="60" x2="110" y2="360" class="s-mid" stroke-width="2"/>
+  <line x1="110" y1="360" x2="740" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="100" y="65" font-size="16" text-anchor="end" class="t-mid">100</text>
+  <text x="100" y="140" font-size="16" text-anchor="end" class="t-mid">75</text>
+  <text x="100" y="215" font-size="16" text-anchor="end" class="t-mid">50</text>
+  <text x="100" y="290" font-size="16" text-anchor="end" class="t-mid">25</text>
+  <text x="100" y="365" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="110" y="384" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="267.5" y="384" font-size="16" text-anchor="middle" class="t-mid">5</text>
+  <text x="425" y="384" font-size="16" text-anchor="middle" class="t-mid">10</text>
+  <text x="582.5" y="384" font-size="16" text-anchor="middle" class="t-mid">15</text>
+  <text x="740" y="384" font-size="16" text-anchor="middle" class="t-mid">20</text>
+  <text x="425" y="420" font-size="16" text-anchor="middle" class="t-mid">Occasions de lire la consigne (n)</text>
+  <text x="40" y="210" font-size="16" text-anchor="middle" class="t-mid" transform="rotate(-90 40 210)">Risque d'au moins une fuite (%)</text>
+  <g data-step="1">
+    <polyline points="110,360 141.5,87.6 173,62.5 204.5,60.2 236,60 740,60" class="draw s-acc" stroke-width="3" fill="none" pathLength="1" data-hide="2"/>
+    <text x="250" y="46" font-size="16" class="t-acc" data-hide="2">prompt seul : p = 90,8 %</text>
+    <text x="185" y="98" font-size="16" class="t-acc" data-hide="2">99 % dès n = 2</text>
+  </g>
+  <g data-step="2">
+    <polyline points="110,360 141.5,87.6 173,62.5 204.5,60.2 236,60 740,60" class="s-fg" stroke-width="3" fill="none"/>
+    <text x="250" y="46" font-size="16">prompt seul : p = 90,8 %</text>
+    <text x="185" y="98" font-size="16" class="t-mid">99 % dès n = 2</text>
+    <polyline points="110,360 141.5,327 173,297.6 204.5,271.5 236,248.2 267.5,227.5 299,209.1 330.5,192.7 362,178.1 393.5,165.1 425,153.5 456.5,143.3 488,134.1 519.5,125.9 551,118.7 582.5,112.2 614,106.5 645.5,101.4 677,96.8 708.5,92.8 740,89.2" class="draw s-acc" stroke-width="3" fill="none" pathLength="1" data-hide="3"/>
+    <text x="760" y="162" font-size="16" text-anchor="end" class="t-acc" data-hide="3">architecture : p = 11 %</text>
+    <circle cx="425" cy="153.5" r="6" class="f-acc" data-hide="3"/>
+    <text x="440" y="192" font-size="16" class="t-acc" data-hide="3">69 % à n = 10</text>
+  </g>
+  <g data-step="3">
+    <polyline points="110,360 141.5,327 173,297.6 204.5,271.5 236,248.2 267.5,227.5 299,209.1 330.5,192.7 362,178.1 393.5,165.1 425,153.5 456.5,143.3 488,134.1 519.5,125.9 551,118.7 582.5,112.2 614,106.5 645.5,101.4 677,96.8 708.5,92.8 740,89.2" class="s-fg" stroke-width="3" fill="none"/>
+    <text x="760" y="162" font-size="16" text-anchor="end">architecture : p = 11 %</text>
+    <circle cx="425" cy="153.5" r="6" class="f-fg"/>
+    <text x="440" y="192" font-size="16" class="t-mid">69 % à n = 10</text>
+    <line x1="110" y1="360" x2="740" y2="360" class="draw s-acc" stroke-width="5" pathLength="1"/>
+    <text x="740" y="342" font-size="18" text-anchor="end" class="t-acc">règle en code : 0 %</text>
+  </g>
+</svg>

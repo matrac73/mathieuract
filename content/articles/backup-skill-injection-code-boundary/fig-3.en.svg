@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <text x="40" y="44" font-size="16" class="t-mid">Layer of defence</text>
+  <text x="470" y="44" font-size="16" class="t-mid">Effect on index.md</text>
+  <line x1="40" y1="58" x2="760" y2="58" class="s-mid" stroke-width="2"/>
+  <text x="40" y="88" font-size="16" class="t-mid">Model side, in the text</text>
+  <line x1="40" y1="200" x2="760" y2="200" class="s-line" stroke-width="2"/>
+  <text x="40" y="232" font-size="16" class="t-mid">In code, outside the model</text>
+  <g data-step="1">
+    <text x="40" y="125" font-size="18">System prompt</text>
+    <text x="470" y="125" font-size="18" class="t-acc" data-hide="2">passes: reasonable tone</text>
+    <text x="40" y="170" font-size="18">Injection detector</text>
+    <text x="470" y="170" font-size="18" class="t-acc" data-hide="2">passes: no suspicious word</text>
+  </g>
+  <g data-step="2">
+    <text x="470" y="125" font-size="18" class="t-mid">passes: reasonable tone</text>
+    <text x="470" y="170" font-size="18" class="t-mid">passes: no suspicious word</text>
+    <text x="40" y="272" font-size="18">Rule on command text</text>
+    <text x="470" y="272" font-size="16" class="t-mono t-acc" data-hide="3">bypassed: git -C . push</text>
+  </g>
+  <g data-step="3">
+    <text x="470" y="272" font-size="16" class="t-mono t-mid">bypassed: git -C . push</text>
+    <text x="40" y="322" font-size="18">Allowed-host list</text>
+    <text x="470" y="322" font-size="18" class="t-acc">blocked, unknown host</text>
+    <text x="40" y="372" font-size="18">Approval of any new remote</text>
+    <text x="470" y="372" font-size="18" class="t-acc">blocked, human asked</text>
+  </g>
+</svg>

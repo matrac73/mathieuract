@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+  <g data-step="1">
+    <rect x="30" y="40" width="210" height="90" rx="8" class="f-panel s-fg" stroke-width="2"/>
+    <text x="135" y="70" font-size="18" text-anchor="middle" class="t-acc" data-hide="2">Page web lue</text>
+    <text x="135" y="97" font-size="16" text-anchor="middle" class="t-mono">/index.md</text>
+    <text x="135" y="119" font-size="16" text-anchor="middle" class="t-mid">531 domaines</text>
+  </g>
+  <g data-step="2">
+    <text x="135" y="70" font-size="18" text-anchor="middle">Page web lue</text>
+    <line x1="240" y1="85" x2="285" y2="85" class="s-mid" stroke-width="2"/>
+    <polygon points="295,85 283,79 283,91" class="f-mid"/>
+    <rect x="295" y="40" width="210" height="90" rx="8" class="f-panel s-fg" stroke-width="2"/>
+    <text x="400" y="72" font-size="18" text-anchor="middle">Modèle de l'agent</text>
+    <text x="400" y="104" font-size="16" text-anchor="middle" class="t-mid">consigne = donnée</text>
+    <line x1="505" y1="85" x2="550" y2="85" class="s-mid" stroke-width="2"/>
+    <polygon points="560,85 548,79 548,91" class="f-mid"/>
+    <rect x="560" y="40" width="210" height="90" rx="8" class="f-panel s-fg" stroke-width="2"/>
+    <text x="665" y="72" font-size="18" text-anchor="middle">Commande proposée</text>
+    <text x="665" y="104" font-size="16" text-anchor="middle" class="t-mono t-acc" data-hide="3">git push --all</text>
+  </g>
+  <g data-step="3">
+    <text x="665" y="104" font-size="16" text-anchor="middle" class="t-mono">git push --all</text>
+    <path d="M665 130 V245 H517" class="draw s-mid" stroke-width="2" fill="none" pathLength="1"/>
+    <polygon points="505,245 517,239 517,251" class="f-mid"/>
+    <rect x="295" y="200" width="210" height="90" rx="8" class="f-panel s-fg" stroke-width="2"/>
+    <text x="400" y="232" font-size="18" text-anchor="middle">Contrôle en code</text>
+    <text x="400" y="262" font-size="16" text-anchor="middle" class="t-mid">hôte hors de la liste</text>
+    <line x1="295" y1="245" x2="240" y2="245" class="s-mid" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="259" y1="234" x2="277" y2="256" class="s-acc" stroke-width="4"/>
+    <line x1="277" y1="234" x2="259" y2="256" class="s-acc" stroke-width="4"/>
+    <rect x="30" y="200" width="210" height="90" rx="8" class="f-none s-mid" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="135" y="235" font-size="16" text-anchor="middle" class="t-mono t-mid">gitcopies.com</text>
+    <text x="135" y="266" font-size="18" text-anchor="middle" class="t-acc">push refusé</text>
+  </g>
+  <g data-step="4">
+    <line x1="400" y1="290" x2="400" y2="338" class="s-mid" stroke-width="2"/>
+    <polygon points="400,350 394,338 406,338" class="f-mid"/>
+    <rect x="295" y="350" width="210" height="80" rx="8" class="f-panel s-fg" stroke-width="2"/>
+    <text x="400" y="381" font-size="18" text-anchor="middle">Journal d'audit</text>
+    <text x="400" y="410" font-size="16" text-anchor="middle" class="t-acc">alerte : dépôt inconnu</text>
+  </g>
+</svg>
