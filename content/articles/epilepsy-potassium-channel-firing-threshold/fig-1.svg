@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <text x="60" y="44" font-size="18">Vitesse de V (unité arbitraire)</text>
+  <line x1="60" y1="62" x2="60" y2="390" class="s-mid" stroke-width="2"/>
+  <line x1="60" y1="270" x2="740" y2="270" class="s-mid" stroke-width="2"/>
+  <text x="48" y="276" font-size="16" class="t-mid" text-anchor="end">0</text>
+  <text x="740" y="256" font-size="16" class="t-mid" text-anchor="end">potentiel V</text>
+  <g data-step="1">
+    <path d="M200,160 Q400,480 600,160" pathLength="1" fill="none" class="draw s-fg" stroke-width="3"/>
+    <text x="610" y="166" font-size="17">20 pA : repos</text>
+    <line x1="190" y1="270" x2="258" y2="270" class="s-fg" stroke-width="4"/>
+    <polygon points="256,262 272,270 256,278" class="f-fg"/>
+    <line x1="380" y1="270" x2="320" y2="270" class="s-fg" stroke-width="4"/>
+    <polygon points="322,262 306,270 322,278" class="f-fg"/>
+    <circle cx="288.2" cy="270" r="9" class="f-fg"/>
+    <text x="276" y="302" font-size="17" text-anchor="end">repos stable</text>
+  </g>
+  <g data-step="2">
+    <line x1="522" y1="270" x2="580" y2="270" class="s-fg" stroke-width="4"/>
+    <polygon points="578,262 594,270 578,278" class="f-fg"/>
+    <circle cx="511.8" cy="270" r="9" class="f-bg s-fg" stroke-width="3"/>
+    <text x="516" y="302" font-size="17">point de bascule</text>
+  </g>
+  <g data-step="3">
+    <path d="M200,110 Q400,430 600,110" pathLength="1" fill="none" class="draw s-mid" stroke-width="3"/>
+    <text x="610" y="118" font-size="17" class="t-mid">30 pA : seuil</text>
+    <circle cx="400" cy="270" r="8" class="f-mid"/>
+    <text x="400" y="299" font-size="17" class="t-mid" text-anchor="middle">fusion</text>
+  </g>
+  <g data-step="4">
+    <path d="M200,85 Q400,405 600,85" pathLength="1" fill="none" class="draw s-acc" stroke-width="4"/>
+    <text x="610" y="86" font-size="17" class="t-acc">35 pA : décharge</text>
+    <text x="400" y="204" font-size="17" class="t-acc" text-anchor="middle">passage lent</text>
+    <line x1="400" y1="212" x2="400" y2="236" class="s-acc" stroke-width="2"/>
+    <line x1="200" y1="356" x2="586" y2="356" class="s-acc" stroke-width="4"/>
+    <polygon points="584,347 602,356 584,365" class="f-acc"/>
+    <text x="400" y="388" font-size="17" class="t-acc" text-anchor="middle">à 35 pA, V monte toujours</text>
+  </g>
+</svg>
