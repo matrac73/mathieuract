@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <line x1="90" y1="225" x2="470" y2="225" class="s-mid" stroke-width="1.5"/>
+  <line x1="280" y1="415" x2="280" y2="60" class="s-mid" stroke-width="1.5"/>
+  <text x="478" y="231" font-size="18" class="t-mid">x</text>
+  <text x="290" y="44" font-size="16" class="t-mid">value of the chart</text>
+  <text x="460" y="250" font-size="16" text-anchor="middle" class="t-mid">1</text>
+  <text x="100" y="250" font-size="16" text-anchor="middle" class="t-mid">−1</text>
+  <text x="270" y="50" font-size="16" text-anchor="end" class="t-mid">1</text>
+  <text x="270" y="410" font-size="16" text-anchor="end" class="t-mid">−1</text>
+  <g data-step="1">
+    <path class="draw s-fg" pathLength="1" fill="none" stroke-width="2.5" d="M100,405 L460,45"/>
+    <line x1="500" y1="80" x2="530" y2="80" class="s-fg" stroke-width="2.5"/>
+    <text x="540" y="86" font-size="18">chart 1: x ↦ x</text>
+  </g>
+  <g data-step="2">
+    <path class="draw s-mid" pathLength="1" fill="none" stroke-width="3" d="M100,405 L118,356.2 L136,317.2 L154,286.7 L172,263.9 L190,247.5 L208,236.5 L226,229.9 L244,226.4 L262,225.2 L280,225 L298,224.8 L316,223.6 L334,220.1 L352,213.5 L370,202.5 L388,186.1 L406,163.3 L424,132.8 L442,93.8 L460,45"/>
+    <line x1="500" y1="120" x2="530" y2="120" class="s-mid" stroke-width="3"/>
+    <text x="540" y="126" font-size="18">chart 2: x ↦ x³</text>
+  </g>
+  <g data-step="3" data-hide="4">
+    <path class="draw s-acc" pathLength="1" fill="none" stroke-width="3" d="M100,405 L148.8,387 L187.8,369 L218.3,351 L241.1,333 L257.5,315 L268.5,297 L275.1,279 L278.6,261 L279.8,243 L280,225 L280.2,207 L281.4,189 L284.9,171 L291.5,153 L302.5,135 L318.9,117 L341.7,99 L372.2,81 L411.2,63 L460,45"/>
+    <circle cx="280" cy="225" r="10" fill="none" class="s-acc" stroke-width="2"/>
+    <line x1="500" y1="170" x2="530" y2="170" class="s-acc" stroke-width="3"/>
+    <text x="540" y="176" font-size="18" class="t-acc">transition: y ↦ ∛y</text>
+    <text x="540" y="206" font-size="18" class="t-acc">infinite slope at 0</text>
+    <text x="540" y="236" font-size="18" class="t-acc">charts not compatible</text>
+  </g>
+  <g data-step="4">
+    <path class="s-mid" fill="none" stroke-width="2" stroke-dasharray="6 5" d="M100,405 L148.8,387 L187.8,369 L218.3,351 L241.1,333 L257.5,315 L268.5,297 L275.1,279 L278.6,261 L279.8,243 L280,225 L280.2,207 L281.4,189 L284.9,171 L291.5,153 L302.5,135 L318.9,117 L341.7,99 L372.2,81 L411.2,63 L460,45"/>
+    <line x1="500" y1="170" x2="530" y2="170" class="s-mid" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="540" y="176" font-size="18" class="t-mid">transition: y ↦ ∛y</text>
+    <text x="540" y="206" font-size="18" class="t-mid">infinite slope at 0</text>
+    <text x="540" y="236" font-size="18" class="t-mid">charts not compatible</text>
+    <rect x="496" y="270" width="280" height="140" rx="8" class="f-panel"/>
+    <text x="512" y="305" font-size="18">Read in the charts,</text>
+    <text x="512" y="338" font-size="18">F(x) = ∛x becomes x ↦ x</text>
+    <text x="512" y="380" font-size="18" class="t-acc">diffeomorphic manifolds</text>
+  </g>
+</svg>

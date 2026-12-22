@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <text x="400" y="50" font-size="20" text-anchor="middle">The object X compared with the sphere S⁴</text>
+  <rect x="40" y="90" width="220" height="150" rx="10" class="f-panel"/>
+  <rect x="290" y="90" width="220" height="150" rx="10" class="f-panel"/>
+  <rect x="540" y="90" width="220" height="150" rx="10" class="f-panel"/>
+  <text x="150" y="125" font-size="17" text-anchor="middle" class="t-mid">Test 1</text>
+  <text x="150" y="165" font-size="19" text-anchor="middle">same holes</text>
+  <text x="150" y="197" font-size="17" text-anchor="middle" class="t-mid">(homotopy)</text>
+  <text x="400" y="125" font-size="17" text-anchor="middle" class="t-mid">Test 2</text>
+  <text x="400" y="165" font-size="17" text-anchor="middle">continuous deformation</text>
+  <text x="400" y="197" font-size="17" text-anchor="middle" class="t-mid">(homeomorphism)</text>
+  <text x="650" y="125" font-size="17" text-anchor="middle" class="t-mid">Test 3</text>
+  <text x="650" y="165" font-size="19" text-anchor="middle">smooth deformation</text>
+  <text x="650" y="197" font-size="17" text-anchor="middle" class="t-mid">(diffeomorphism)</text>
+  <line x1="262" y1="165" x2="281" y2="165" class="s-mid" stroke-width="2"/>
+  <polygon points="288,165 280,160 280,170" class="f-mid"/>
+  <line x1="512" y1="165" x2="531" y2="165" class="s-mid" stroke-width="2"/>
+  <polygon points="538,165 530,160 530,170" class="f-mid"/>
+  <g data-step="1">
+    <line x1="60" y1="262" x2="730" y2="262" class="s-mid" stroke-width="1.5"/>
+    <polygon points="740,262 730,257 730,267" class="f-mid"/>
+    <text x="400" y="288" font-size="16" text-anchor="middle" class="t-mid">stricter and stricter</text>
+  </g>
+  <g data-step="2">
+    <path d="M136,318 L148,330 L168,306" fill="none" class="s-fg" stroke-width="4"/>
+    <text x="150" y="362" font-size="17" text-anchor="middle">true by construction</text>
+  </g>
+  <g data-step="3">
+    <path d="M386,318 L398,330 L418,306" fill="none" class="s-fg" stroke-width="4"/>
+    <text x="400" y="362" font-size="17" text-anchor="middle">true (Freedman, 1982)</text>
+  </g>
+  <g data-step="4">
+    <line x1="638" y1="306" x2="662" y2="330" class="s-acc" stroke-width="4"/>
+    <line x1="662" y1="306" x2="638" y2="330" class="s-acc" stroke-width="4"/>
+    <text x="650" y="362" font-size="17" text-anchor="middle" class="t-acc">false according to OpenAI</text>
+    <text x="400" y="420" font-size="19" text-anchor="middle" class="t-acc">same topological sphere, another smooth structure</text>
+  </g>
+</svg>
