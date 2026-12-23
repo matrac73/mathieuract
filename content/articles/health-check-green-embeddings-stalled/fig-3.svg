@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <line x1="110" y1="60" x2="710" y2="60" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="135" x2="710" y2="135" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="210" x2="710" y2="210" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="285" x2="710" y2="285" class="s-line" stroke-width="1"/>
+  <line x1="110" y1="60" x2="110" y2="360" class="s-mid" stroke-width="2"/>
+  <line x1="110" y1="360" x2="710" y2="360" class="s-mid" stroke-width="2"/>
+  <text x="100" y="65" font-size="16" text-anchor="end" class="t-mid">1 200</text>
+  <text x="100" y="140" font-size="16" text-anchor="end" class="t-mid">900</text>
+  <text x="100" y="215" font-size="16" text-anchor="end" class="t-mid">600</text>
+  <text x="100" y="290" font-size="16" text-anchor="end" class="t-mid">300</text>
+  <text x="100" y="365" font-size="16" text-anchor="end" class="t-mid">0</text>
+  <text x="110" y="384" font-size="16" text-anchor="middle" class="t-mid">0</text>
+  <text x="230" y="384" font-size="16" text-anchor="middle" class="t-mid">50</text>
+  <text x="350" y="384" font-size="16" text-anchor="middle" class="t-mid">100</text>
+  <text x="470" y="384" font-size="16" text-anchor="middle" class="t-mid">150</text>
+  <text x="590" y="384" font-size="16" text-anchor="middle" class="t-mid">200</text>
+  <text x="710" y="384" font-size="16" text-anchor="middle" class="t-mid">250</text>
+  <text x="410" y="418" font-size="16" text-anchor="middle" class="t-mid">Secondes depuis le début du blocage</text>
+  <text x="40" y="210" font-size="16" text-anchor="middle" class="t-mid" transform="rotate(-90 40 210)">Requêtes en cours</text>
+  <g data-step="1">
+    <line x1="110" y1="360" x2="687.4" y2="59.3" class="draw s-acc" stroke-width="3" pathLength="1" data-hide="2"/>
+    <text x="370" y="196" font-size="16" text-anchor="end" class="t-acc" data-hide="2">+5 requêtes par seconde</text>
+  </g>
+  <g data-step="2">
+    <line x1="110" y1="360" x2="687.4" y2="59.3" class="s-fg" stroke-width="3"/>
+    <text x="370" y="196" font-size="16" text-anchor="end">+5 requêtes par seconde</text>
+    <circle cx="687.4" cy="59.3" r="7" class="f-fg"/>
+    <circle cx="687.4" cy="59.3" r="7" class="f-acc" data-hide="3"/>
+    <text x="740" y="40" font-size="16" text-anchor="end" class="t-acc" data-hide="3">latence enregistrée : 240,6 s</text>
+  </g>
+  <g data-step="3">
+    <text x="740" y="40" font-size="16" text-anchor="end">latence enregistrée : 240,6 s</text>
+    <circle cx="194" cy="316.3" r="7" class="f-fg"/>
+    <circle cx="194" cy="316.3" r="7" class="f-acc" data-hide="4"/>
+    <text x="222" y="332" font-size="16" class="t-acc" data-hide="4">requête de test : 35 s au plus</text>
+  </g>
+  <g data-step="4">
+    <text x="222" y="332" font-size="16">requête de test : 35 s au plus</text>
+    <line x1="134" y1="340" x2="134" y2="266" class="s-acc" stroke-width="2"/>
+    <circle cx="134" cy="347.5" r="7" class="f-acc"/>
+    <text x="124" y="236" font-size="16" class="t-acc">seuil de 50 :</text>
+    <text x="124" y="257" font-size="16" class="t-acc">10 s</text>
+  </g>
+</svg>
