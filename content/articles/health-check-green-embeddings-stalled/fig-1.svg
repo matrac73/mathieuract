@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect x="160" y="36" width="616" height="340" class="s-line" fill="none" stroke-width="2"/>
+  <text x="180" y="70" font-size="18" class="t-mid">Serveur vLLM 0.34.0</text>
+  <rect x="24" y="165" width="106" height="70" class="f-panel s-mid" stroke-width="2"/>
+  <text x="77" y="206" font-size="18" text-anchor="middle">Clients</text>
+  <rect x="300" y="140" width="190" height="120" class="f-panel s-mid" stroke-width="2"/>
+  <text x="395" y="172" font-size="18" text-anchor="middle">Préparation</text>
+  <text x="395" y="198" font-size="16" text-anchor="middle" class="t-mid">1 seul ouvrier</text>
+  <rect x="580" y="140" width="172" height="120" class="f-panel s-mid" stroke-width="2"/>
+  <text x="666" y="206" font-size="18" text-anchor="middle">Moteur et GPU</text>
+  <rect x="24" y="300" width="106" height="50" class="f-panel s-mid" stroke-width="2"/>
+  <text x="77" y="331" font-size="18" text-anchor="middle">Sonde</text>
+  <rect x="300" y="300" width="190" height="50" class="f-panel s-mid" stroke-width="2"/>
+  <text x="395" y="331" font-size="18" text-anchor="middle" class="t-mono">/health</text>
+  <line x1="130" y1="200" x2="290" y2="200" class="s-mid" stroke-width="2"/>
+  <polygon points="300,200 288,194 288,206" class="f-mid"/>
+  <line x1="490" y1="200" x2="570" y2="200" class="s-mid" stroke-width="2"/>
+  <polygon points="580,200 568,194 568,206" class="f-mid"/>
+  <line x1="130" y1="325" x2="290" y2="325" class="s-mid" stroke-width="2"/>
+  <polygon points="300,325 288,319 288,331" class="f-mid"/>
+  <g data-step="1">
+    <g data-hide="2">
+      <line x1="130" y1="200" x2="290" y2="200" class="s-acc" stroke-width="4"/>
+      <polygon points="300,200 286,192 286,208" class="f-acc"/>
+      <line x1="490" y1="200" x2="570" y2="200" class="s-acc" stroke-width="4"/>
+      <polygon points="580,200 566,192 566,208" class="f-acc"/>
+      <text x="535" y="182" font-size="18" text-anchor="middle" class="t-acc">0,05 s</text>
+    </g>
+  </g>
+  <g data-step="2">
+    <g data-hide="3">
+      <rect x="300" y="140" width="190" height="120" class="s-acc" fill="none" stroke-width="4"/>
+      <text x="395" y="238" font-size="16" text-anchor="middle" class="t-acc">attend une image</text>
+    </g>
+    <line x1="522" y1="188" x2="546" y2="212" class="s-fg" stroke-width="4"/>
+    <line x1="546" y1="188" x2="522" y2="212" class="s-fg" stroke-width="4"/>
+  </g>
+  <g data-step="3">
+    <text x="395" y="238" font-size="16" text-anchor="middle">attend une image</text>
+    <g data-hide="4">
+      <rect x="180" y="192" width="16" height="16" class="f-acc"/>
+      <rect x="201" y="192" width="16" height="16" class="f-acc"/>
+      <rect x="222" y="192" width="16" height="16" class="f-acc"/>
+      <rect x="243" y="192" width="16" height="16" class="f-acc"/>
+      <rect x="264" y="192" width="16" height="16" class="f-acc"/>
+      <text x="230" y="240" font-size="18" text-anchor="middle" class="t-acc">240,6 s</text>
+    </g>
+  </g>
+  <g data-step="4">
+    <rect x="180" y="192" width="16" height="16" class="f-fg"/>
+    <rect x="201" y="192" width="16" height="16" class="f-fg"/>
+    <rect x="222" y="192" width="16" height="16" class="f-fg"/>
+    <rect x="243" y="192" width="16" height="16" class="f-fg"/>
+    <rect x="264" y="192" width="16" height="16" class="f-fg"/>
+    <text x="230" y="240" font-size="18" text-anchor="middle">240,6 s</text>
+    <line x1="130" y1="325" x2="290" y2="325" class="s-acc" stroke-width="4"/>
+    <polygon points="300,325 286,317 286,333" class="f-acc"/>
+    <text x="510" y="331" font-size="18" class="t-acc">200 : tout va bien</text>
+  </g>
+</svg>
